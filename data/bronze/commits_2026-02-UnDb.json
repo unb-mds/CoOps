@@ -1,10 +1,136 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-11-28T14:53:19.116697+00:00",
+      "extracted_at": "2026-11-29T14:57:26.788581+00:00",
       "file_path": "data/bronze/commits_2026-02-UnDb.json",
-      "record_count": 668
+      "record_count": 673
     }
+  },
+  {
+    "sha": "c2024b7a284fa7802434338c656d09fe84a554e8",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T04:08:53Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-11-29T04:08:53Z"
+      },
+      "message": "Merge pull request #299 from unb-mds/hotfix/298-otimizar-consultas-catalogo\n\nhotfix: reduzir acessos ao banco nas leituras de catálogo (#298)"
+    },
+    "parents": [
+      "b51a2a9fffb0a6697008253718f44af9fa8eaad1",
+      "a0a7398a7d4f142468571b1190b02d912dd42eee"
+    ],
+    "additions": 277,
+    "deletions": 40,
+    "total_changes": 317,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "a0a7398a7d4f142468571b1190b02d912dd42eee",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T04:01:34Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T04:01:34Z"
+      },
+      "message": "test: ajustar mock da busca no navegador para o parâmetro termo\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "d1ec2dbfe0e0be17fb11385ae955796c7058643f"
+    ],
+    "additions": 2,
+    "deletions": 2,
+    "total_changes": 4,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "d1ec2dbfe0e0be17fb11385ae955796c7058643f",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T04:01:34Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T04:01:34Z"
+      },
+      "message": "test: atualizar teste da busca de disciplinas para chamada única com termo\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "22d7a436f5f87f252ebdaefd668e13658e042f15"
+    ],
+    "additions": 8,
+    "deletions": 8,
+    "total_changes": 16,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "22d7a436f5f87f252ebdaefd668e13658e042f15",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T04:01:34Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T04:01:34Z"
+      },
+      "message": "test: trocar lambda por def no teste de cache (ruff E731)\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "64ed8c33793c172fddcff16089ebb1d78d5fcd3e"
+    ],
+    "additions": 7,
+    "deletions": 3,
+    "total_changes": 10,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "64ed8c33793c172fddcff16089ebb1d78d5fcd3e",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T04:01:34Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T04:01:34Z"
+      },
+      "message": "perf: reduzir acessos ao banco nas leituras de catálogo\n\n- Busca de disciplinas por termo único em uma só chamada e um só SELECT\n  (código OU nome), preservando a ordem: código primeiro, depois nome.\n- Cache em memória com TTL (CATALOGO_CACHE_TTL, padrão 600 s) nos GETs de\n  disciplinas, professores e turmas, para o compute do Neon poder suspender.\n  Avaliações, destaques e comentários não são cacheados.\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "b51a2a9fffb0a6697008253718f44af9fa8eaad1"
+    ],
+    "additions": 263,
+    "deletions": 30,
+    "total_changes": 293,
+    "repo_name": "2026-02-UnDb"
   },
   {
     "sha": "b51a2a9fffb0a6697008253718f44af9fa8eaad1",

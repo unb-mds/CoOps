@@ -2,7 +2,7 @@
   "owner": "unb-mds",
   "repository": "2026-02-UnDb",
   "branch": "main",
-  "sha": "b51a2a9fffb0a6697008253718f44af9fa8eaad1",
+  "sha": "c2024b7a284fa7802434338c656d09fe84a554e8",
   "tree": [
     {
       "name": ".gitattributes",
@@ -200,7 +200,7 @@
       "name": "backend",
       "path": "backend",
       "type": "directory",
-      "sha": "884aa4c434c05b721b1fa428b1e863a19682a3c1",
+      "sha": "a7bb586ae8a9fb48081b721776e1d1895cb910eb",
       "mode": "040000",
       "children": []
     },
@@ -504,7 +504,7 @@
       "name": "app",
       "path": "backend/app",
       "type": "directory",
-      "sha": "4b159655e6c30be5e09942f69571207856b341c2",
+      "sha": "a26dd43c1ad40b10e2b7f8c7dc08b28a7dddd724",
       "mode": "040000",
       "children": []
     },
@@ -650,7 +650,7 @@
       "name": "core",
       "path": "backend/app/core",
       "type": "directory",
-      "sha": "ec05310b8ce3fc7a1814f85acf1d587d8069afed",
+      "sha": "0eda60923ea10fe309d7aaa654001840087625c0",
       "mode": "040000",
       "children": []
     },
@@ -675,13 +675,23 @@
       "is_binary": false
     },
     {
+      "name": "cache_catalogo.py",
+      "path": "backend/app/core/cache_catalogo.py",
+      "type": "file",
+      "sha": "c13773d30eb87fe66d8eae5564a3e296f0dd03bf",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 1547,
+      "is_binary": false
+    },
+    {
       "name": "config.py",
       "path": "backend/app/core/config.py",
       "type": "file",
-      "sha": "3cfc07ab140ef7f8760e776d7731352389593b49",
+      "sha": "d49501b2570d751aa7c8fb6425946953c85535e1",
       "mode": "100644",
       "extension": ".py",
-      "size": 7704,
+      "size": 7869,
       "is_binary": false
     },
     {
@@ -1132,7 +1142,7 @@
       "name": "repositories",
       "path": "backend/app/repositories",
       "type": "directory",
-      "sha": "57e0fe1d4692eedeef0d1ebba9ce48567afe3349",
+      "sha": "b44b136868adae0855242c95d58b496b7ffea1cc",
       "mode": "040000",
       "children": []
     },
@@ -1180,10 +1190,10 @@
       "name": "disciplina_repository.py",
       "path": "backend/app/repositories/disciplina_repository.py",
       "type": "file",
-      "sha": "0fc71ec1d19316f03bc44d9f7c3e6a806f37e5a3",
+      "sha": "ab5fb394d2ff2489e5a3a10f0609684b6e1db1b3",
       "mode": "100644",
       "extension": ".py",
-      "size": 2368,
+      "size": 3175,
       "is_binary": false
     },
     {
@@ -1340,7 +1350,7 @@
       "name": "routers",
       "path": "backend/app/routers",
       "type": "directory",
-      "sha": "d564592775d7a9b15734ca6f7def64edecd72849",
+      "sha": "cbff943f46d07bd095373daab54779c23c6ab5ca",
       "mode": "040000",
       "children": []
     },
@@ -1398,10 +1408,10 @@
       "name": "disciplinas.py",
       "path": "backend/app/routers/disciplinas.py",
       "type": "file",
-      "sha": "4f13c0b741fcc09ad16e7ea8875c0c1e1e8e83b4",
+      "sha": "9f39d9b57183e64174be24080e623e703708d324",
       "mode": "100644",
       "extension": ".py",
-      "size": 4152,
+      "size": 4893,
       "is_binary": false
     },
     {
@@ -1428,10 +1438,10 @@
       "name": "professores.py",
       "path": "backend/app/routers/professores.py",
       "type": "file",
-      "sha": "e35705274c0509aee75f5f87c7600185739e24b7",
+      "sha": "71631057a0f537e48ddff7fb49b184a7b55fc98b",
       "mode": "100644",
       "extension": ".py",
-      "size": 4308,
+      "size": 5019,
       "is_binary": false
     },
     {
@@ -1604,7 +1614,7 @@
       "name": "services",
       "path": "backend/app/services",
       "type": "directory",
-      "sha": "9dd948d4ead4f7b41a1c08917e3290f571b719b2",
+      "sha": "526405ed5d6652146a606a96f43d369c5de26f61",
       "mode": "040000",
       "children": []
     },
@@ -1712,10 +1722,10 @@
       "name": "institucional_service.py",
       "path": "backend/app/services/institucional_service.py",
       "type": "file",
-      "sha": "0f37e06006ddfa5a6e07d992b978c490a0b844d6",
+      "sha": "de39d348fee9d99201b0b7751eee003cf905f340",
       "mode": "100644",
       "extension": ".py",
-      "size": 2205,
+      "size": 2257,
       "is_binary": false
     },
     {
@@ -1862,7 +1872,7 @@
       "name": "tests",
       "path": "backend/tests",
       "type": "directory",
-      "sha": "e7897c1052dcaa560a1f273f974b4686cc352289",
+      "sha": "95016ec99465d87cf5f867a26981ca71894abfee",
       "mode": "040000",
       "children": []
     },
@@ -2068,10 +2078,10 @@
       "name": "test_api_institucional.py",
       "path": "backend/tests/test_api_institucional.py",
       "type": "file",
-      "sha": "3a0db6ccfbd2390e937395dcb094813353da8d36",
+      "sha": "543f1b2f1c7835d7a3e79cefe0190dcd71f03cea",
       "mode": "100644",
       "extension": ".py",
-      "size": 3132,
+      "size": 4677,
       "is_binary": false
     },
     {
@@ -2142,6 +2152,16 @@
       "mode": "100644",
       "extension": ".py",
       "size": 31285,
+      "is_binary": false
+    },
+    {
+      "name": "test_cache_catalogo.py",
+      "path": "backend/tests/test_cache_catalogo.py",
+      "type": "file",
+      "sha": "82a25bef8bd69765a239e0521c693dda1f00a4db",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 3149,
       "is_binary": false
     },
     {
@@ -8338,7 +8358,7 @@
       "name": "frontend",
       "path": "frontend",
       "type": "directory",
-      "sha": "8db08cb77bedec76556136db962f493d8a7006ff",
+      "sha": "1448f3e4274cba2d00ecd36ac677e236de60cd83",
       "mode": "040000",
       "children": []
     },
@@ -9944,7 +9964,7 @@
       "name": "src",
       "path": "frontend/src",
       "type": "directory",
-      "sha": "b19991450c8e1f1a3d849800c732e91fc3b69fb6",
+      "sha": "34e5ed8445ea9cb508677ead72658fac7e3d119a",
       "mode": "040000",
       "children": []
     },
@@ -11228,7 +11248,7 @@
       "name": "lib",
       "path": "frontend/src/lib",
       "type": "directory",
-      "sha": "3a0fde33f4bf8982d5ac7d6e398e7bc728527bed",
+      "sha": "38a35a9c207a3ee1698ff8620b26510d0ff327cd",
       "mode": "040000",
       "children": []
     },
@@ -11374,7 +11394,7 @@
       "name": "services",
       "path": "frontend/src/lib/services",
       "type": "directory",
-      "sha": "ce63599751274cae3d55dc116107f9ceeac4a1cf",
+      "sha": "cf3e2f87cb8b80ffd9aaa1eeeb904e883a7a8196",
       "mode": "040000",
       "children": []
     },
@@ -11442,10 +11462,10 @@
       "name": "disciplinas.ts",
       "path": "frontend/src/lib/services/disciplinas.ts",
       "type": "file",
-      "sha": "80332d1383744de45562e9ce53c99b28bf36f7f8",
+      "sha": "b2a6c8d343dcbb6a9077742aaf5d145427d65df3",
       "mode": "100644",
       "extension": ".ts",
-      "size": 6153,
+      "size": 5834,
       "is_binary": false
     },
     {
@@ -11600,7 +11620,7 @@
       "name": "tests",
       "path": "frontend/tests",
       "type": "directory",
-      "sha": "1cfeddb642382383f715de6a174f606b7388c3de",
+      "sha": "c1afb6d67f81235c5ae69a45370a4b13680814a1",
       "mode": "040000",
       "children": []
     },
@@ -11688,20 +11708,20 @@
       "name": "busca-browser.mjs",
       "path": "frontend/tests/busca-browser.mjs",
       "type": "file",
-      "sha": "123ea7d999e16fdda78f2527dbcf65717939b71c",
+      "sha": "79782583651dfcb2515e29efd3a5705bd12cc909",
       "mode": "100644",
       "extension": ".mjs",
-      "size": 30182,
+      "size": 30113,
       "is_binary": false
     },
     {
       "name": "busca.test.mjs",
       "path": "frontend/tests/busca.test.mjs",
       "type": "file",
-      "sha": "371fe9fd55b0d027499e0126aed35375dddfc9c3",
+      "sha": "8246b6f5c095be31f874f2501c92ccb31a9c5079",
       "mode": "100644",
       "extension": ".mjs",
-      "size": 10381,
+      "size": 10148,
       "is_binary": false
     },
     {
@@ -12928,9 +12948,9 @@
     }
   ],
   "truncated": false,
-  "extracted_at": "2026-11-28T14:58:21.258337+00:00",
+  "extracted_at": "2026-11-29T15:02:07.414879+00:00",
   "method": "rest",
-  "total_items": 1330,
+  "total_items": 1332,
   "repository_metadata": {
     "id": 1338351549,
     "full_name": "unb-mds/2026-02-UnDb",
@@ -12938,7 +12958,7 @@
     "created_at": "2026-08-18T11:57:41Z",
     "updated_at": "2026-11-18T14:00:48Z",
     "language": "Python",
-    "size": 42628,
+    "size": 42694,
     "stars": 7,
     "forks": 0,
     "open_issues": 0
