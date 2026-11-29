@@ -2,19 +2,19 @@
   "repository": "2026-2-AgendaUnB",
   "owner": "unb-mds",
   "branch": "main",
-  "analyzed_at": "2026-11-28T14:58:21.847417+00:00",
+  "analyzed_at": "2026-11-29T15:02:08.023873+00:00",
   "sample_config": {
     "max_files_per_language": 10,
     "strategy": "largest"
   },
-  "total_files": 444,
-  "total_bytes": 27223452,
+  "total_files": 451,
+  "total_bytes": 27354127,
   "languages": [
     {
       "language": "Unknown",
-      "file_count": 6,
-      "total_bytes": 14726447,
-      "percentage": 54.09,
+      "file_count": 7,
+      "total_bytes": 14727877,
+      "percentage": 53.84,
       "files": [
         {
           "path": ".agents/skills/impeccable/scripts/bin/windows-x64/impeccable.exe",
@@ -25,14 +25,20 @@
         {
           "path": ".env.example",
           "name": ".env.example",
-          "size": 3788,
+          "size": 4187,
           "extension": ".example"
         },
         {
           "path": "docs/deploy/render.env.example",
           "name": "render.env.example",
-          "size": 1529,
+          "size": 1928,
           "extension": ".example"
+        },
+        {
+          "path": "sonar-project.properties",
+          "name": "sonar-project.properties",
+          "size": 632,
+          "extension": ".properties"
         },
         {
           "path": "docs/deploy/vercel.env.example",
@@ -58,7 +64,7 @@
       "language": "WebM Video",
       "file_count": 2,
       "total_bytes": 3654672,
-      "percentage": 13.42,
+      "percentage": 13.36,
       "files": [
         {
           "path": "frontend/public/shaderopt-light.webm",
@@ -78,7 +84,7 @@
       "language": "PDF",
       "file_count": 16,
       "total_bytes": 2448876,
-      "percentage": 9.0,
+      "percentage": 8.95,
       "files": [
         {
           "path": "docs/processo/atas/pdf/ata-12.pdf",
@@ -146,7 +152,7 @@
       "language": "PNG Image",
       "file_count": 7,
       "total_bytes": 1348638,
-      "percentage": 4.95,
+      "percentage": 4.93,
       "files": [
         {
           "path": "frontend/public/agendaunb-mobile.png",
@@ -194,9 +200,9 @@
     },
     {
       "language": "JavaScript",
-      "file_count": 86,
-      "total_bytes": 1224714,
-      "percentage": 4.5,
+      "file_count": 89,
+      "total_bytes": 1263491,
+      "percentage": 4.62,
       "files": [
         {
           "path": ".agents/skills/impeccable/scripts/live-browser.js",
@@ -207,26 +213,26 @@
         {
           "path": "frontend/src/pages/SecondPage.jsx",
           "name": "SecondPage.jsx",
-          "size": 52448,
+          "size": 55526,
           "extension": ".jsx"
         },
         {
           "path": "frontend/src/pages/TeachingPlanPage.jsx",
           "name": "TeachingPlanPage.jsx",
-          "size": 39139,
-          "extension": ".jsx"
-        },
-        {
-          "path": "frontend/src/components/SharedClassPlans.jsx",
-          "name": "SharedClassPlans.jsx",
-          "size": 33062,
+          "size": 44085,
           "extension": ".jsx"
         },
         {
           "path": "frontend/tests/auth.spec.js",
           "name": "auth.spec.js",
-          "size": 31491,
+          "size": 35523,
           "extension": ".js"
+        },
+        {
+          "path": "frontend/src/components/SharedClassPlans.jsx",
+          "name": "SharedClassPlans.jsx",
+          "size": 32198,
+          "extension": ".jsx"
         },
         {
           "path": ".agents/skills/impeccable/scripts/modern-screenshot.umd.js",
@@ -237,8 +243,14 @@
         {
           "path": "frontend/src/components/GoogleCalendarConnection.jsx",
           "name": "GoogleCalendarConnection.jsx",
-          "size": 26138,
+          "size": 27319,
           "extension": ".jsx"
+        },
+        {
+          "path": "frontend/tests/teaching-plan-journey.spec.js",
+          "name": "teaching-plan-journey.spec.js",
+          "size": 20978,
+          "extension": ".js"
         },
         {
           "path": "frontend/tests/privacy-account.spec.js",
@@ -251,12 +263,6 @@
           "name": "syllabus.spec.js",
           "size": 20206,
           "extension": ".js"
-        },
-        {
-          "path": "frontend/src/pages/SettingsPage.jsx",
-          "name": "SettingsPage.jsx",
-          "size": 19652,
-          "extension": ".jsx"
         }
       ]
     },
@@ -264,7 +270,7 @@
       "language": "JSON",
       "file_count": 20,
       "total_bytes": 1220731,
-      "percentage": 4.48,
+      "percentage": 4.46,
       "files": [
         {
           "path": ".agents/skills/impeccable/scripts/data/font-index.json",
@@ -329,15 +335,83 @@
       ]
     },
     {
+      "language": "Python",
+      "file_count": 98,
+      "total_bytes": 1104385,
+      "percentage": 4.04,
+      "files": [
+        {
+          "path": "backend/src/modules/syllabus/router.py",
+          "name": "router.py",
+          "size": 76154,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/tests/test_syllabus_processing.py",
+          "name": "test_syllabus_processing.py",
+          "size": 74553,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/tests/test_account_api.py",
+          "name": "test_account_api.py",
+          "size": 40113,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/src/modules/syllabus/extraction.py",
+          "name": "extraction.py",
+          "size": 37773,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/src/database/models.py",
+          "name": "models.py",
+          "size": 35246,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/src/modules/events/collector.py",
+          "name": "collector.py",
+          "size": 30271,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/tests/test_security_database.py",
+          "name": "test_security_database.py",
+          "size": 28516,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/src/modules/events/router.py",
+          "name": "router.py",
+          "size": 28137,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/tests/test_syllabus_preparation.py",
+          "name": "test_syllabus_preparation.py",
+          "size": 26709,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/src/modules/account/repository.py",
+          "name": "repository.py",
+          "size": 26669,
+          "extension": ".py"
+        }
+      ]
+    },
+    {
       "language": "Markdown",
       "file_count": 126,
-      "total_bytes": 1073738,
-      "percentage": 3.94,
+      "total_bytes": 1082393,
+      "percentage": 3.96,
       "files": [
         {
           "path": "docs/processo/uso-de-ia.md",
           "name": "uso-de-ia.md",
-          "size": 56969,
+          "size": 58861,
           "extension": ".md"
         },
         {
@@ -391,76 +465,8 @@
         {
           "path": "docs/arquitetura/banco-de-dados.md",
           "name": "banco-de-dados.md",
-          "size": 21917,
+          "size": 22101,
           "extension": ".md"
-        }
-      ]
-    },
-    {
-      "language": "Python",
-      "file_count": 95,
-      "total_bytes": 1026978,
-      "percentage": 3.77,
-      "files": [
-        {
-          "path": "backend/src/modules/syllabus/router.py",
-          "name": "router.py",
-          "size": 70764,
-          "extension": ".py"
-        },
-        {
-          "path": "backend/tests/test_syllabus_processing.py",
-          "name": "test_syllabus_processing.py",
-          "size": 59534,
-          "extension": ".py"
-        },
-        {
-          "path": "backend/tests/test_account_api.py",
-          "name": "test_account_api.py",
-          "size": 40062,
-          "extension": ".py"
-        },
-        {
-          "path": "backend/src/database/models.py",
-          "name": "models.py",
-          "size": 34965,
-          "extension": ".py"
-        },
-        {
-          "path": "backend/src/modules/syllabus/extraction.py",
-          "name": "extraction.py",
-          "size": 31963,
-          "extension": ".py"
-        },
-        {
-          "path": "backend/src/modules/events/collector.py",
-          "name": "collector.py",
-          "size": 29371,
-          "extension": ".py"
-        },
-        {
-          "path": "backend/tests/test_security_database.py",
-          "name": "test_security_database.py",
-          "size": 28335,
-          "extension": ".py"
-        },
-        {
-          "path": "backend/src/modules/events/router.py",
-          "name": "router.py",
-          "size": 27104,
-          "extension": ".py"
-        },
-        {
-          "path": "backend/src/modules/account/repository.py",
-          "name": "repository.py",
-          "size": 26099,
-          "extension": ".py"
-        },
-        {
-          "path": "backend/tests/test_syllabus_preparation.py",
-          "name": "test_syllabus_preparation.py",
-          "size": 25745,
-          "extension": ".py"
         }
       ]
     },
@@ -468,7 +474,7 @@
       "language": "SQL",
       "file_count": 53,
       "total_bytes": 257917,
-      "percentage": 0.95,
+      "percentage": 0.94,
       "files": [
         {
           "path": "supabase/migrations/20261111140000_eventos_datas_e_coleta.sql",
@@ -535,25 +541,25 @@
     {
       "language": "CSS",
       "file_count": 7,
-      "total_bytes": 135697,
+      "total_bytes": 136746,
       "percentage": 0.5,
       "files": [
         {
           "path": "frontend/src/styles/global.css",
           "name": "global.css",
-          "size": 51244,
+          "size": 52296,
           "extension": ".css"
         },
         {
           "path": "frontend/src/styles/semester-plans.css",
           "name": "semester-plans.css",
-          "size": 39271,
+          "size": 39045,
           "extension": ".css"
         },
         {
           "path": "frontend/src/styles/management.css",
           "name": "management.css",
-          "size": 31454,
+          "size": 31677,
           "extension": ".css"
         },
         {
@@ -623,13 +629,13 @@
     {
       "language": "No Extension",
       "file_count": 5,
-      "total_bytes": 20100,
-      "percentage": 0.07,
+      "total_bytes": 22541,
+      "percentage": 0.08,
       "files": [
         {
           "path": "Makefile",
           "name": "Makefile",
-          "size": 10126,
+          "size": 12567,
           "extension": ""
         },
         {
@@ -661,7 +667,7 @@
     {
       "language": "YAML",
       "file_count": 7,
-      "total_bytes": 18530,
+      "total_bytes": 19344,
       "percentage": 0.07,
       "files": [
         {
@@ -673,7 +679,7 @@
         {
           "path": ".github/workflows/production-jobs.yml",
           "name": "production-jobs.yml",
-          "size": 3843,
+          "size": 4167,
           "extension": ".yml"
         },
         {
@@ -683,16 +689,16 @@
           "extension": ".yml"
         },
         {
+          "path": ".github/workflows/app-ci.yml",
+          "name": "app-ci.yml",
+          "size": 1893,
+          "extension": ".yml"
+        },
+        {
           "path": "render.yaml",
           "name": "render.yaml",
           "size": 1804,
           "extension": ".yaml"
-        },
-        {
-          "path": ".github/workflows/app-ci.yml",
-          "name": "app-ci.yml",
-          "size": 1403,
-          "extension": ".yml"
         },
         {
           "path": ".github/workflows/docs.yml",
@@ -753,13 +759,13 @@
     {
       "language": "Git Ignore",
       "file_count": 2,
-      "total_bytes": 784,
+      "total_bytes": 875,
       "percentage": 0.0,
       "files": [
         {
           "path": ".gitignore",
           "name": ".gitignore",
-          "size": 712,
+          "size": 803,
           "extension": ".gitignore"
         },
         {
@@ -787,7 +793,7 @@
     {
       "language": "Text",
       "file_count": 3,
-      "total_bytes": 239,
+      "total_bytes": 250,
       "percentage": 0.0,
       "files": [
         {
@@ -805,14 +811,14 @@
         {
           "path": "backend/requirements-dev.txt",
           "name": "requirements-dev.txt",
-          "size": 27,
+          "size": 38,
           "extension": ".txt"
         }
       ]
     }
   ],
   "_metadata": {
-    "extracted_at": "2026-11-28T14:59:36.922817+00:00",
+    "extracted_at": "2026-11-29T15:03:01.340867+00:00",
     "file_path": "data/silver/language_analysis_2026-2-AgendaUnB.json"
   }
 }
