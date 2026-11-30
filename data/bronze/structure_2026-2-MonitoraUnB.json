@@ -2,7 +2,7 @@
   "owner": "unb-mds",
   "repository": "2026-2-MonitoraUnB",
   "branch": "main",
-  "sha": "4917f8b8896d9119b9c8b50069ee01fd2d651e32",
+  "sha": "7a706917ebc6a92e098179d59a413b7b98255b40",
   "tree": [
     {
       "name": ".env.example",
@@ -48,7 +48,7 @@
       "name": "backend",
       "path": "backend",
       "type": "directory",
-      "sha": "5bb6c5f5fb1e4b3a30d398d93fac2d45bdee2bb1",
+      "sha": "73f1f67da78d07f9e52d59e3a542abc567dd627c",
       "mode": "040000",
       "children": []
     },
@@ -76,10 +76,10 @@
       "name": "config.py",
       "path": "backend/config.py",
       "type": "file",
-      "sha": "5ca7170470ddd3fd2da00550562a41daba2d6afe",
+      "sha": "1ed3bafa88f168f22de4ffcec3530ff6b269b651",
       "mode": "100644",
       "extension": ".py",
-      "size": 1485,
+      "size": 1590,
       "is_binary": false
     },
     {
@@ -346,7 +346,7 @@
       "name": "routers",
       "path": "backend/routers",
       "type": "directory",
-      "sha": "a33c2999235f992a874b2e372af07c1f02e39654",
+      "sha": "97340235acf5eb690c3d4ef87d1d88d8518364af",
       "mode": "040000",
       "children": []
     },
@@ -404,10 +404,10 @@
       "name": "inscricoes.py",
       "path": "backend/routers/inscricoes.py",
       "type": "file",
-      "sha": "ad6b10d4fa19d8cefd02e022bbac0ae60e578161",
+      "sha": "7d0b8a5c7bd9f872d45385c2b248e38bdf0d3016",
       "mode": "100644",
       "extension": ".py",
-      "size": 7001,
+      "size": 12252,
       "is_binary": false
     },
     {
@@ -548,7 +548,7 @@
       "name": "services",
       "path": "backend/services",
       "type": "directory",
-      "sha": "12f4bdc6868f30cc111ec9a733106747e193de94",
+      "sha": "0ebf708d7c25e29892635361b6b67402ffb8b852",
       "mode": "040000",
       "children": []
     },
@@ -671,6 +671,16 @@
       "is_binary": false
     },
     {
+      "name": "resultados_service.py",
+      "path": "backend/services/resultados_service.py",
+      "type": "file",
+      "sha": "77d1c7b7560abca33166d754f78a1ee43d6dcc29",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 1510,
+      "is_binary": false
+    },
+    {
       "name": "scraping_service.py",
       "path": "backend/services/scraping_service.py",
       "type": "file",
@@ -694,7 +704,7 @@
       "name": "tests",
       "path": "backend/tests",
       "type": "directory",
-      "sha": "78d159fa23c01c13403f1bf6e8d1360cdb22a40c",
+      "sha": "7dccd4d84db69e4bc92e40a04f876517a60bf1ed",
       "mode": "040000",
       "children": []
     },
@@ -719,6 +729,26 @@
       "is_binary": false
     },
     {
+      "name": "test_inscricoes_email.py",
+      "path": "backend/tests/test_inscricoes_email.py",
+      "type": "file",
+      "sha": "141116b23a7b76fb923b2a85490784b40b935e62",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 2866,
+      "is_binary": false
+    },
+    {
+      "name": "test_inscricoes_resultados_email.py",
+      "path": "backend/tests/test_inscricoes_resultados_email.py",
+      "type": "file",
+      "sha": "ded92e95ff7c45290615c450970aaa5e10d080cc",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 4765,
+      "is_binary": false
+    },
+    {
       "name": "test_spreadsheet_service.py",
       "path": "backend/tests/test_spreadsheet_service.py",
       "type": "file",
@@ -732,10 +762,10 @@
       "name": "compose.yaml",
       "path": "compose.yaml",
       "type": "file",
-      "sha": "ef0851cab6fcee8feeaf9515bcedd518b7b39e7b",
+      "sha": "e03c9d592758e8a9e0aee2fc6f132cbe8db0bb6a",
       "mode": "100644",
       "extension": ".yaml",
-      "size": 2824,
+      "size": 2947,
       "is_binary": false
     },
     {
@@ -1124,7 +1154,7 @@
       "name": "front-end",
       "path": "front-end",
       "type": "directory",
-      "sha": "58a3512212ce19fefe0a3db4cdf70dad053442c8",
+      "sha": "a005eb1cfdf5094550129af69515050151956bfb",
       "mode": "040000",
       "children": []
     },
@@ -1180,7 +1210,7 @@
       "name": "pages",
       "path": "front-end/pages",
       "type": "directory",
-      "sha": "e5262b65be0f988689a3d4ad0b6228a1d8771af5",
+      "sha": "6af70caae625cb9448dc96e61ef5829351d19503",
       "mode": "040000",
       "children": []
     },
@@ -1248,10 +1278,10 @@
       "name": "revisao.html",
       "path": "front-end/pages/revisao.html",
       "type": "file",
-      "sha": "029a218df5015e4bfb535812edb480f837a16f61",
+      "sha": "6d60090a6a00c65d0246ffa2187e13c28697e24a",
       "mode": "100644",
       "extension": ".html",
-      "size": 3142,
+      "size": 3130,
       "is_binary": false
     },
     {
@@ -1268,7 +1298,7 @@
       "name": "src",
       "path": "front-end/src",
       "type": "directory",
-      "sha": "a1c7a3421bf8e6802505bca73f318a1fd4658353",
+      "sha": "3e4daf2d8d6acc3fabb52f29b29ccbb1652b8573",
       "mode": "040000",
       "children": []
     },
@@ -1276,7 +1306,7 @@
       "name": "pages",
       "path": "front-end/src/pages",
       "type": "directory",
-      "sha": "dc08c4ff0911c1012c5a1b951d7dd3e61c01c4a9",
+      "sha": "b18235e6e62a6405b54886ab8f1dfdbe124ba9a3",
       "mode": "040000",
       "children": []
     },
@@ -1354,10 +1384,10 @@
       "name": "revisao.ts",
       "path": "front-end/src/pages/revisao.ts",
       "type": "file",
-      "sha": "61b71f5e95f1571b124b6068d1601b512eb6fd6e",
+      "sha": "6b0ac8c5834e2c418c33213ac9117a48892407ec",
       "mode": "100644",
       "extension": ".ts",
-      "size": 1647,
+      "size": 1674,
       "is_binary": false
     },
     {
@@ -1652,9 +1682,9 @@
     }
   ],
   "truncated": false,
-  "extracted_at": "2026-11-29T15:02:09.678810+00:00",
+  "extracted_at": "2026-11-30T17:47:11.898232+00:00",
   "method": "rest",
-  "total_items": 170,
+  "total_items": 173,
   "repository_metadata": {
     "id": 1338352709,
     "full_name": "unb-mds/2026-2-MonitoraUnB",
@@ -1662,9 +1692,9 @@
     "created_at": "2026-08-18T11:59:00Z",
     "updated_at": "2026-11-19T03:23:06Z",
     "language": "Python",
-    "size": 1124,
+    "size": 1096,
     "stars": 4,
     "forks": 0,
-    "open_issues": 0
+    "open_issues": 1
   }
 }

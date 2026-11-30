@@ -2,7 +2,7 @@
   "owner": "unb-mds",
   "repository": "2026-2-Followw",
   "branch": "main",
-  "sha": "a94bdb510ce47836f759feefbf72d57aec023686",
+  "sha": "f9cba1eaddede94052ec2114657049d3d0756780",
   "tree": [
     {
       "name": ".agents",
@@ -152,7 +152,7 @@
       "name": ".claude",
       "path": ".claude",
       "type": "directory",
-      "sha": "dd006371b0eb7bcc1da6c118503c0ec38c1ea7f6",
+      "sha": "e924c4b279c2a034877c8ba1d605adcc2ad88c8d",
       "mode": "040000",
       "children": []
     },
@@ -160,10 +160,10 @@
       "name": "launch.json",
       "path": ".claude/launch.json",
       "type": "file",
-      "sha": "e02fd448d7f1d1885870604c28864fb13e710f36",
+      "sha": "98d24dd3183a42abe46bf0104ce87eb8fe32e970",
       "mode": "100644",
       "extension": ".json",
-      "size": 227,
+      "size": 387,
       "is_binary": false
     },
     {
@@ -382,7 +382,7 @@
       "name": "apps",
       "path": "apps",
       "type": "directory",
-      "sha": "f133205774ae8c0f8b1a770ffce6c93bb1ec2a77",
+      "sha": "2115caa052822d23c912b7e6f8da3f5a687f16c7",
       "mode": "040000",
       "children": []
     },
@@ -390,7 +390,7 @@
       "name": "api",
       "path": "apps/api",
       "type": "directory",
-      "sha": "42d5a9719c09ecc1a0929a79790f52382fd03fe1",
+      "sha": "b36a6dbe4b2c4c1ba5a14cad04c8f3a2d7a168cc",
       "mode": "040000",
       "children": []
     },
@@ -418,7 +418,7 @@
       "name": "api",
       "path": "apps/api/api",
       "type": "directory",
-      "sha": "03ea9383f8f4356da337516b4aa030285636d589",
+      "sha": "071881a13121bbcea9014443d8292560732ae21a",
       "mode": "040000",
       "children": []
     },
@@ -456,10 +456,10 @@
       "name": "cookies.py",
       "path": "apps/api/api/cookies.py",
       "type": "file",
-      "sha": "65a0c012de89114d42fe950753f90098dad52ad0",
+      "sha": "2229b5a55c6aeb9942c2fb2f03bd2c9476921463",
       "mode": "100644",
       "extension": ".py",
-      "size": 4006,
+      "size": 4372,
       "is_binary": false
     },
     {
@@ -494,7 +494,7 @@
       "name": "db",
       "path": "apps/api/api/db",
       "type": "directory",
-      "sha": "7617d65951dfabbaa73042b2accc795032aba3a9",
+      "sha": "7db8153b3e5277c52112258a56c85d8d519e94bb",
       "mode": "040000",
       "children": []
     },
@@ -552,10 +552,10 @@
       "name": "models.py",
       "path": "apps/api/api/db/models.py",
       "type": "file",
-      "sha": "c494318d6f1293212ec15da3b48825f319c89584",
+      "sha": "1782d7837c275424f10c20cefa9c85174477fcaf",
       "mode": "100644",
       "extension": ".py",
-      "size": 19898,
+      "size": 20350,
       "is_binary": false
     },
     {
@@ -730,7 +730,7 @@
       "name": "modules",
       "path": "apps/api/api/modules",
       "type": "directory",
-      "sha": "b2273e441a2f16de444cc2dd142583cf9c0a5096",
+      "sha": "e6a5c9a6a7c9ce37b2af0312a37657d0126a96e2",
       "mode": "040000",
       "children": []
     },
@@ -738,7 +738,7 @@
       "name": "auth",
       "path": "apps/api/api/modules/auth",
       "type": "directory",
-      "sha": "1c10674ef4f83c850764cf88913856d56503b87e",
+      "sha": "2a73f3d096af27b7afea1bfd27683b492a3d3b0d",
       "mode": "040000",
       "children": []
     },
@@ -756,10 +756,20 @@
       "name": "router.py",
       "path": "apps/api/api/modules/auth/router.py",
       "type": "file",
-      "sha": "9c8420815de6f8ba95a4f4c10b992188ce3d33f7",
+      "sha": "a9a477eab4b155cf7117069d20179b2760fbd350",
       "mode": "100644",
       "extension": ".py",
-      "size": 2368,
+      "size": 1746,
+      "is_binary": false
+    },
+    {
+      "name": "session.py",
+      "path": "apps/api/api/modules/auth/session.py",
+      "type": "file",
+      "sha": "419882ee55f14b2b616a1dc33b0c6d1f5a7c8f70",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 1410,
       "is_binary": false
     },
     {
@@ -862,9 +872,19 @@
       "name": "me",
       "path": "apps/api/api/modules/me",
       "type": "directory",
-      "sha": "82828ee4159ff88983ef50cc28701414edcd3434",
+      "sha": "e0437794c8227aec773f8f9889500938f15b92d4",
       "mode": "040000",
       "children": []
+    },
+    {
+      "name": "deletion.py",
+      "path": "apps/api/api/modules/me/deletion.py",
+      "type": "file",
+      "sha": "51676564b14fc6f9da5960215cc547635305acc1",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 2888,
+      "is_binary": false
     },
     {
       "name": "edit.py",
@@ -910,20 +930,20 @@
       "name": "repository.py",
       "path": "apps/api/api/modules/me/repository.py",
       "type": "file",
-      "sha": "e63505d28aa95bcd4bad7248dd5ec00d64c7f667",
+      "sha": "f42b81179e849886234c656bdef76f1bbcaf8944",
       "mode": "100644",
       "extension": ".py",
-      "size": 8032,
+      "size": 8133,
       "is_binary": false
     },
     {
       "name": "router.py",
       "path": "apps/api/api/modules/me/router.py",
       "type": "file",
-      "sha": "11fabd4529949541065c7ee12bf28e6b09dcbe24",
+      "sha": "5955d970ffb3ba216a1b203e14777fe8ac9b5a8e",
       "mode": "100644",
       "extension": ".py",
-      "size": 10132,
+      "size": 10805,
       "is_binary": false
     },
     {
@@ -980,7 +1000,7 @@
       "name": "oauth",
       "path": "apps/api/api/modules/oauth",
       "type": "directory",
-      "sha": "6cfe60866efc3410ab494a6c162a04c3a8cca54a",
+      "sha": "54c1175203ccf7f6922a2d1e14699f984b4de24a",
       "mode": "040000",
       "children": []
     },
@@ -1008,10 +1028,10 @@
       "name": "authorization_router.py",
       "path": "apps/api/api/modules/oauth/authorization_router.py",
       "type": "file",
-      "sha": "a2f8cb8eddc7922fb7ba446baf54e538a2d6bc6d",
+      "sha": "ef1a8110b4aeaf1a4718d723dca9369eb740de9c",
       "mode": "100644",
       "extension": ".py",
-      "size": 3714,
+      "size": 3749,
       "is_binary": false
     },
     {
@@ -1432,10 +1452,10 @@
       "name": "rate_limit.py",
       "path": "apps/api/api/rate_limit.py",
       "type": "file",
-      "sha": "0997c4a42d0018036c664f699d198890b1a53cc3",
+      "sha": "902b399133250f3a8d50bf5615b88b2c5de648ee",
       "mode": "100644",
       "extension": ".py",
-      "size": 5643,
+      "size": 5722,
       "is_binary": false
     },
     {
@@ -1462,10 +1482,10 @@
       "name": "sigaa.py",
       "path": "apps/api/api/sigaa.py",
       "type": "file",
-      "sha": "a8ffe995be5685f40e74f225fd948ed47c977ba4",
+      "sha": "5149a01bc7fa283a6e5cd607efaff42942b3097b",
       "mode": "100644",
       "extension": ".py",
-      "size": 5343,
+      "size": 5566,
       "is_binary": false
     },
     {
@@ -1530,7 +1550,7 @@
       "name": "tests",
       "path": "apps/api/tests",
       "type": "directory",
-      "sha": "39594b0ca35577eddc4bd55fe66a7c1eb58a06d4",
+      "sha": "2ea5bb893c11fb7d0a50624b60b1efc32e3f42fe",
       "mode": "040000",
       "children": []
     },
@@ -1538,17 +1558,17 @@
       "name": "conftest.py",
       "path": "apps/api/tests/conftest.py",
       "type": "file",
-      "sha": "bd5c8e8cfd5efd66895a778eace0502eb5901978",
+      "sha": "650d9d0a116df5b63dbe6530f7772c0fe6f44cbd",
       "mode": "100644",
       "extension": ".py",
-      "size": 3218,
+      "size": 3381,
       "is_binary": false
     },
     {
       "name": "integration",
       "path": "apps/api/tests/integration",
       "type": "directory",
-      "sha": "e55d2bed7f8f4ee000426a08574e760853688733",
+      "sha": "ffc2c8d9110b8c7e0aaa6c600cd3a9c1b725bff9",
       "mode": "040000",
       "children": []
     },
@@ -1563,10 +1583,68 @@
       "is_binary": false
     },
     {
+      "name": "account_deletion",
+      "path": "apps/api/tests/integration/account_deletion",
+      "type": "directory",
+      "sha": "57749ef3dd52bf34ea5549e6d6c0a21cefc245bd",
+      "mode": "040000",
+      "children": []
+    },
+    {
+      "name": "conftest.py",
+      "path": "apps/api/tests/integration/account_deletion/conftest.py",
+      "type": "file",
+      "sha": "0f15e8921565ac96a9fc28885ac3bfaf83ac9845",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 5020,
+      "is_binary": false
+    },
+    {
+      "name": "helpers.py",
+      "path": "apps/api/tests/integration/account_deletion/helpers.py",
+      "type": "file",
+      "sha": "c333253653b6ad2513abe8df1bf76c17d4ba9504",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 915,
+      "is_binary": false
+    },
+    {
+      "name": "test_concorrencia.py",
+      "path": "apps/api/tests/integration/account_deletion/test_concorrencia.py",
+      "type": "file",
+      "sha": "298beadd6d71b662c4c229dbc3058c5910580767",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 2999,
+      "is_binary": false
+    },
+    {
+      "name": "test_exclusao.py",
+      "path": "apps/api/tests/integration/account_deletion/test_exclusao.py",
+      "type": "file",
+      "sha": "d6d196f7d4dd81df10f4b6c835588fac7051b4b1",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 7721,
+      "is_binary": false
+    },
+    {
+      "name": "test_oauth.py",
+      "path": "apps/api/tests/integration/account_deletion/test_oauth.py",
+      "type": "file",
+      "sha": "08d62e05d4c72acc99a21b0279e598bd4a5ede24",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 4187,
+      "is_binary": false
+    },
+    {
       "name": "auth",
       "path": "apps/api/tests/integration/auth",
       "type": "directory",
-      "sha": "24711ae1478985bc8e37c75d0907ee72e165561b",
+      "sha": "15be68dcb11c3d89ff0865365eaebc5ecfb80700",
       "mode": "040000",
       "children": []
     },
@@ -1584,10 +1662,10 @@
       "name": "test_auth.py",
       "path": "apps/api/tests/integration/auth/test_auth.py",
       "type": "file",
-      "sha": "8e452f85d2fee59a3ec452e5aca561173d553cbd",
+      "sha": "fe121e75abedac6dcaabb8f736fdd356d6e15374",
       "mode": "100644",
       "extension": ".py",
-      "size": 11908,
+      "size": 11909,
       "is_binary": false
     },
     {
@@ -2310,7 +2388,7 @@
       "name": "rate_limit",
       "path": "apps/api/tests/integration/rate_limit",
       "type": "directory",
-      "sha": "84ba1cbee22f4bd10844d24f8126bbced5c6219f",
+      "sha": "d44b83c97dce714769501970a09cd2de5947c652",
       "mode": "040000",
       "children": []
     },
@@ -2328,10 +2406,10 @@
       "name": "test_rate_limit.py",
       "path": "apps/api/tests/integration/rate_limit/test_rate_limit.py",
       "type": "file",
-      "sha": "16afc01b65d58908917c14693c5d57962e6b78ca",
+      "sha": "a980b5a16698133176a6c40fa866be583065fe0e",
       "mode": "100644",
       "extension": ".py",
-      "size": 14141,
+      "size": 15127,
       "is_binary": false
     },
     {
@@ -2690,10 +2768,10 @@
       "name": "test_restaurant.py",
       "path": "apps/api/tests/integration/test_restaurant.py",
       "type": "file",
-      "sha": "0460fc985510d782afbf8d9d8b467290e76b5bbe",
+      "sha": "4104ce7091eb062d35159db938ea38cf4f7d10c3",
       "mode": "100644",
       "extension": ".py",
-      "size": 24066,
+      "size": 24391,
       "is_binary": false
     },
     {
@@ -2730,7 +2808,7 @@
       "name": "unit",
       "path": "apps/api/tests/unit",
       "type": "directory",
-      "sha": "31722bf99d8c656e7a8da01c0d9a83e3d04c6423",
+      "sha": "f4931408b34328e3f01619153705ffa4f9821164",
       "mode": "040000",
       "children": []
     },
@@ -2826,10 +2904,10 @@
       "name": "test_cookies.py",
       "path": "apps/api/tests/unit/test_cookies.py",
       "type": "file",
-      "sha": "7d9f08fd02d07ce8a867e56f08058252de09df87",
+      "sha": "0f4639581081e2902af02357bfb505bb9ff55da9",
       "mode": "100644",
       "extension": ".py",
-      "size": 13355,
+      "size": 13537,
       "is_binary": false
     },
     {
@@ -2866,7 +2944,7 @@
       "name": "web",
       "path": "apps/web",
       "type": "directory",
-      "sha": "9ece488c97f2b55999056d1cb9605fd1aae6ccdb",
+      "sha": "bdfe27f04c9cf8ffc5b8d9da7e4958418e616a8c",
       "mode": "040000",
       "children": []
     },
@@ -2932,7 +3010,7 @@
       "name": "package.json",
       "path": "apps/web/package.json",
       "type": "file",
-      "sha": "be0ca5be99a9dd6733f661570cb0b08bd888f094",
+      "sha": "fd5ceb1d120312b9e5f67118f1f39ed47268429b",
       "mode": "100644",
       "extension": ".json",
       "size": 2175,
@@ -3136,7 +3214,7 @@
       "name": "src",
       "path": "apps/web/src",
       "type": "directory",
-      "sha": "cddb5379b080945f76b82e612791b3e8c1fc8920",
+      "sha": "4ea6405ba132d2691d64b66c6855b6a87f853265",
       "mode": "040000",
       "children": []
     },
@@ -3162,7 +3240,7 @@
       "name": "components",
       "path": "apps/web/src/components",
       "type": "directory",
-      "sha": "feb50e956c6bd688b606ca032b6bc22c614be2cb",
+      "sha": "634f7581e3046789e94d87d36b5b559a996a5a1c",
       "mode": "040000",
       "children": []
     },
@@ -4400,7 +4478,7 @@
       "name": "settings",
       "path": "apps/web/src/components/settings",
       "type": "directory",
-      "sha": "ac8dadbb3ca30c231f84eaed614188098c0acda2",
+      "sha": "12dd8d30f2ab84cd4e1884517c1dbdfc9a5265c3",
       "mode": "040000",
       "children": []
     },
@@ -4422,6 +4500,26 @@
       "mode": "100644",
       "extension": ".tsx",
       "size": 3408,
+      "is_binary": false
+    },
+    {
+      "name": "DeleteAccountForm.tsx",
+      "path": "apps/web/src/components/settings/DeleteAccountForm.tsx",
+      "type": "file",
+      "sha": "61331fc9d968f19bebe7da318c1b3a57e6c38a55",
+      "mode": "100644",
+      "extension": ".tsx",
+      "size": 5165,
+      "is_binary": false
+    },
+    {
+      "name": "DeleteAccountLink.tsx",
+      "path": "apps/web/src/components/settings/DeleteAccountLink.tsx",
+      "type": "file",
+      "sha": "3dea6946f830add11f453b58ce8368374862c2c6",
+      "mode": "100644",
+      "extension": ".tsx",
+      "size": 1087,
       "is_binary": false
     },
     {
@@ -4776,7 +4874,7 @@
       "name": "integrations",
       "path": "apps/web/src/integrations",
       "type": "directory",
-      "sha": "12042c9be55359055b04c863a4584dceeee80d9c",
+      "sha": "88c162a74117c876a2e4e6ef2621560a9ea8adfd",
       "mode": "040000",
       "children": []
     },
@@ -4784,7 +4882,7 @@
       "name": "offline",
       "path": "apps/web/src/integrations/offline",
       "type": "directory",
-      "sha": "e470e5cdd2627e654e0a4f334cf472e6b2e1f0a8",
+      "sha": "37b51fda291e25c4cd6233e380c60035679c8acb",
       "mode": "040000",
       "children": []
     },
@@ -4832,10 +4930,10 @@
       "name": "use-offline-support.ts",
       "path": "apps/web/src/integrations/offline/use-offline-support.ts",
       "type": "file",
-      "sha": "1da2bd207aaacb9e6ed742fb12550cc9e79922e3",
+      "sha": "91eef7ade79596af7eaca7a39cede2fd9f3d9bce",
       "mode": "100644",
       "extension": ".ts",
-      "size": 2505,
+      "size": 2568,
       "is_binary": false
     },
     {
@@ -5164,7 +5262,7 @@
       "name": "queries",
       "path": "apps/web/src/queries",
       "type": "directory",
-      "sha": "835a1e767890060c7eeac96509dcbbeca69aad06",
+      "sha": "1bb5689b496dce18f65e4ab383913f534abbcaab",
       "mode": "040000",
       "children": []
     },
@@ -5172,10 +5270,10 @@
       "name": "auth.ts",
       "path": "apps/web/src/queries/auth.ts",
       "type": "file",
-      "sha": "7e6620204838cce0052d7c8277048370adacef76",
+      "sha": "3172a913bf71044b4ca8fb64bf8d73f934967c29",
       "mode": "100644",
       "extension": ".ts",
-      "size": 4009,
+      "size": 5738,
       "is_binary": false
     },
     {
@@ -5292,10 +5390,10 @@
       "name": "routeTree.gen.ts",
       "path": "apps/web/src/routeTree.gen.ts",
       "type": "file",
-      "sha": "d69e156d84215b1aa3192a06ae6ce81fbd5393fc",
+      "sha": "2d032672883aa2bb26c86ac55eb60fd6a906ef01",
       "mode": "100644",
       "extension": ".ts",
-      "size": 13618,
+      "size": 14356,
       "is_binary": false
     },
     {
@@ -5312,7 +5410,7 @@
       "name": "routes",
       "path": "apps/web/src/routes",
       "type": "directory",
-      "sha": "a61bd06a2ff86b4402c0d5399ef5e5e317134085",
+      "sha": "0f826a0e70ed87465c016dccae90822fb2445dc3",
       "mode": "040000",
       "children": []
     },
@@ -5330,10 +5428,10 @@
       "name": "__root.tsx",
       "path": "apps/web/src/routes/__root.tsx",
       "type": "file",
-      "sha": "28bb29da4994fa778360e107d5bc5baf6635405f",
+      "sha": "3e224caf139c524007ea7978bb140de4942f9fea",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 3456,
+      "size": 3697,
       "is_binary": false
     },
     {
@@ -5350,7 +5448,7 @@
       "name": "_app",
       "path": "apps/web/src/routes/_app",
       "type": "directory",
-      "sha": "a2bd58718cdbf194dfe575495569e60c0898464d",
+      "sha": "88adad155637f9320d0d43531cbea8ad3bfc829d",
       "mode": "040000",
       "children": []
     },
@@ -5368,10 +5466,10 @@
       "name": "configuracoes.tsx",
       "path": "apps/web/src/routes/_app/configuracoes.tsx",
       "type": "file",
-      "sha": "caaffa594951f4f8805eed771b1ee77d12a32729",
+      "sha": "3d4f343568c6ce4494a1bb6297e65401d82b93e0",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 878,
+      "size": 989,
       "is_binary": false
     },
     {
@@ -5475,6 +5573,16 @@
       "is_binary": false
     },
     {
+      "name": "excluir-conta.tsx",
+      "path": "apps/web/src/routes/excluir-conta.tsx",
+      "type": "file",
+      "sha": "d0d40c3fbb7e527e499bad74e45dc0e4cad1c7be",
+      "mode": "100644",
+      "extension": ".tsx",
+      "size": 6348,
+      "is_binary": false
+    },
+    {
       "name": "login.tsx",
       "path": "apps/web/src/routes/login.tsx",
       "type": "file",
@@ -5488,10 +5596,10 @@
       "name": "privacidade.tsx",
       "path": "apps/web/src/routes/privacidade.tsx",
       "type": "file",
-      "sha": "b5d56c522a7aacaf317a77f820d08aac3964e5d0",
+      "sha": "570688649ed6471bac99332946665d73ecabe428",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 10085,
+      "size": 10181,
       "is_binary": false
     },
     {
@@ -5528,7 +5636,7 @@
       "name": "tests",
       "path": "apps/web/tests",
       "type": "directory",
-      "sha": "a60fe0a3c48a655e82ea5f791a6e76b0200ea244",
+      "sha": "95ecc35d6b31da3a88bb99642196a501c5759d57",
       "mode": "040000",
       "children": []
     },
@@ -5536,7 +5644,7 @@
       "name": "components",
       "path": "apps/web/tests/components",
       "type": "directory",
-      "sha": "a77ab2411dc3df630ec1b5838b2caf0aa8c8ef41",
+      "sha": "68c320e7b030593c4f84f854b033f331072df3cc",
       "mode": "040000",
       "children": []
     },
@@ -6188,7 +6296,7 @@
       "name": "search",
       "path": "apps/web/tests/components/search",
       "type": "directory",
-      "sha": "ff1d4b41a17f093e01c4541b96633a309d995a3e",
+      "sha": "79732ef1b5df21eea4bae2d8c722d86cbec5d772",
       "mode": "040000",
       "children": []
     },
@@ -6236,10 +6344,10 @@
       "name": "SubjectStatistics.test.tsx",
       "path": "apps/web/tests/components/search/SubjectStatistics.test.tsx",
       "type": "file",
-      "sha": "03ce422a92cb6e9c4f69d29cbf2ea422dfba4693",
+      "sha": "476b9bb12856f48acca63ef9489c48d059ea07be",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 6441,
+      "size": 6652,
       "is_binary": false
     },
     {
@@ -6574,7 +6682,7 @@
       "name": "queries",
       "path": "apps/web/tests/queries",
       "type": "directory",
-      "sha": "135d42e7297b0028b1e7de53faa913a2de6e0d14",
+      "sha": "b22f491b5383eaf31d089347d8a1c6a5aeeaaebe",
       "mode": "040000",
       "children": []
     },
@@ -6582,10 +6690,10 @@
       "name": "auth.test.ts",
       "path": "apps/web/tests/queries/auth.test.ts",
       "type": "file",
-      "sha": "e9ee1ea8e433b107daa5743648051fc6caf8de73",
+      "sha": "39079c68195472e303045e55cd529550f8560a79",
       "mode": "100644",
       "extension": ".ts",
-      "size": 13594,
+      "size": 15907,
       "is_binary": false
     },
     {
@@ -6710,7 +6818,7 @@
       "name": "routes",
       "path": "apps/web/tests/routes",
       "type": "directory",
-      "sha": "c414debfd7c4561fc90dd284a51d2c8b254bb7fd",
+      "sha": "5c202244f2fefbab0125948f95df2460bf196046",
       "mode": "040000",
       "children": []
     },
@@ -6722,6 +6830,44 @@
       "mode": "100644",
       "extension": ".ts",
       "size": 1417,
+      "is_binary": false
+    },
+    {
+      "name": "account-deletion",
+      "path": "apps/web/tests/routes/account-deletion",
+      "type": "directory",
+      "sha": "568f2f8f4e0a4100b5240b87707332dc27e0fcdf",
+      "mode": "040000",
+      "children": []
+    },
+    {
+      "name": "confirmation.test.tsx",
+      "path": "apps/web/tests/routes/account-deletion/confirmation.test.tsx",
+      "type": "file",
+      "sha": "9bac12f920ac70eed6773cef2387cdfb9585ba0c",
+      "mode": "100644",
+      "extension": ".tsx",
+      "size": 5765,
+      "is_binary": false
+    },
+    {
+      "name": "helpers.tsx",
+      "path": "apps/web/tests/routes/account-deletion/helpers.tsx",
+      "type": "file",
+      "sha": "5dfbd6c14633df5aa20bc1c0279e94eb32421ea3",
+      "mode": "100644",
+      "extension": ".tsx",
+      "size": 3917,
+      "is_binary": false
+    },
+    {
+      "name": "page.test.tsx",
+      "path": "apps/web/tests/routes/account-deletion/page.test.tsx",
+      "type": "file",
+      "sha": "0d7dee4a9e0c04507af83efc6556d54342d9fa2b",
+      "mode": "100644",
+      "extension": ".tsx",
+      "size": 2549,
       "is_binary": false
     },
     {
@@ -6828,20 +6974,20 @@
       "name": "oauth-settings.test.tsx",
       "path": "apps/web/tests/routes/oauth-settings.test.tsx",
       "type": "file",
-      "sha": "f737ae347f13aee6f9ea95526f6d8c8d3fa571f7",
+      "sha": "7c5c53a9117fdae16e745808141c689a19b2628a",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 3463,
+      "size": 3574,
       "is_binary": false
     },
     {
       "name": "privacidade.test.tsx",
       "path": "apps/web/tests/routes/privacidade.test.tsx",
       "type": "file",
-      "sha": "6ce9efeab96ccf0de41693edcecd6d566ef4f115",
+      "sha": "e6f3b92a8a86179cdad27da794c893a1766ad02c",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 4076,
+      "size": 4132,
       "is_binary": false
     },
     {
@@ -7036,7 +7182,7 @@
       "name": "bun.lock",
       "path": "bun.lock",
       "type": "file",
-      "sha": "b020594ad91e84e6ad27410027fb3d0627bfdc47",
+      "sha": "cdc7d94bab68601b660848cd70ec73648f45aa33",
       "mode": "100644",
       "extension": ".lock",
       "size": 250041,
@@ -7066,7 +7212,7 @@
       "name": "docs",
       "path": "docs",
       "type": "directory",
-      "sha": "d211339eede35af13681ec8662e69bcfd946f469",
+      "sha": "cbf59c6c6814e0a4d2b3fb4a1b78ec6420248740",
       "mode": "040000",
       "children": []
     },
@@ -7328,10 +7474,10 @@
       "name": "cache-e-sincronizacao.md",
       "path": "docs/cache-e-sincronizacao.md",
       "type": "file",
-      "sha": "a156cce2e2813527392d11eb3246af5e944748fc",
+      "sha": "d3b4ffceb4c5dfa541b3882b1b0f2d4e56fd0ddd",
       "mode": "100644",
       "extension": ".md",
-      "size": 13347,
+      "size": 14269,
       "is_binary": false
     },
     {
@@ -7386,10 +7532,10 @@
       "name": "docs.json",
       "path": "docs/docs.json",
       "type": "file",
-      "sha": "719bf6492320b4ab7f0189f6151f506e9562b308",
+      "sha": "afeed8ab79ee12c3aab7efa845f8a09ece601a4c",
       "mode": "100644",
       "extension": ".json",
-      "size": 1804,
+      "size": 1892,
       "is_binary": false
     },
     {
@@ -7406,7 +7552,7 @@
       "name": "mintlify",
       "path": "docs/mintlify",
       "type": "directory",
-      "sha": "61cb216d2c0846fb6b981cf65eaaf70dec3c904e",
+      "sha": "ad6c08e9ffd14756a53c40cfd83b0489c842d86a",
       "mode": "040000",
       "children": []
     },
@@ -7414,10 +7560,20 @@
       "name": "openapi.json",
       "path": "docs/mintlify/openapi.json",
       "type": "file",
-      "sha": "b9f0c6da309a8bf30f78a86d2162517e0e9139b9",
+      "sha": "c94f1bae8f6f192b1e9f8a9aec1d265187bd6901",
       "mode": "100644",
       "extension": ".json",
-      "size": 208511,
+      "size": 209103,
+      "is_binary": false
+    },
+    {
+      "name": "oauth.md",
+      "path": "docs/oauth.md",
+      "type": "file",
+      "sha": "7d67bbe1df903df9369723b668dcbcae1b3b3c12",
+      "mode": "100644",
+      "extension": ".md",
+      "size": 10223,
       "is_binary": false
     },
     {
@@ -7582,7 +7738,7 @@
       "name": "packages",
       "path": "packages",
       "type": "directory",
-      "sha": "cde3b3b017b6997029464c71e6153d58ccf6cbb1",
+      "sha": "44d6856143802f7b5d774cb7788b9c6e7dee7c62",
       "mode": "040000",
       "children": []
     },
@@ -7590,7 +7746,7 @@
       "name": "core",
       "path": "packages/core",
       "type": "directory",
-      "sha": "8908dc4951557cb770ab342ee0d400f50226007d",
+      "sha": "e5040205ff729fb1be9f4df7796ac767f62cbb84",
       "mode": "040000",
       "children": []
     },
@@ -7628,7 +7784,7 @@
       "name": "src",
       "path": "packages/core/src",
       "type": "directory",
-      "sha": "318052021d38ef530b55687542db7cb1da102eba",
+      "sha": "b11131bd7edecae75223353e704f5190cb574967",
       "mode": "040000",
       "children": []
     },
@@ -7646,7 +7802,7 @@
       "name": "lib",
       "path": "packages/core/src/lib",
       "type": "directory",
-      "sha": "178e08eead34c31a5c91848607a928fd094b6b87",
+      "sha": "fd09a551efcbc583c1a101e5f2bb2ab761581e7b",
       "mode": "040000",
       "children": []
     },
@@ -7684,10 +7840,10 @@
       "name": "contact.ts",
       "path": "packages/core/src/lib/contact.ts",
       "type": "file",
-      "sha": "b6b6469b63ca143c7884dd43d0c849e3008ae46f",
+      "sha": "a71da0d861b7e4c7e239d7373cd017d6ce1b6349",
       "mode": "100644",
       "extension": ".ts",
-      "size": 198,
+      "size": 162,
       "is_binary": false
     },
     {
@@ -8012,7 +8168,7 @@
       "name": "queries",
       "path": "packages/core/src/queries",
       "type": "directory",
-      "sha": "7d072b39bd9b8f0fab1a442295801c5c85fdbefd",
+      "sha": "57a0c9fa80154b649d221dac357d5064872f987f",
       "mode": "040000",
       "children": []
     },
@@ -8240,10 +8396,10 @@
       "name": "schema.gen.ts",
       "path": "packages/core/src/queries/schema.gen.ts",
       "type": "file",
-      "sha": "bf2cf3b88324e8a300595546de4b8c3d9be3a9f5",
+      "sha": "51b84d144ab148ec36a8d38384579eb29183c6e0",
       "mode": "100644",
       "extension": ".ts",
-      "size": 145320,
+      "size": 146763,
       "is_binary": false
     },
     {
@@ -10246,9 +10402,9 @@
     }
   ],
   "truncated": false,
-  "extracted_at": "2026-11-29T15:02:05.890255+00:00",
+  "extracted_at": "2026-11-30T17:47:05.955260+00:00",
   "method": "rest",
-  "total_items": 1055,
+  "total_items": 1071,
   "repository_metadata": {
     "id": 1338350948,
     "full_name": "unb-mds/2026-2-Followw",
@@ -10256,9 +10412,9 @@
     "created_at": "2026-08-18T11:57:01Z",
     "updated_at": "2026-11-28T03:51:27Z",
     "language": "TypeScript",
-    "size": 10803,
+    "size": 10802,
     "stars": 13,
     "forks": 5,
-    "open_issues": 7
+    "open_issues": 4
   }
 }
