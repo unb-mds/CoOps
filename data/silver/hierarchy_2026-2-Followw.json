@@ -2,7 +2,7 @@
   "repository": "2026-2-Followw",
   "owner": "unb-mds",
   "branch": "main",
-  "extracted_at": "2026-11-29T15:02:05.890255+00:00",
+  "extracted_at": "2026-11-30T17:47:05.955260+00:00",
   "hierarchy": {
     "name": "root",
     "type": "directory",
@@ -129,7 +129,7 @@
         "name": "launch.json",
         "type": "file",
         "language": "JSON",
-        "size": 227,
+        "size": 387,
         "extension": ".json",
         "path": ".claude/launch.json"
       },
@@ -363,7 +363,7 @@
         "name": "cookies.py",
         "type": "file",
         "language": "Python",
-        "size": 4006,
+        "size": 4372,
         "extension": ".py",
         "path": "apps/api/api/cookies.py"
       },
@@ -439,7 +439,7 @@
         "name": "models.py",
         "type": "file",
         "language": "Python",
-        "size": 19898,
+        "size": 20350,
         "extension": ".py",
         "path": "apps/api/api/db/models.py"
       },
@@ -601,9 +601,17 @@
         "name": "router.py",
         "type": "file",
         "language": "Python",
-        "size": 2368,
+        "size": 1746,
         "extension": ".py",
         "path": "apps/api/api/modules/auth/router.py"
+      },
+      {
+        "name": "session.py",
+        "type": "file",
+        "language": "Python",
+        "size": 1410,
+        "extension": ".py",
+        "path": "apps/api/api/modules/auth/session.py"
       },
       {
         "name": "classrooms",
@@ -688,6 +696,14 @@
         "children": []
       },
       {
+        "name": "deletion.py",
+        "type": "file",
+        "language": "Python",
+        "size": 2888,
+        "extension": ".py",
+        "path": "apps/api/api/modules/me/deletion.py"
+      },
+      {
         "name": "edit.py",
         "type": "file",
         "language": "Python",
@@ -723,7 +739,7 @@
         "name": "repository.py",
         "type": "file",
         "language": "Python",
-        "size": 8032,
+        "size": 8133,
         "extension": ".py",
         "path": "apps/api/api/modules/me/repository.py"
       },
@@ -731,7 +747,7 @@
         "name": "router.py",
         "type": "file",
         "language": "Python",
-        "size": 10132,
+        "size": 10805,
         "extension": ".py",
         "path": "apps/api/api/modules/me/router.py"
       },
@@ -801,7 +817,7 @@
         "name": "authorization_router.py",
         "type": "file",
         "language": "Python",
-        "size": 3714,
+        "size": 3749,
         "extension": ".py",
         "path": "apps/api/api/modules/oauth/authorization_router.py"
       },
@@ -1137,7 +1153,7 @@
         "name": "rate_limit.py",
         "type": "file",
         "language": "Python",
-        "size": 5643,
+        "size": 5722,
         "extension": ".py",
         "path": "apps/api/api/rate_limit.py"
       },
@@ -1161,7 +1177,7 @@
         "name": "sigaa.py",
         "type": "file",
         "language": "Python",
-        "size": 5343,
+        "size": 5566,
         "extension": ".py",
         "path": "apps/api/api/sigaa.py"
       },
@@ -1221,7 +1237,7 @@
         "name": "conftest.py",
         "type": "file",
         "language": "Python",
-        "size": 3218,
+        "size": 3381,
         "extension": ".py",
         "path": "apps/api/tests/conftest.py"
       },
@@ -1238,6 +1254,52 @@
         "size": 0,
         "extension": ".py",
         "path": "apps/api/tests/integration/__init__.py"
+      },
+      {
+        "name": "account_deletion",
+        "type": "directory",
+        "path": "apps/api/tests/integration/account_deletion",
+        "children": []
+      },
+      {
+        "name": "conftest.py",
+        "type": "file",
+        "language": "Python",
+        "size": 5020,
+        "extension": ".py",
+        "path": "apps/api/tests/integration/account_deletion/conftest.py"
+      },
+      {
+        "name": "helpers.py",
+        "type": "file",
+        "language": "Python",
+        "size": 915,
+        "extension": ".py",
+        "path": "apps/api/tests/integration/account_deletion/helpers.py"
+      },
+      {
+        "name": "test_concorrencia.py",
+        "type": "file",
+        "language": "Python",
+        "size": 2999,
+        "extension": ".py",
+        "path": "apps/api/tests/integration/account_deletion/test_concorrencia.py"
+      },
+      {
+        "name": "test_exclusao.py",
+        "type": "file",
+        "language": "Python",
+        "size": 7721,
+        "extension": ".py",
+        "path": "apps/api/tests/integration/account_deletion/test_exclusao.py"
+      },
+      {
+        "name": "test_oauth.py",
+        "type": "file",
+        "language": "Python",
+        "size": 4187,
+        "extension": ".py",
+        "path": "apps/api/tests/integration/account_deletion/test_oauth.py"
       },
       {
         "name": "auth",
@@ -1257,7 +1319,7 @@
         "name": "test_auth.py",
         "type": "file",
         "language": "Python",
-        "size": 11908,
+        "size": 11909,
         "extension": ".py",
         "path": "apps/api/tests/integration/auth/test_auth.py"
       },
@@ -1849,7 +1911,7 @@
         "name": "test_rate_limit.py",
         "type": "file",
         "language": "Python",
-        "size": 14141,
+        "size": 15127,
         "extension": ".py",
         "path": "apps/api/tests/integration/rate_limit/test_rate_limit.py"
       },
@@ -2137,7 +2199,7 @@
         "name": "test_restaurant.py",
         "type": "file",
         "language": "Python",
-        "size": 24066,
+        "size": 24391,
         "extension": ".py",
         "path": "apps/api/tests/integration/test_restaurant.py"
       },
@@ -2245,7 +2307,7 @@
         "name": "test_cookies.py",
         "type": "file",
         "language": "Python",
-        "size": 13355,
+        "size": 13537,
         "extension": ".py",
         "path": "apps/api/tests/unit/test_cookies.py"
       },
@@ -3516,6 +3578,22 @@
         "path": "apps/web/src/components/settings/ConnectedApps.tsx"
       },
       {
+        "name": "DeleteAccountForm.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 5165,
+        "extension": ".tsx",
+        "path": "apps/web/src/components/settings/DeleteAccountForm.tsx"
+      },
+      {
+        "name": "DeleteAccountLink.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 1087,
+        "extension": ".tsx",
+        "path": "apps/web/src/components/settings/DeleteAccountLink.tsx"
+      },
+      {
         "name": "DeveloperPortalLink.tsx",
         "type": "file",
         "language": "TypeScript",
@@ -3841,7 +3919,7 @@
         "name": "use-offline-support.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 2505,
+        "size": 2568,
         "extension": ".ts",
         "path": "apps/web/src/integrations/offline/use-offline-support.ts"
       },
@@ -4111,7 +4189,7 @@
         "name": "auth.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 4009,
+        "size": 5738,
         "extension": ".ts",
         "path": "apps/web/src/queries/auth.ts"
       },
@@ -4207,7 +4285,7 @@
         "name": "routeTree.gen.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 13618,
+        "size": 14356,
         "extension": ".ts",
         "path": "apps/web/src/routeTree.gen.ts"
       },
@@ -4237,7 +4315,7 @@
         "name": "__root.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 3456,
+        "size": 3697,
         "extension": ".tsx",
         "path": "apps/web/src/routes/__root.tsx"
       },
@@ -4267,7 +4345,7 @@
         "name": "configuracoes.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 878,
+        "size": 989,
         "extension": ".tsx",
         "path": "apps/web/src/routes/_app/configuracoes.tsx"
       },
@@ -4352,6 +4430,14 @@
         "path": "apps/web/src/routes/developers.tsx"
       },
       {
+        "name": "excluir-conta.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 6348,
+        "extension": ".tsx",
+        "path": "apps/web/src/routes/excluir-conta.tsx"
+      },
+      {
         "name": "login.tsx",
         "type": "file",
         "language": "TypeScript",
@@ -4363,7 +4449,7 @@
         "name": "privacidade.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 10085,
+        "size": 10181,
         "extension": ".tsx",
         "path": "apps/web/src/routes/privacidade.tsx"
       },
@@ -4955,7 +5041,7 @@
         "name": "SubjectStatistics.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 6441,
+        "size": 6652,
         "extension": ".tsx",
         "path": "apps/web/tests/components/search/SubjectStatistics.test.tsx"
       },
@@ -5229,7 +5315,7 @@
         "name": "auth.test.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 13594,
+        "size": 15907,
         "extension": ".ts",
         "path": "apps/web/tests/queries/auth.test.ts"
       },
@@ -5342,6 +5428,36 @@
         "path": "apps/web/tests/routes/academic-simulator.test.ts"
       },
       {
+        "name": "account-deletion",
+        "type": "directory",
+        "path": "apps/web/tests/routes/account-deletion",
+        "children": []
+      },
+      {
+        "name": "confirmation.test.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 5765,
+        "extension": ".tsx",
+        "path": "apps/web/tests/routes/account-deletion/confirmation.test.tsx"
+      },
+      {
+        "name": "helpers.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 3917,
+        "extension": ".tsx",
+        "path": "apps/web/tests/routes/account-deletion/helpers.tsx"
+      },
+      {
+        "name": "page.test.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 2549,
+        "extension": ".tsx",
+        "path": "apps/web/tests/routes/account-deletion/page.test.tsx"
+      },
+      {
         "name": "auth-navigation.test.ts",
         "type": "file",
         "language": "TypeScript",
@@ -5425,7 +5541,7 @@
         "name": "oauth-settings.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 3463,
+        "size": 3574,
         "extension": ".tsx",
         "path": "apps/web/tests/routes/oauth-settings.test.tsx"
       },
@@ -5433,7 +5549,7 @@
         "name": "privacidade.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 4076,
+        "size": 4132,
         "extension": ".tsx",
         "path": "apps/web/tests/routes/privacidade.test.tsx"
       },
@@ -5823,7 +5939,7 @@
         "name": "cache-e-sincronizacao.md",
         "type": "file",
         "language": "Markdown",
-        "size": 13347,
+        "size": 14269,
         "extension": ".md",
         "path": "docs/cache-e-sincronizacao.md"
       },
@@ -5869,7 +5985,7 @@
         "name": "docs.json",
         "type": "file",
         "language": "JSON",
-        "size": 1804,
+        "size": 1892,
         "extension": ".json",
         "path": "docs/docs.json"
       },
@@ -5891,9 +6007,17 @@
         "name": "openapi.json",
         "type": "file",
         "language": "JSON",
-        "size": 208511,
+        "size": 209103,
         "extension": ".json",
         "path": "docs/mintlify/openapi.json"
+      },
+      {
+        "name": "oauth.md",
+        "type": "file",
+        "language": "Markdown",
+        "size": 10223,
+        "extension": ".md",
+        "path": "docs/oauth.md"
       },
       {
         "name": "observabilidade.md",
@@ -6105,7 +6229,7 @@
         "name": "contact.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 198,
+        "size": 162,
         "extension": ".ts",
         "path": "packages/core/src/lib/contact.ts"
       },
@@ -6549,7 +6673,7 @@
         "name": "schema.gen.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 145320,
+        "size": 146763,
         "extension": ".ts",
         "path": "packages/core/src/queries/schema.gen.ts"
       },
@@ -8140,7 +8264,7 @@
     ]
   },
   "_metadata": {
-    "extracted_at": "2026-11-29T15:03:01.368303+00:00",
+    "extracted_at": "2026-11-30T17:48:47.279655+00:00",
     "file_path": "data/silver/hierarchy_2026-2-Followw.json"
   }
 }

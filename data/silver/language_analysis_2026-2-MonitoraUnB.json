@@ -2,19 +2,19 @@
   "repository": "2026-2-MonitoraUnB",
   "owner": "unb-mds",
   "branch": "main",
-  "analyzed_at": "2026-11-29T15:02:09.678810+00:00",
+  "analyzed_at": "2026-11-30T17:47:11.898232+00:00",
   "sample_config": {
     "max_files_per_language": 10,
     "strategy": "largest"
   },
-  "total_files": 143,
-  "total_bytes": 732363,
+  "total_files": 146,
+  "total_bytes": 746998,
   "languages": [
     {
       "language": "Markdown",
       "file_count": 28,
       "total_bytes": 188415,
-      "percentage": 25.73,
+      "percentage": 25.22,
       "files": [
         {
           "path": "docs/Documento_de_requisitos.md",
@@ -82,7 +82,7 @@
       "language": "PDF",
       "file_count": 2,
       "total_bytes": 185760,
-      "percentage": 25.36,
+      "percentage": 24.87,
       "files": [
         {
           "path": "docs/estudos/HTML_parte1_.pdf",
@@ -100,9 +100,9 @@
     },
     {
       "language": "Python",
-      "file_count": 43,
-      "total_bytes": 153589,
-      "percentage": 20.97,
+      "file_count": 46,
+      "total_bytes": 168086,
+      "percentage": 22.5,
       "files": [
         {
           "path": "backend/scraping/sigaa.py",
@@ -114,6 +114,12 @@
           "path": "backend/routers/scraping.py",
           "name": "scraping.py",
           "size": 19364,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/routers/inscricoes.py",
+          "name": "inscricoes.py",
+          "size": 12252,
           "extension": ".py"
         },
         {
@@ -141,12 +147,6 @@
           "extension": ".py"
         },
         {
-          "path": "backend/routers/inscricoes.py",
-          "name": "inscricoes.py",
-          "size": 7001,
-          "extension": ".py"
-        },
-        {
           "path": "backend/routers/rotas_botao.py",
           "name": "rotas_botao.py",
           "size": 6816,
@@ -170,7 +170,7 @@
       "language": "SQL",
       "file_count": 8,
       "total_bytes": 50073,
-      "percentage": 6.84,
+      "percentage": 6.7,
       "files": [
         {
           "path": "backend/database/sql/01_schema(new).sql",
@@ -225,8 +225,8 @@
     {
       "language": "TypeScript",
       "file_count": 16,
-      "total_bytes": 44538,
-      "percentage": 6.08,
+      "total_bytes": 44565,
+      "percentage": 5.97,
       "files": [
         {
           "path": "front-end/src/pages/iniciar_processo.ts",
@@ -273,7 +273,7 @@
         {
           "path": "front-end/src/pages/revisao.ts",
           "name": "revisao.ts",
-          "size": 1647,
+          "size": 1674,
           "extension": ".ts"
         },
         {
@@ -294,7 +294,7 @@
       "language": "CSS",
       "file_count": 12,
       "total_bytes": 28958,
-      "percentage": 3.95,
+      "percentage": 3.88,
       "files": [
         {
           "path": "front-end/styles/global.css",
@@ -361,8 +361,8 @@
     {
       "language": "HTML",
       "file_count": 10,
-      "total_bytes": 27610,
-      "percentage": 3.77,
+      "total_bytes": 27598,
+      "percentage": 3.69,
       "files": [
         {
           "path": "docs/index.html",
@@ -385,7 +385,7 @@
         {
           "path": "front-end/pages/revisao.html",
           "name": "revisao.html",
-          "size": 3142,
+          "size": 3130,
           "extension": ".html"
         },
         {
@@ -430,7 +430,7 @@
       "language": "SVG Image",
       "file_count": 1,
       "total_bytes": 17173,
-      "percentage": 2.34,
+      "percentage": 2.3,
       "files": [
         {
           "path": "docs/assets/banner.svg",
@@ -444,7 +444,7 @@
       "language": "JSON",
       "file_count": 4,
       "total_bytes": 9900,
-      "percentage": 1.35,
+      "percentage": 1.33,
       "files": [
         {
           "path": "front-end/package-lock.json",
@@ -476,7 +476,7 @@
       "language": "Batch",
       "file_count": 1,
       "total_bytes": 6691,
-      "percentage": 0.91,
+      "percentage": 0.9,
       "files": [
         {
           "path": "scripts/setup.bat",
@@ -490,7 +490,7 @@
       "language": "Shell",
       "file_count": 1,
       "total_bytes": 5947,
-      "percentage": 0.81,
+      "percentage": 0.8,
       "files": [
         {
           "path": "scripts/setup.sh",
@@ -504,7 +504,7 @@
       "language": "No Extension",
       "file_count": 4,
       "total_bytes": 5234,
-      "percentage": 0.71,
+      "percentage": 0.7,
       "files": [
         {
           "path": "docs/estudos/leitura do histórico",
@@ -536,7 +536,7 @@
       "language": "Text",
       "file_count": 8,
       "total_bytes": 3950,
-      "percentage": 0.54,
+      "percentage": 0.53,
       "files": [
         {
           "path": "docs/estudos/estudo fast api e django.txt",
@@ -591,13 +591,13 @@
     {
       "language": "YAML",
       "file_count": 1,
-      "total_bytes": 2824,
+      "total_bytes": 2947,
       "percentage": 0.39,
       "files": [
         {
           "path": "compose.yaml",
           "name": "compose.yaml",
-          "size": 2824,
+          "size": 2947,
           "extension": ".yaml"
         }
       ]
@@ -652,7 +652,7 @@
     }
   ],
   "_metadata": {
-    "extracted_at": "2026-11-29T15:03:01.375163+00:00",
+    "extracted_at": "2026-11-30T17:48:47.288758+00:00",
     "file_path": "data/silver/language_analysis_2026-2-MonitoraUnB.json"
   }
 }
