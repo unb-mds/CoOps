@@ -2,7 +2,7 @@
   "owner": "unb-mds",
   "repository": "2026-02-UnDb",
   "branch": "main",
-  "sha": "c2024b7a284fa7802434338c656d09fe84a554e8",
+  "sha": "1703e5d758e27b9562a4d22728f1c08d82b49a02",
   "tree": [
     {
       "name": ".gitattributes",
@@ -200,7 +200,7 @@
       "name": "backend",
       "path": "backend",
       "type": "directory",
-      "sha": "a7bb586ae8a9fb48081b721776e1d1895cb910eb",
+      "sha": "9da7f070e0837d6ff9b7def926164f7c8374e75d",
       "mode": "040000",
       "children": []
     },
@@ -504,7 +504,7 @@
       "name": "app",
       "path": "backend/app",
       "type": "directory",
-      "sha": "a26dd43c1ad40b10e2b7f8c7dc08b28a7dddd724",
+      "sha": "82162a576ea7d4d94790222bc2d3b63dd4b99bdd",
       "mode": "040000",
       "children": []
     },
@@ -650,7 +650,7 @@
       "name": "core",
       "path": "backend/app/core",
       "type": "directory",
-      "sha": "0eda60923ea10fe309d7aaa654001840087625c0",
+      "sha": "b47e3ea6fe0fbb2b5e0f47a66e1d04d809b78a88",
       "mode": "040000",
       "children": []
     },
@@ -678,20 +678,40 @@
       "name": "cache_catalogo.py",
       "path": "backend/app/core/cache_catalogo.py",
       "type": "file",
-      "sha": "c13773d30eb87fe66d8eae5564a3e296f0dd03bf",
+      "sha": "5acf0d6ef355406dbfee19177ce07babbcd93092",
       "mode": "100644",
       "extension": ".py",
-      "size": 1547,
+      "size": 623,
+      "is_binary": false
+    },
+    {
+      "name": "cache_publico.py",
+      "path": "backend/app/core/cache_publico.py",
+      "type": "file",
+      "sha": "1b24f85ba03a43541e69ceaf40dbfa6be7e64f4b",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 915,
+      "is_binary": false
+    },
+    {
+      "name": "cache_ttl.py",
+      "path": "backend/app/core/cache_ttl.py",
+      "type": "file",
+      "sha": "10207b183b8005e9fed52a376d495094f339fc61",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 1541,
       "is_binary": false
     },
     {
       "name": "config.py",
       "path": "backend/app/core/config.py",
       "type": "file",
-      "sha": "d49501b2570d751aa7c8fb6425946953c85535e1",
+      "sha": "312a24bc31bd4402225dc96109345ffbc866d341",
       "mode": "100644",
       "extension": ".py",
-      "size": 7869,
+      "size": 7940,
       "is_binary": false
     },
     {
@@ -778,10 +798,10 @@
       "name": "safe_logging.py",
       "path": "backend/app/core/safe_logging.py",
       "type": "file",
-      "sha": "45dd76f78765395496715b9f6809e5e3888eea4c",
+      "sha": "e439457342f6a053a9d5eb62cbd8070d28bab29a",
       "mode": "100644",
       "extension": ".py",
-      "size": 3967,
+      "size": 4202,
       "is_binary": false
     },
     {
@@ -816,7 +836,7 @@
       "name": "domain",
       "path": "backend/app/domain",
       "type": "directory",
-      "sha": "f25ececcf5ea98a978eaa6b22c2b3eda66fa6cf0",
+      "sha": "4a678579576b42fc9ae02c3b171dbe1d63ddb6ee",
       "mode": "040000",
       "children": []
     },
@@ -848,6 +868,16 @@
       "mode": "100644",
       "extension": ".py",
       "size": 3793,
+      "is_binary": false
+    },
+    {
+      "name": "cliente_http.py",
+      "path": "backend/app/domain/cliente_http.py",
+      "type": "file",
+      "sha": "5b58e2adc4bdd1f6216c94b6a9d11197e824f1a6",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 2166,
       "is_binary": false
     },
     {
@@ -914,10 +944,10 @@
       "name": "main.py",
       "path": "backend/app/main.py",
       "type": "file",
-      "sha": "5e7e5ac79951ffa82e90c1cd61015a15f321f552",
+      "sha": "2e42d61ac25cf7d7174077871eb4bce6adecdad0",
       "mode": "100644",
       "extension": ".py",
-      "size": 3022,
+      "size": 3574,
       "is_binary": false
     },
     {
@@ -1350,7 +1380,7 @@
       "name": "routers",
       "path": "backend/app/routers",
       "type": "directory",
-      "sha": "cbff943f46d07bd095373daab54779c23c6ab5ca",
+      "sha": "87614a3b1063f4f56fe1e217281b613bed008e18",
       "mode": "040000",
       "children": []
     },
@@ -1408,10 +1438,10 @@
       "name": "disciplinas.py",
       "path": "backend/app/routers/disciplinas.py",
       "type": "file",
-      "sha": "9f39d9b57183e64174be24080e623e703708d324",
+      "sha": "b70d583c06b9a8571e0a08a7fad4308da3f5b239",
       "mode": "100644",
       "extension": ".py",
-      "size": 4893,
+      "size": 5188,
       "is_binary": false
     },
     {
@@ -1438,10 +1468,10 @@
       "name": "professores.py",
       "path": "backend/app/routers/professores.py",
       "type": "file",
-      "sha": "71631057a0f537e48ddff7fb49b184a7b55fc98b",
+      "sha": "7e14cb8d0191e1899c7c111d6999dfed6e768bad",
       "mode": "100644",
       "extension": ".py",
-      "size": 5019,
+      "size": 5573,
       "is_binary": false
     },
     {
@@ -1872,7 +1902,7 @@
       "name": "tests",
       "path": "backend/tests",
       "type": "directory",
-      "sha": "95016ec99465d87cf5f867a26981ca71894abfee",
+      "sha": "798bed9f9475a63119e6bcf87fbae744a8021c64",
       "mode": "040000",
       "children": []
     },
@@ -2165,6 +2195,26 @@
       "is_binary": false
     },
     {
+      "name": "test_cache_publico.py",
+      "path": "backend/tests/test_cache_publico.py",
+      "type": "file",
+      "sha": "f599800d4b198ab881293d83792fb7145d5da005",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 1494,
+      "is_binary": false
+    },
+    {
+      "name": "test_cliente_http.py",
+      "path": "backend/tests/test_cliente_http.py",
+      "type": "file",
+      "sha": "e6105f0732135a20af79ef3b79e11ffa010baa3c",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 2816,
+      "is_binary": false
+    },
+    {
       "name": "test_comentario.py",
       "path": "backend/tests/test_comentario.py",
       "type": "file",
@@ -2188,10 +2238,10 @@
       "name": "test_consulta_agregada.py",
       "path": "backend/tests/test_consulta_agregada.py",
       "type": "file",
-      "sha": "bca05621ea57915e0b38c610e25b5d3b031519f0",
+      "sha": "3986e9c5c8883cff6ad29146658e50e30aafc029",
       "mode": "100644",
       "extension": ".py",
-      "size": 13127,
+      "size": 13296,
       "is_binary": false
     },
     {
@@ -2548,7 +2598,7 @@
       "name": "docs",
       "path": "docs",
       "type": "directory",
-      "sha": "3bae23a841337a75b7c2f152858c47bbe4a36940",
+      "sha": "1b4aac66e1c69390e835d3666f58cf288e540590",
       "mode": "040000",
       "children": []
     },
@@ -7736,10 +7786,10 @@
       "name": "requisitos.md",
       "path": "docs/requisitos.md",
       "type": "file",
-      "sha": "1f9586de583c8929f07b7d71ffee0833727ed60b",
+      "sha": "a81266b599557a030faad59c5dd2550b813f1395",
       "mode": "100644",
       "extension": ".md",
-      "size": 80718,
+      "size": 88575,
       "is_binary": false
     },
     {
@@ -8358,7 +8408,7 @@
       "name": "frontend",
       "path": "frontend",
       "type": "directory",
-      "sha": "1448f3e4274cba2d00ecd36ac677e236de60cd83",
+      "sha": "7e2062c5bd03c44cef23b43a0771c785ee936e16",
       "mode": "040000",
       "children": []
     },
@@ -9800,7 +9850,7 @@
       "name": "public",
       "path": "frontend/public",
       "type": "directory",
-      "sha": "87aa30313253382e22d71667b2c71adbea33e854",
+      "sha": "fb939312465b844d40a704ab4af83ecfeb8c059d",
       "mode": "040000",
       "children": []
     },
@@ -9808,9 +9858,19 @@
       "name": "brand",
       "path": "frontend/public/brand",
       "type": "directory",
-      "sha": "addae6dc08d4b94c1ba9bb39807cea9a027316d7",
+      "sha": "5ecf6dec022a90091014767fe14bb8eb91f3f455",
       "mode": "040000",
       "children": []
+    },
+    {
+      "name": "undb-logo-escuro.png",
+      "path": "frontend/public/brand/undb-logo-escuro.png",
+      "type": "file",
+      "sha": "9690a5337e7ea0a7085597108fadae940ec3fd08",
+      "mode": "100644",
+      "extension": ".png",
+      "size": 44310,
+      "is_binary": false
     },
     {
       "name": "undb-logo.png",
@@ -9964,7 +10024,7 @@
       "name": "src",
       "path": "frontend/src",
       "type": "directory",
-      "sha": "34e5ed8445ea9cb508677ead72658fac7e3d119a",
+      "sha": "d63f8f4574538fdd2a5756a9de2be9c997b07996",
       "mode": "040000",
       "children": []
     },
@@ -9972,7 +10032,7 @@
       "name": "app",
       "path": "frontend/src/app",
       "type": "directory",
-      "sha": "75892df8aca2d0dcf1cb8248d39533cb5ab54bc2",
+      "sha": "7d354cffde5a05d72d1c72c98b0b505a773b9b97",
       "mode": "040000",
       "children": []
     },
@@ -10192,7 +10252,7 @@
       "name": "disciplinas",
       "path": "frontend/src/app/disciplinas",
       "type": "directory",
-      "sha": "e031bdc9202ccf77b1d9bd07935b4049d3e5eb10",
+      "sha": "cd2d648f1372efc0fae7d94371e56e7ca6edf377",
       "mode": "040000",
       "children": []
     },
@@ -10200,7 +10260,7 @@
       "name": "[id]",
       "path": "frontend/src/app/disciplinas/[id]",
       "type": "directory",
-      "sha": "717931882e6a28a84613f1efccd5ba1105f517ce",
+      "sha": "14c2b7d1f42d5cc4e1c92469462ae565bfa532ed",
       "mode": "040000",
       "children": []
     },
@@ -10208,10 +10268,10 @@
       "name": "page.tsx",
       "path": "frontend/src/app/disciplinas/[id]/page.tsx",
       "type": "file",
-      "sha": "1d6690750f82f76b4ccadc8b7a83984fcadf4330",
+      "sha": "0d6e72d7f84d53328114200c321c2792a58632c0",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 4159,
+      "size": 4201,
       "is_binary": false
     },
     {
@@ -10276,10 +10336,10 @@
       "name": "globals.css",
       "path": "frontend/src/app/globals.css",
       "type": "file",
-      "sha": "a8dd230bec921c5a997076084e44511ab8e4dbc9",
+      "sha": "0600968ef8cf060e4e551630ddc7ab9b0f152691",
       "mode": "100644",
       "extension": ".css",
-      "size": 42662,
+      "size": 46394,
       "is_binary": false
     },
     {
@@ -10296,10 +10356,10 @@
       "name": "layout.tsx",
       "path": "frontend/src/app/layout.tsx",
       "type": "file",
-      "sha": "cf3469d1254c27e5bbda7a7696ea3df8e45664ad",
+      "sha": "9e2cfff60cef61497df1bfce78a99d082039a34d",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 1141,
+      "size": 1401,
       "is_binary": false
     },
     {
@@ -10468,7 +10528,7 @@
       "name": "professores",
       "path": "frontend/src/app/professores",
       "type": "directory",
-      "sha": "157a56b4eb4cf45d0ee2dc4241e6aa0be30381cf",
+      "sha": "7e54c4b165cf1a724691ea4288278bac4c4e9313",
       "mode": "040000",
       "children": []
     },
@@ -10476,7 +10536,7 @@
       "name": "[id]",
       "path": "frontend/src/app/professores/[id]",
       "type": "directory",
-      "sha": "b8175b4f2e1dd4f5e49cbdd7fdf00d5e9557a1da",
+      "sha": "68ccf9707a49eeea28fbf8a9c687356538c61b93",
       "mode": "040000",
       "children": []
     },
@@ -10484,7 +10544,7 @@
       "name": "disciplinas",
       "path": "frontend/src/app/professores/[id]/disciplinas",
       "type": "directory",
-      "sha": "7c9e963eb5c293c25b492c877fc24f0e5760c13d",
+      "sha": "bb79f3fd896375efaa656c970620a511ad4ba7f2",
       "mode": "040000",
       "children": []
     },
@@ -10492,7 +10552,7 @@
       "name": "[disciplinaId]",
       "path": "frontend/src/app/professores/[id]/disciplinas/[disciplinaId]",
       "type": "directory",
-      "sha": "ad24e04f1f492675c7adc9a5b9225d2ca16ded17",
+      "sha": "2ce369dbf592a844f42fe96b60fea269296eb17c",
       "mode": "040000",
       "children": []
     },
@@ -10500,7 +10560,7 @@
       "name": "avaliar",
       "path": "frontend/src/app/professores/[id]/disciplinas/[disciplinaId]/avaliar",
       "type": "directory",
-      "sha": "a487527a991660d5e2124cdf9b4815482e3bcb00",
+      "sha": "906f8678eb8aec7f838aff4206ce25857979e1e6",
       "mode": "040000",
       "children": []
     },
@@ -10528,10 +10588,10 @@
       "name": "page.tsx",
       "path": "frontend/src/app/professores/[id]/disciplinas/[disciplinaId]/avaliar/page.tsx",
       "type": "file",
-      "sha": "fe87dd00df1dfdf4fdb18d3d49c3d4d974fbfcff",
+      "sha": "5767de3485a814a09cb0f5bd7f242194d34aceda",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 4060,
+      "size": 4145,
       "is_binary": false
     },
     {
@@ -10548,20 +10608,20 @@
       "name": "page.tsx",
       "path": "frontend/src/app/professores/[id]/disciplinas/[disciplinaId]/page.tsx",
       "type": "file",
-      "sha": "17d78aea2545cde0beced5d773dc1f29a2985029",
+      "sha": "81bc2491f3eaff0b00efca0f18072c6b935395a9",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 11692,
+      "size": 11781,
       "is_binary": false
     },
     {
       "name": "page.tsx",
       "path": "frontend/src/app/professores/[id]/page.tsx",
       "type": "file",
-      "sha": "dfb8c5d496a0c8bdbb4a0b1220d0c07b7bf5adaa",
+      "sha": "39e5b15a001b8993f5fc3b70dcee63fc14171720",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 3110,
+      "size": 3152,
       "is_binary": false
     },
     {
@@ -10830,9 +10890,19 @@
       "name": "components",
       "path": "frontend/src/components",
       "type": "directory",
-      "sha": "03dce06026c47d798e3fb1addd87ece7bb3c7092",
+      "sha": "2277162a850682667516e8fb6eed984290479a54",
       "mode": "040000",
       "children": []
+    },
+    {
+      "name": "alternar-tema.tsx",
+      "path": "frontend/src/components/alternar-tema.tsx",
+      "type": "file",
+      "sha": "5cb54ba4b8459097d07a0fc7764e0b2d931448f4",
+      "mode": "100644",
+      "extension": ".tsx",
+      "size": 1663,
+      "is_binary": false
     },
     {
       "name": "aviso-agradecimento.tsx",
@@ -10888,10 +10958,10 @@
       "name": "cabecalho.tsx",
       "path": "frontend/src/components/cabecalho.tsx",
       "type": "file",
-      "sha": "01e432df3e2dc425b7f975c6e0ab3b864daec73c",
+      "sha": "8d6913a30246f6e8eee45f2b49f77335cc14b53c",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 4710,
+      "size": 4922,
       "is_binary": false
     },
     {
@@ -10998,10 +11068,10 @@
       "name": "destino-avaliacao.tsx",
       "path": "frontend/src/components/destino-avaliacao.tsx",
       "type": "file",
-      "sha": "a1a1bf907b9831af591868cc53ad6273b19e609d",
+      "sha": "4809cb5bb66df94ed7e0fb21191747b87874996a",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 1584,
+      "size": 1669,
       "is_binary": false
     },
     {
@@ -11138,10 +11208,10 @@
       "name": "mapa-vento.tsx",
       "path": "frontend/src/components/mapa-vento.tsx",
       "type": "file",
-      "sha": "58eeb23f0493fdd11ebef5e73e38a5dce2db6dda",
+      "sha": "1e6c00826d16fd66685567a45d06e3f14c95d255",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 7270,
+      "size": 7708,
       "is_binary": false
     },
     {
@@ -11178,10 +11248,10 @@
       "name": "moldura-conta.tsx",
       "path": "frontend/src/components/moldura-conta.tsx",
       "type": "file",
-      "sha": "19cb75fad4ad681f274e003ff12561d66248560f",
+      "sha": "3b54a5de7226f01c86b153b27a8b250e170f8ff5",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 1809,
+      "size": 1968,
       "is_binary": false
     },
     {
@@ -11208,10 +11278,10 @@
       "name": "rodape.tsx",
       "path": "frontend/src/components/rodape.tsx",
       "type": "file",
-      "sha": "dd42335d80c270edde6f0ef1f8bd0df7e6299953",
+      "sha": "4be907a20b4237fa4e01ec55b457564ff979738d",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 1021,
+      "size": 1164,
       "is_binary": false
     },
     {
@@ -11248,7 +11318,7 @@
       "name": "lib",
       "path": "frontend/src/lib",
       "type": "directory",
-      "sha": "38a35a9c207a3ee1698ff8620b26510d0ff327cd",
+      "sha": "c999f6f8892ce22cc2805a079110c821ea15fdca",
       "mode": "040000",
       "children": []
     },
@@ -11286,10 +11356,10 @@
       "name": "consultas-publicas.ts",
       "path": "frontend/src/lib/consultas-publicas.ts",
       "type": "file",
-      "sha": "12f51557e560d5c743e708ec24f18e2f9894cdc9",
+      "sha": "144d1edecda6a430d48cd09f60ba7a593dd0f372",
       "mode": "100644",
       "extension": ".ts",
-      "size": 1519,
+      "size": 1837,
       "is_binary": false
     },
     {
@@ -11394,7 +11464,7 @@
       "name": "services",
       "path": "frontend/src/lib/services",
       "type": "directory",
-      "sha": "cf3e2f87cb8b80ffd9aaa1eeeb904e883a7a8196",
+      "sha": "3a772aaa5b1f02d89b53c20bd93ea29b9651fdc6",
       "mode": "040000",
       "children": []
     },
@@ -11402,10 +11472,10 @@
       "name": "api-client.ts",
       "path": "frontend/src/lib/services/api-client.ts",
       "type": "file",
-      "sha": "2f47139626f7298538b8284ef7c58c7d0e0d3d41",
+      "sha": "1a3249c947bb4a06040b614d74d1afacc9bcfd5e",
       "mode": "100644",
       "extension": ".ts",
-      "size": 2860,
+      "size": 3253,
       "is_binary": false
     },
     {
@@ -11422,20 +11492,20 @@
       "name": "avaliacoes.ts",
       "path": "frontend/src/lib/services/avaliacoes.ts",
       "type": "file",
-      "sha": "ee73823626a321def8f535f8565cb3c544cdf8be",
+      "sha": "e7e8d2e3e4812bc8669f242e11b29f230b111f72",
       "mode": "100644",
       "extension": ".ts",
-      "size": 4146,
+      "size": 4218,
       "is_binary": false
     },
     {
       "name": "comentarios.ts",
       "path": "frontend/src/lib/services/comentarios.ts",
       "type": "file",
-      "sha": "70d5da2c9868550301b2da932a16d9283bf7ecd8",
+      "sha": "62455dffc26a36f7cd5c0f343f55585a41d40d62",
       "mode": "100644",
       "extension": ".ts",
-      "size": 3580,
+      "size": 3668,
       "is_binary": false
     },
     {
@@ -11462,10 +11532,10 @@
       "name": "disciplinas.ts",
       "path": "frontend/src/lib/services/disciplinas.ts",
       "type": "file",
-      "sha": "b2a6c8d343dcbb6a9077742aaf5d145427d65df3",
+      "sha": "5c5d1fec42288504e7aba0ba5c5bbbc0140f3777",
       "mode": "100644",
       "extension": ".ts",
-      "size": 5834,
+      "size": 5933,
       "is_binary": false
     },
     {
@@ -11512,10 +11582,10 @@
       "name": "professores.ts",
       "path": "frontend/src/lib/services/professores.ts",
       "type": "file",
-      "sha": "8578a1f5c1914834ba438d495a608f6a40621b46",
+      "sha": "13b360b762f007dd45f5cccb21d8a2db82915bad",
       "mode": "100644",
       "extension": ".ts",
-      "size": 2181,
+      "size": 2284,
       "is_binary": false
     },
     {
@@ -11536,6 +11606,16 @@
       "mode": "100644",
       "extension": ".ts",
       "size": 1448,
+      "is_binary": false
+    },
+    {
+      "name": "tema.ts",
+      "path": "frontend/src/lib/tema.ts",
+      "type": "file",
+      "sha": "f0ce195a0711be0c6fdd6df8678a69e2729ce360",
+      "mode": "100644",
+      "extension": ".ts",
+      "size": 1173,
       "is_binary": false
     },
     {
@@ -11620,7 +11700,7 @@
       "name": "tests",
       "path": "frontend/tests",
       "type": "directory",
-      "sha": "c1afb6d67f81235c5ae69a45370a4b13680814a1",
+      "sha": "122f309bbe0efba97ff55b72250396f5e529262c",
       "mode": "040000",
       "children": []
     },
@@ -11908,10 +11988,10 @@
       "name": "paleta.test.mjs",
       "path": "frontend/tests/paleta.test.mjs",
       "type": "file",
-      "sha": "70ba2328bfa33d4e2ac5511d338b6b79b92c4448",
+      "sha": "1a073207008eb85c20b64135901fa3b6a961f1f9",
       "mode": "100644",
       "extension": ".mjs",
-      "size": 2779,
+      "size": 3708,
       "is_binary": false
     },
     {
@@ -12948,9 +13028,9 @@
     }
   ],
   "truncated": false,
-  "extracted_at": "2026-11-30T17:47:08.316867+00:00",
+  "extracted_at": "2026-12-02T00:38:26.645843+00:00",
   "method": "rest",
-  "total_items": 1332,
+  "total_items": 1340,
   "repository_metadata": {
     "id": 1338351549,
     "full_name": "unb-mds/2026-02-UnDb",
@@ -12958,9 +13038,9 @@
     "created_at": "2026-08-18T11:57:41Z",
     "updated_at": "2026-11-18T14:00:48Z",
     "language": "Python",
-    "size": 42694,
+    "size": 42707,
     "stars": 7,
     "forks": 0,
-    "open_issues": 0
+    "open_issues": 2
   }
 }

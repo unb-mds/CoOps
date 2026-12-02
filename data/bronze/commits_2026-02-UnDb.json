@@ -1,10 +1,187 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-11-30T17:39:56.752868+00:00",
+      "extracted_at": "2026-12-02T00:32:22.044433+00:00",
       "file_path": "data/bronze/commits_2026-02-UnDb.json",
-      "record_count": 673
+      "record_count": 680
     }
+  },
+  {
+    "sha": "1703e5d758e27b9562a4d22728f1c08d82b49a02",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-01T23:13:42Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-12-01T23:13:42Z"
+      },
+      "message": "Merge pull request #306 from unb-mds/hotfix/303-cache-leituras-publicas\n\nhotfix: cache das leituras públicas e RF28 (#303)"
+    },
+    "parents": [
+      "12aaa80ec3f6fcecbb40879bcaec845961650452",
+      "27cecdefd32796933ab5bc9adb513014979afbe1"
+    ],
+    "additions": 256,
+    "deletions": 66,
+    "total_changes": 322,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "27cecdefd32796933ab5bc9adb513014979afbe1",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-01T22:57:57Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-01T22:57:57Z"
+      },
+      "message": "feat: cache curto nas leituras públicas e repasse do user agent (#303)\n\nAvaliação agregada, comparação de professores e comentários publicados\npassam por um cache em memória de 5 minutos (PUBLICO_CACHE_TTL), limpo a\ncada escrita bem-sucedida na API. O SSR passa a repassar o user agent\ntambém nessas chamadas.\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "135d04f5a2d5582170d5148c57f2636321b3f71c"
+    ],
+    "additions": 180,
+    "deletions": 66,
+    "total_changes": 246,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "135d04f5a2d5582170d5148c57f2636321b3f71c",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-01T22:57:56Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-01T22:57:56Z"
+      },
+      "message": "docs: incluir importação opcional do histórico no RF28\n\nReescreve o RF28 para aceitar a importação opcional do histórico do\nSIGAA, com escolha item a item e por situação do que importar, um item\npor professor e gravação no servidor só de disciplina e professor.\nPropõe as alterações do RNF01 e do RF01: o servidor continua sem\nmatrícula, CPF e dados pessoais do documento, e dados acadêmicos como\nIRA e menções só podem ser guardados para finalidade definida em\nrequisito próprio, com consentimento específico. Mantém a dependência\nde revalidação da decisão de acesso de 09/09/2026.\n\nCo-Authored-By: Claude Sonnet 5.5 <[email removed]>"
+    },
+    "parents": [
+      "8842849d591b0c5c206fc2b4d0fdae1514ba694a"
+    ],
+    "additions": 59,
+    "deletions": 33,
+    "total_changes": 92,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "8842849d591b0c5c206fc2b4d0fdae1514ba694a",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-01T22:57:56Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-01T22:57:56Z"
+      },
+      "message": "docs: propor RF28 de pendências de avaliação na conta\n\nRegistra o RF28 como proposto, com critérios de aceitação, o conflito\ncom o RNF01 e a decisão de acesso de 09/09/2026 sobre histórico\nacadêmico, e as pendências que bloqueiam a implementação.\n\nCo-Authored-By: Claude Sonnet 5.5 <[email removed]>"
+    },
+    "parents": [
+      "12aaa80ec3f6fcecbb40879bcaec845961650452"
+    ],
+    "additions": 50,
+    "deletions": 0,
+    "total_changes": 50,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "12aaa80ec3f6fcecbb40879bcaec845961650452",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-30T22:48:36Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-11-30T22:48:36Z"
+      },
+      "message": "Merge pull request #302 from unb-mds/hotfix/300-modo-claro-e-log-de-clientes\n\nhotfix: modo claro e categoria do cliente nos logs (#295, #300)"
+    },
+    "parents": [
+      "c2024b7a284fa7802434338c656d09fe84a554e8",
+      "eb207f53b16a9c6b5540e74a590a540f007c5a94"
+    ],
+    "additions": 377,
+    "deletions": 62,
+    "total_changes": 439,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "eb207f53b16a9c6b5540e74a590a540f007c5a94",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-30T22:37:53Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-30T22:37:53Z"
+      },
+      "message": "feat: registrar categoria do cliente nos logs HTTP (#300)\n\n- Classifica o user agent em categorias fixas (googlebot, gptbot,\n  navegador etc.) e registra só a categoria em http.resposta.\n- O SSR das páginas públicas de professor, disciplina e avaliação repassa\n  o user agent original no cabeçalho X-UnDb-Cliente.\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "51b75b930309c61677495c61bf50b04f07ad7ba1"
+    ],
+    "additions": 155,
+    "deletions": 12,
+    "total_changes": 167,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "51b75b930309c61677495c61bf50b04f07ad7ba1",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-30T22:37:53Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-30T22:37:53Z"
+      },
+      "message": "feat: adicionar modo claro com alternância de tema (#295)\n\nAdiciona um modo claro opcional, com o tema escuro mantido como padrão.\nUm botão no cabeçalho (lua no escuro, sol no claro) alterna o tema; a\nescolha fica no navegador e é aplicada antes da primeira pintura.\n\n- paleta clara para os mesmos tokens de globals.css, com contraste AA\n- variante escura do logo para fundo claro\n- fundo animado da home redesenhado ao trocar de tema\n- teste de paleta passa a validar o contraste dos dois temas\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "c2024b7a284fa7802434338c656d09fe84a554e8"
+    ],
+    "additions": 222,
+    "deletions": 50,
+    "total_changes": 272,
+    "repo_name": "2026-02-UnDb"
   },
   {
     "sha": "c2024b7a284fa7802434338c656d09fe84a554e8",
