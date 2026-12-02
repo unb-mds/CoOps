@@ -2,7 +2,7 @@
   "repository": "2026-2-Followw",
   "owner": "unb-mds",
   "branch": "main",
-  "extracted_at": "2026-11-30T17:47:05.955260+00:00",
+  "extracted_at": "2026-12-02T00:38:24.821207+00:00",
   "hierarchy": {
     "name": "root",
     "type": "directory",
@@ -557,7 +557,7 @@
         "name": "errors.py",
         "type": "file",
         "language": "Python",
-        "size": 2940,
+        "size": 3628,
         "extension": ".py",
         "path": "apps/api/api/errors.py"
       },
@@ -573,7 +573,7 @@
         "name": "main.py",
         "type": "file",
         "language": "Python",
-        "size": 7212,
+        "size": 7442,
         "extension": ".py",
         "path": "apps/api/api/main.py"
       },
@@ -676,6 +676,20 @@
         "path": "apps/api/api/modules/classrooms/week.py"
       },
       {
+        "name": "institutional_evaluations",
+        "type": "directory",
+        "path": "apps/api/api/modules/institutional_evaluations",
+        "children": []
+      },
+      {
+        "name": "router.py",
+        "type": "file",
+        "language": "Python",
+        "size": 3164,
+        "extension": ".py",
+        "path": "apps/api/api/modules/institutional_evaluations/router.py"
+      },
+      {
         "name": "lessons",
         "type": "directory",
         "path": "apps/api/api/modules/lessons",
@@ -747,7 +761,7 @@
         "name": "router.py",
         "type": "file",
         "language": "Python",
-        "size": 10805,
+        "size": 9825,
         "extension": ".py",
         "path": "apps/api/api/modules/me/router.py"
       },
@@ -1075,7 +1089,7 @@
         "name": "filters.py",
         "type": "file",
         "language": "Python",
-        "size": 2613,
+        "size": 2900,
         "extension": ".py",
         "path": "apps/api/api/modules/public_subjects/filters.py"
       },
@@ -1091,7 +1105,7 @@
         "name": "router.py",
         "type": "file",
         "language": "Python",
-        "size": 2031,
+        "size": 2315,
         "extension": ".py",
         "path": "apps/api/api/modules/public_subjects/router.py"
       },
@@ -1107,7 +1121,7 @@
         "name": "service.py",
         "type": "file",
         "language": "Python",
-        "size": 7637,
+        "size": 8914,
         "extension": ".py",
         "path": "apps/api/api/modules/public_subjects/service.py"
       },
@@ -1145,7 +1159,7 @@
         "name": "service.py",
         "type": "file",
         "language": "Python",
-        "size": 6380,
+        "size": 4694,
         "extension": ".py",
         "path": "apps/api/api/modules/recommendations/service.py"
       },
@@ -1153,7 +1167,7 @@
         "name": "rate_limit.py",
         "type": "file",
         "language": "Python",
-        "size": 5722,
+        "size": 5997,
         "extension": ".py",
         "path": "apps/api/api/rate_limit.py"
       },
@@ -1223,7 +1237,7 @@
         "name": "pyproject.toml",
         "type": "file",
         "language": "TOML",
-        "size": 1124,
+        "size": 1125,
         "extension": ".toml",
         "path": "apps/api/pyproject.toml"
       },
@@ -1496,6 +1510,20 @@
         "path": "apps/api/tests/integration/frequency/test_plano_de_aulas.py"
       },
       {
+        "name": "institutional_evaluations",
+        "type": "directory",
+        "path": "apps/api/tests/integration/institutional_evaluations",
+        "children": []
+      },
+      {
+        "name": "test_avaliacoes.py",
+        "type": "file",
+        "language": "Python",
+        "size": 3527,
+        "extension": ".py",
+        "path": "apps/api/tests/integration/institutional_evaluations/test_avaliacoes.py"
+      },
+      {
         "name": "materials",
         "type": "directory",
         "path": "apps/api/tests/integration/materials",
@@ -1559,7 +1587,7 @@
         "name": "test_documentos.py",
         "type": "file",
         "language": "Python",
-        "size": 4070,
+        "size": 3794,
         "extension": ".py",
         "path": "apps/api/tests/integration/me/test_documentos.py"
       },
@@ -1849,7 +1877,7 @@
         "name": "test_public_courses.py",
         "type": "file",
         "language": "Python",
-        "size": 24030,
+        "size": 23980,
         "extension": ".py",
         "path": "apps/api/tests/integration/public/test_public_courses.py"
       },
@@ -1873,7 +1901,7 @@
         "name": "test_public_subjects.py",
         "type": "file",
         "language": "Python",
-        "size": 19760,
+        "size": 19804,
         "extension": ".py",
         "path": "apps/api/tests/integration/public/test_public_subjects.py"
       },
@@ -1911,7 +1939,7 @@
         "name": "test_rate_limit.py",
         "type": "file",
         "language": "Python",
-        "size": 15127,
+        "size": 15614,
         "extension": ".py",
         "path": "apps/api/tests/integration/rate_limit/test_rate_limit.py"
       },
@@ -1941,7 +1969,7 @@
         "name": "helpers.py",
         "type": "file",
         "language": "Python",
-        "size": 5051,
+        "size": 5216,
         "extension": ".py",
         "path": "apps/api/tests/integration/recommendations/helpers.py"
       },
@@ -1960,6 +1988,14 @@
         "size": 3918,
         "extension": ".py",
         "path": "apps/api/tests/integration/recommendations/test_disponibilidade.py"
+      },
+      {
+        "name": "test_filtro_recomendadas.py",
+        "type": "file",
+        "language": "Python",
+        "size": 1335,
+        "extension": ".py",
+        "path": "apps/api/tests/integration/recommendations/test_filtro_recomendadas.py"
       },
       {
         "name": "test_historico.py",
@@ -1981,7 +2017,7 @@
         "name": "test_matriz.py",
         "type": "file",
         "language": "Python",
-        "size": 2972,
+        "size": 2957,
         "extension": ".py",
         "path": "apps/api/tests/integration/recommendations/test_matriz.py"
       },
@@ -1989,7 +2025,7 @@
         "name": "test_ranking.py",
         "type": "file",
         "language": "Python",
-        "size": 13958,
+        "size": 13943,
         "extension": ".py",
         "path": "apps/api/tests/integration/recommendations/test_ranking.py"
       },
@@ -1997,7 +2033,7 @@
         "name": "test_requisitos.py",
         "type": "file",
         "language": "Python",
-        "size": 7095,
+        "size": 7131,
         "extension": ".py",
         "path": "apps/api/tests/integration/recommendations/test_requisitos.py"
       },
@@ -2005,7 +2041,7 @@
         "name": "test_sincronizacao.py",
         "type": "file",
         "language": "Python",
-        "size": 7173,
+        "size": 7050,
         "extension": ".py",
         "path": "apps/api/tests/integration/recommendations/test_sincronizacao.py"
       },
@@ -2159,7 +2195,7 @@
         "name": "test_cache.py",
         "type": "file",
         "language": "Python",
-        "size": 1031,
+        "size": 992,
         "extension": ".py",
         "path": "apps/api/tests/integration/test_cache.py"
       },
@@ -2175,7 +2211,7 @@
         "name": "test_errors.py",
         "type": "file",
         "language": "Python",
-        "size": 678,
+        "size": 1206,
         "extension": ".py",
         "path": "apps/api/tests/integration/test_errors.py"
       },
@@ -2199,7 +2235,7 @@
         "name": "test_restaurant.py",
         "type": "file",
         "language": "Python",
-        "size": 24391,
+        "size": 24480,
         "extension": ".py",
         "path": "apps/api/tests/integration/test_restaurant.py"
       },
@@ -2545,7 +2581,7 @@
         "name": "sitemap.xml",
         "type": "file",
         "language": "XML",
-        "size": 234,
+        "size": 548,
         "extension": ".xml",
         "path": "apps/web/public/sitemap.xml"
       },
@@ -2587,7 +2623,7 @@
         "name": "AppLayout.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 3225,
+        "size": 3538,
         "extension": ".tsx",
         "path": "apps/web/src/components/AppLayout.tsx"
       },
@@ -2603,9 +2639,17 @@
         "name": "BottomNavigation.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 3906,
+        "size": 4083,
         "extension": ".tsx",
         "path": "apps/web/src/components/BottomNavigation.tsx"
+      },
+      {
+        "name": "ConfirmActionDialog.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 1587,
+        "extension": ".tsx",
+        "path": "apps/web/src/components/ConfirmActionDialog.tsx"
       },
       {
         "name": "CookiesBlockedPage.tsx",
@@ -2667,7 +2711,7 @@
         "name": "HeaderBar.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 3010,
+        "size": 3698,
         "extension": ".tsx",
         "path": "apps/web/src/components/HeaderBar.tsx"
       },
@@ -2723,7 +2767,7 @@
         "name": "PageState.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 1477,
+        "size": 1634,
         "extension": ".tsx",
         "path": "apps/web/src/components/PageState.tsx"
       },
@@ -2803,7 +2847,7 @@
         "name": "ThemeToggle.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 2882,
+        "size": 2822,
         "extension": ".tsx",
         "path": "apps/web/src/components/ThemeToggle.tsx"
       },
@@ -2833,7 +2877,7 @@
         "name": "LoginRedirect.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 278,
+        "size": 639,
         "extension": ".tsx",
         "path": "apps/web/src/components/auth/LoginRedirect.tsx"
       },
@@ -2989,7 +3033,7 @@
         "name": "Diagram.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 8815,
+        "size": 8894,
         "extension": ".tsx",
         "path": "apps/web/src/components/curriculum/Diagram.tsx"
       },
@@ -3019,7 +3063,7 @@
         "name": "ClientCard.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 5831,
+        "size": 5820,
         "extension": ".tsx",
         "path": "apps/web/src/components/developers/ClientCard.tsx"
       },
@@ -3038,14 +3082,6 @@
         "size": 2394,
         "extension": ".tsx",
         "path": "apps/web/src/components/developers/ClientSecretDialog.tsx"
-      },
-      {
-        "name": "ConfirmActionDialog.tsx",
-        "type": "file",
-        "language": "TypeScript",
-        "size": 1587,
-        "extension": ".tsx",
-        "path": "apps/web/src/components/developers/ConfirmActionDialog.tsx"
       },
       {
         "name": "CopyField.tsx",
@@ -3153,7 +3189,7 @@
         "name": "TodayClassesSection.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 5613,
+        "size": 5596,
         "extension": ".tsx",
         "path": "apps/web/src/components/home/TodayClassesSection.tsx"
       },
@@ -3161,9 +3197,63 @@
         "name": "TodayDashboard.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 2375,
+        "size": 4267,
         "extension": ".tsx",
         "path": "apps/web/src/components/home/TodayDashboard.tsx"
+      },
+      {
+        "name": "institutional-evaluation",
+        "type": "directory",
+        "path": "apps/web/src/components/institutional-evaluation",
+        "children": []
+      },
+      {
+        "name": "EvaluationComment.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 4114,
+        "extension": ".tsx",
+        "path": "apps/web/src/components/institutional-evaluation/EvaluationComment.tsx"
+      },
+      {
+        "name": "EvaluationFields.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 8657,
+        "extension": ".tsx",
+        "path": "apps/web/src/components/institutional-evaluation/EvaluationFields.tsx"
+      },
+      {
+        "name": "EvaluationForm.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 9184,
+        "extension": ".tsx",
+        "path": "apps/web/src/components/institutional-evaluation/EvaluationForm.tsx"
+      },
+      {
+        "name": "EvaluationHeader.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 291,
+        "extension": ".tsx",
+        "path": "apps/web/src/components/institutional-evaluation/EvaluationHeader.tsx"
+      },
+      {
+        "name": "EvaluationQuestion.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 9088,
+        "extension": ".tsx",
+        "path": "apps/web/src/components/institutional-evaluation/EvaluationQuestion.tsx"
+      },
+      {
+        "name": "EvaluationSummary.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 7078,
+        "extension": ".tsx",
+        "path": "apps/web/src/components/institutional-evaluation/EvaluationSummary.tsx"
       },
       {
         "name": "professor",
@@ -3229,7 +3319,7 @@
         "name": "EditProfile.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 12722,
+        "size": 12710,
         "extension": ".tsx",
         "path": "apps/web/src/components/profile/EditProfile.tsx"
       },
@@ -3375,7 +3465,7 @@
         "name": "InternshipDetailDialog.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 10307,
+        "size": 10296,
         "extension": ".tsx",
         "path": "apps/web/src/components/search/InternshipDetailDialog.tsx"
       },
@@ -3412,12 +3502,12 @@
         "path": "apps/web/src/components/search/ProfessorSection.tsx"
       },
       {
-        "name": "RecommendationsSection.tsx",
+        "name": "RecommendationWhy.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 4477,
+        "size": 2011,
         "extension": ".tsx",
-        "path": "apps/web/src/components/search/RecommendationsSection.tsx"
+        "path": "apps/web/src/components/search/RecommendationWhy.tsx"
       },
       {
         "name": "RequirementList.tsx",
@@ -3471,7 +3561,7 @@
         "name": "SubjectPageSection.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 3478,
+        "size": 3632,
         "extension": ".tsx",
         "path": "apps/web/src/components/search/SubjectPageSection.tsx"
       },
@@ -3479,7 +3569,7 @@
         "name": "SubjectResults.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 1868,
+        "size": 2257,
         "extension": ".tsx",
         "path": "apps/web/src/components/search/SubjectResults.tsx"
       },
@@ -3808,10 +3898,18 @@
         "path": "apps/web/src/components/ui/skeleton.tsx"
       },
       {
+        "name": "slider.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 2230,
+        "extension": ".tsx",
+        "path": "apps/web/src/components/ui/slider.tsx"
+      },
+      {
         "name": "spinner.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 340,
+        "size": 398,
         "extension": ".tsx",
         "path": "apps/web/src/components/ui/spinner.tsx"
       },
@@ -3827,7 +3925,7 @@
         "name": "textarea.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 832,
+        "size": 844,
         "extension": ".tsx",
         "path": "apps/web/src/components/ui/textarea.tsx"
       },
@@ -4055,7 +4153,7 @@
         "name": "markdown.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 1279,
+        "size": 1359,
         "extension": ".tsx",
         "path": "apps/web/src/lib/markdown.tsx"
       },
@@ -4071,7 +4169,7 @@
         "name": "motion.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 1926,
+        "size": 2036,
         "extension": ".ts",
         "path": "apps/web/src/lib/motion.ts"
       },
@@ -4127,7 +4225,7 @@
         "name": "restaurant-share.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 3924,
+        "size": 4059,
         "extension": ".ts",
         "path": "apps/web/src/lib/restaurant-share.ts"
       },
@@ -4135,7 +4233,7 @@
         "name": "schedule-image.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 6909,
+        "size": 6942,
         "extension": ".ts",
         "path": "apps/web/src/lib/schedule-image.ts"
       },
@@ -4167,9 +4265,17 @@
         "name": "theme.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 1902,
+        "size": 3521,
         "extension": ".ts",
         "path": "apps/web/src/lib/theme.ts"
+      },
+      {
+        "name": "unsaved-changes.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 681,
+        "extension": ".ts",
+        "path": "apps/web/src/lib/unsaved-changes.ts"
       },
       {
         "name": "width.ts",
@@ -4285,7 +4391,7 @@
         "name": "routeTree.gen.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 14356,
+        "size": 16500,
         "extension": ".ts",
         "path": "apps/web/src/routeTree.gen.ts"
       },
@@ -4315,7 +4421,7 @@
         "name": "__root.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 3697,
+        "size": 3763,
         "extension": ".tsx",
         "path": "apps/web/src/routes/__root.tsx"
       },
@@ -4334,10 +4440,26 @@
         "children": []
       },
       {
+        "name": "avaliacao-institucional.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 4005,
+        "extension": ".tsx",
+        "path": "apps/web/src/routes/_app/avaliacao-institucional.tsx"
+      },
+      {
+        "name": "avaliacao-institucional_.$id.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 4854,
+        "extension": ".tsx",
+        "path": "apps/web/src/routes/_app/avaliacao-institucional_.$id.tsx"
+      },
+      {
         "name": "buscar.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 10009,
+        "size": 9793,
         "extension": ".tsx",
         "path": "apps/web/src/routes/_app/buscar.tsx"
       },
@@ -4345,7 +4467,7 @@
         "name": "configuracoes.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 989,
+        "size": 1019,
         "extension": ".tsx",
         "path": "apps/web/src/routes/_app/configuracoes.tsx"
       },
@@ -4361,7 +4483,7 @@
         "name": "index.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 5436,
+        "size": 5427,
         "extension": ".tsx",
         "path": "apps/web/src/routes/_app/index.tsx"
       },
@@ -4377,7 +4499,7 @@
         "name": "perfil_.simulador.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 2924,
+        "size": 2954,
         "extension": ".tsx",
         "path": "apps/web/src/routes/_app/perfil_.simulador.tsx"
       },
@@ -4385,7 +4507,7 @@
         "name": "professores_.$siape.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 2406,
+        "size": 2436,
         "extension": ".tsx",
         "path": "apps/web/src/routes/_app/professores_.$siape.tsx"
       },
@@ -4393,7 +4515,7 @@
         "name": "ru.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 26148,
+        "size": 28960,
         "extension": ".tsx",
         "path": "apps/web/src/routes/_app/ru.tsx"
       },
@@ -4409,7 +4531,7 @@
         "name": "turmas_.$id.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 14205,
+        "size": 14235,
         "extension": ".tsx",
         "path": "apps/web/src/routes/_app/turmas_.$id.tsx"
       },
@@ -4473,7 +4595,7 @@
         "name": "styles.css",
         "type": "file",
         "language": "CSS",
-        "size": 8542,
+        "size": 9339,
         "extension": ".css",
         "path": "apps/web/src/styles.css"
       },
@@ -4490,10 +4612,18 @@
         "children": []
       },
       {
+        "name": "AnimatedNumber.test.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 779,
+        "extension": ".tsx",
+        "path": "apps/web/tests/components/AnimatedNumber.test.tsx"
+      },
+      {
         "name": "BottomNavigation.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 2693,
+        "size": 3153,
         "extension": ".tsx",
         "path": "apps/web/tests/components/BottomNavigation.test.tsx"
       },
@@ -4501,7 +4631,7 @@
         "name": "CookiesBlockedPage.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 1227,
+        "size": 1001,
         "extension": ".tsx",
         "path": "apps/web/tests/components/CookiesBlockedPage.test.tsx"
       },
@@ -4509,7 +4639,7 @@
         "name": "ErrorPage.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 1593,
+        "size": 1208,
         "extension": ".tsx",
         "path": "apps/web/tests/components/ErrorPage.test.tsx"
       },
@@ -4525,7 +4655,7 @@
         "name": "HeaderBar.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 1219,
+        "size": 890,
         "extension": ".tsx",
         "path": "apps/web/tests/components/HeaderBar.test.tsx"
       },
@@ -4533,17 +4663,9 @@
         "name": "ListCard.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 1300,
+        "size": 821,
         "extension": ".tsx",
         "path": "apps/web/tests/components/ListCard.test.tsx"
-      },
-      {
-        "name": "LoadingText.test.tsx",
-        "type": "file",
-        "language": "TypeScript",
-        "size": 532,
-        "extension": ".tsx",
-        "path": "apps/web/tests/components/LoadingText.test.tsx"
       },
       {
         "name": "PageState.test.tsx",
@@ -4554,18 +4676,10 @@
         "path": "apps/web/tests/components/PageState.test.tsx"
       },
       {
-        "name": "PendingPage.test.tsx",
-        "type": "file",
-        "language": "TypeScript",
-        "size": 712,
-        "extension": ".tsx",
-        "path": "apps/web/tests/components/PendingPage.test.tsx"
-      },
-      {
         "name": "ThemeToggle.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 560,
+        "size": 411,
         "extension": ".tsx",
         "path": "apps/web/tests/components/ThemeToggle.test.tsx"
       },
@@ -4576,12 +4690,12 @@
         "children": []
       },
       {
-        "name": "LoginPrivacyInfo.test.tsx",
+        "name": "LoginRedirect.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 619,
+        "size": 3611,
         "extension": ".tsx",
-        "path": "apps/web/tests/components/auth/LoginPrivacyInfo.test.tsx"
+        "path": "apps/web/tests/components/auth/LoginRedirect.test.tsx"
       },
       {
         "name": "LoginSubmitButton.test.tsx",
@@ -4769,7 +4883,7 @@
         "name": "pages.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 13988,
+        "size": 14221,
         "extension": ".tsx",
         "path": "apps/web/tests/components/desktop/pages.test.tsx"
       },
@@ -4799,7 +4913,7 @@
         "name": "ClientSecretDialog.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 2253,
+        "size": 2165,
         "extension": ".tsx",
         "path": "apps/web/tests/components/developers/ClientSecretDialog.test.tsx"
       },
@@ -4869,9 +4983,79 @@
         "name": "TodayClassesSection.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 3082,
+        "size": 3391,
         "extension": ".tsx",
         "path": "apps/web/tests/components/home/TodayClassesSection.test.tsx"
+      },
+      {
+        "name": "TodayDashboard.test.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 2485,
+        "extension": ".tsx",
+        "path": "apps/web/tests/components/home/TodayDashboard.test.tsx"
+      },
+      {
+        "name": "institutional-evaluation",
+        "type": "directory",
+        "path": "apps/web/tests/components/institutional-evaluation",
+        "children": []
+      },
+      {
+        "name": "EvaluationErrors.test.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 2791,
+        "extension": ".tsx",
+        "path": "apps/web/tests/components/institutional-evaluation/EvaluationErrors.test.tsx"
+      },
+      {
+        "name": "EvaluationFields.test.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 9965,
+        "extension": ".tsx",
+        "path": "apps/web/tests/components/institutional-evaluation/EvaluationFields.test.tsx"
+      },
+      {
+        "name": "EvaluationForm.test.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 6374,
+        "extension": ".tsx",
+        "path": "apps/web/tests/components/institutional-evaluation/EvaluationForm.test.tsx"
+      },
+      {
+        "name": "EvaluationQuestion.test.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 6143,
+        "extension": ".tsx",
+        "path": "apps/web/tests/components/institutional-evaluation/EvaluationQuestion.test.tsx"
+      },
+      {
+        "name": "EvaluationSession.test.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 2854,
+        "extension": ".tsx",
+        "path": "apps/web/tests/components/institutional-evaluation/EvaluationSession.test.tsx"
+      },
+      {
+        "name": "EvaluationSummary.test.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 2618,
+        "extension": ".tsx",
+        "path": "apps/web/tests/components/institutional-evaluation/EvaluationSummary.test.tsx"
+      },
+      {
+        "name": "helpers.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 8193,
+        "extension": ".tsx",
+        "path": "apps/web/tests/components/institutional-evaluation/helpers.tsx"
       },
       {
         "name": "internships-search.test.tsx",
@@ -4935,7 +5119,7 @@
         "name": "DocumentDownloads.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 1346,
+        "size": 1293,
         "extension": ".tsx",
         "path": "apps/web/tests/components/profile/DocumentDownloads.test.tsx"
       },
@@ -5014,12 +5198,12 @@
         "path": "apps/web/tests/components/search/ProfessorCard.test.tsx"
       },
       {
-        "name": "RecommendationsSection.test.tsx",
+        "name": "RecommendationResults.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 10137,
+        "size": 10646,
         "extension": ".tsx",
-        "path": "apps/web/tests/components/search/RecommendationsSection.test.tsx"
+        "path": "apps/web/tests/components/search/RecommendationResults.test.tsx"
       },
       {
         "name": "RequirementList.test.tsx",
@@ -5071,7 +5255,7 @@
         "name": "person-photo.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 1060,
+        "size": 643,
         "extension": ".tsx",
         "path": "apps/web/tests/components/ui/person-photo.test.tsx"
       },
@@ -5173,7 +5357,7 @@
         "name": "search-page.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 11804,
+        "size": 11799,
         "extension": ".tsx",
         "path": "apps/web/tests/helpers/search-page.tsx"
       },
@@ -5272,14 +5456,6 @@
         "size": 3314,
         "extension": ".tsx",
         "path": "apps/web/tests/lib/markdown.test.tsx"
-      },
-      {
-        "name": "restaurant-default-selection.test.ts",
-        "type": "file",
-        "language": "TypeScript",
-        "size": 830,
-        "extension": ".ts",
-        "path": "apps/web/tests/lib/restaurant-default-selection.test.ts"
       },
       {
         "name": "schedule-image.test.ts",
@@ -5501,9 +5677,17 @@
         "name": "home.test.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 970,
+        "size": 952,
         "extension": ".ts",
         "path": "apps/web/tests/routes/home.test.ts"
+      },
+      {
+        "name": "institutional-evaluation.test.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 1608,
+        "extension": ".ts",
+        "path": "apps/web/tests/routes/institutional-evaluation.test.ts"
       },
       {
         "name": "login.test.tsx",
@@ -5517,7 +5701,7 @@
         "name": "not-found.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 6546,
+        "size": 4714,
         "extension": ".tsx",
         "path": "apps/web/tests/routes/not-found.test.tsx"
       },
@@ -5549,7 +5733,7 @@
         "name": "privacidade.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 4132,
+        "size": 2898,
         "extension": ".tsx",
         "path": "apps/web/tests/routes/privacidade.test.tsx"
       },
@@ -5573,7 +5757,7 @@
         "name": "restaurant-share.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 14858,
+        "size": 14643,
         "extension": ".tsx",
         "path": "apps/web/tests/routes/restaurant-share.test.tsx"
       },
@@ -5597,7 +5781,7 @@
         "name": "ru.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 8221,
+        "size": 12209,
         "extension": ".tsx",
         "path": "apps/web/tests/routes/ru.test.tsx"
       },
@@ -5605,7 +5789,7 @@
         "name": "search.test.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 8096,
+        "size": 8466,
         "extension": ".ts",
         "path": "apps/web/tests/routes/search.test.ts"
       },
@@ -5619,7 +5803,7 @@
         "name": "catalog.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 8597,
+        "size": 8461,
         "extension": ".tsx",
         "path": "apps/web/tests/routes/search/catalog.test.tsx"
       },
@@ -5643,7 +5827,7 @@
         "name": "results.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 15008,
+        "size": 16022,
         "extension": ".tsx",
         "path": "apps/web/tests/routes/search/results.test.tsx"
       },
@@ -5667,7 +5851,7 @@
         "name": "seo.test.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 5485,
+        "size": 5030,
         "extension": ".ts",
         "path": "apps/web/tests/routes/seo.test.ts"
       },
@@ -5707,7 +5891,7 @@
         "name": "bun.lock",
         "type": "file",
         "language": "Lock File",
-        "size": 250041,
+        "size": 249889,
         "extension": ".lock",
         "path": "bun.lock"
       },
@@ -6007,7 +6191,7 @@
         "name": "openapi.json",
         "type": "file",
         "language": "JSON",
-        "size": 209103,
+        "size": 220461,
         "extension": ".json",
         "path": "docs/mintlify/openapi.json"
       },
@@ -6039,7 +6223,7 @@
         "name": "recomendacoes.md",
         "type": "file",
         "language": "Markdown",
-        "size": 7823,
+        "size": 7936,
         "extension": ".md",
         "path": "docs/recomendacoes.md"
       },
@@ -6047,7 +6231,7 @@
         "name": "requisitos.md",
         "type": "file",
         "language": "Markdown",
-        "size": 41384,
+        "size": 41389,
         "extension": ".md",
         "path": "docs/requisitos.md"
       },
@@ -6376,6 +6560,14 @@
         "path": "packages/core/src/lib/documents.ts"
       },
       {
+        "name": "institutional-evaluation.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 6124,
+        "extension": ".ts",
+        "path": "packages/core/src/lib/institutional-evaluation.ts"
+      },
+      {
         "name": "login-progress.ts",
         "type": "file",
         "language": "TypeScript",
@@ -6419,7 +6611,7 @@
         "name": "restaurant.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 5880,
+        "size": 9218,
         "extension": ".ts",
         "path": "packages/core/src/lib/restaurant.ts"
       },
@@ -6443,7 +6635,7 @@
         "name": "search-view.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 2597,
+        "size": 2627,
         "extension": ".ts",
         "path": "packages/core/src/lib/search-view.ts"
       },
@@ -6467,7 +6659,7 @@
         "name": "subject-filters.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 2862,
+        "size": 2998,
         "extension": ".ts",
         "path": "packages/core/src/lib/subject-filters.ts"
       },
@@ -6553,9 +6745,17 @@
         "name": "errors.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 1656,
+        "size": 1731,
         "extension": ".ts",
         "path": "packages/core/src/queries/errors.ts"
+      },
+      {
+        "name": "institutional-evaluations.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 3222,
+        "extension": ".ts",
+        "path": "packages/core/src/queries/institutional-evaluations.ts"
       },
       {
         "name": "internships.ts",
@@ -6641,7 +6841,7 @@
         "name": "recommendations.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 1552,
+        "size": 1106,
         "extension": ".ts",
         "path": "packages/core/src/queries/recommendations.ts"
       },
@@ -6673,7 +6873,7 @@
         "name": "schema.gen.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 146763,
+        "size": 157276,
         "extension": ".ts",
         "path": "packages/core/src/queries/schema.gen.ts"
       },
@@ -6705,7 +6905,7 @@
         "name": "subjects.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 4537,
+        "size": 4750,
         "extension": ".ts",
         "path": "packages/core/src/queries/subjects.ts"
       },
@@ -6876,6 +7076,52 @@
         "path": "packages/core/tests/lib/documents.test.ts"
       },
       {
+        "name": "institutional-evaluation",
+        "type": "directory",
+        "path": "packages/core/tests/lib/institutional-evaluation",
+        "children": []
+      },
+      {
+        "name": "correspondencias.test.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 3444,
+        "extension": ".ts",
+        "path": "packages/core/tests/lib/institutional-evaluation/correspondencias.test.ts"
+      },
+      {
+        "name": "disponibilidade.test.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 793,
+        "extension": ".ts",
+        "path": "packages/core/tests/lib/institutional-evaluation/disponibilidade.test.ts"
+      },
+      {
+        "name": "edicoes.test.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 1216,
+        "extension": ".ts",
+        "path": "packages/core/tests/lib/institutional-evaluation/edicoes.test.ts"
+      },
+      {
+        "name": "fakes.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 3266,
+        "extension": ".ts",
+        "path": "packages/core/tests/lib/institutional-evaluation/fakes.ts"
+      },
+      {
+        "name": "respostas.test.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 1299,
+        "extension": ".ts",
+        "path": "packages/core/tests/lib/institutional-evaluation/respostas.test.ts"
+      },
+      {
         "name": "login-progress.test.ts",
         "type": "file",
         "language": "TypeScript",
@@ -6965,7 +7211,7 @@
         "name": "restaurant.test.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 7779,
+        "size": 12508,
         "extension": ".ts",
         "path": "packages/core/tests/lib/restaurant.test.ts"
       },
@@ -6995,7 +7241,7 @@
         "name": "search-view.test.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 2839,
+        "size": 3523,
         "extension": ".ts",
         "path": "packages/core/tests/lib/search-view.test.ts"
       },
@@ -7019,7 +7265,7 @@
         "name": "subject-filters.test.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 1868,
+        "size": 2430,
         "extension": ".ts",
         "path": "packages/core/tests/lib/subject-filters.test.ts"
       },
@@ -7066,6 +7312,14 @@
         "size": 2539,
         "extension": ".ts",
         "path": "packages/core/tests/queries/client.test.ts"
+      },
+      {
+        "name": "institutional-evaluations.test.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 1983,
+        "extension": ".ts",
+        "path": "packages/core/tests/queries/institutional-evaluations.test.ts"
       },
       {
         "name": "internships",
@@ -7121,7 +7375,7 @@
         "name": "should-persist.test.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 3453,
+        "size": 3512,
         "extension": ".ts",
         "path": "packages/core/tests/queries/persist/should-persist.test.ts"
       },
@@ -7175,7 +7429,7 @@
         "name": "subject-statistics.test.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 425,
+        "size": 256,
         "extension": ".ts",
         "path": "packages/core/tests/queries/subject-statistics.test.ts"
       },
@@ -7221,7 +7475,7 @@
         "name": "README.md",
         "type": "file",
         "language": "Markdown",
-        "size": 12147,
+        "size": 14807,
         "extension": ".md",
         "path": "packages/sigaa-client/README.md"
       },
@@ -7291,7 +7545,7 @@
         "name": "pyproject.toml",
         "type": "file",
         "language": "TOML",
-        "size": 710,
+        "size": 717,
         "extension": ".toml",
         "path": "packages/sigaa-client/pyproject.toml"
       },
@@ -7359,7 +7613,7 @@
         "name": "__init__.py",
         "type": "file",
         "language": "Python",
-        "size": 3385,
+        "size": 4225,
         "extension": ".py",
         "path": "packages/sigaa-client/sigaa_client/__init__.py"
       },
@@ -7367,7 +7621,7 @@
         "name": "client.py",
         "type": "file",
         "language": "Python",
-        "size": 3066,
+        "size": 3218,
         "extension": ".py",
         "path": "packages/sigaa-client/sigaa_client/client.py"
       },
@@ -7375,7 +7629,7 @@
         "name": "config.py",
         "type": "file",
         "language": "Python",
-        "size": 1456,
+        "size": 1637,
         "extension": ".py",
         "path": "packages/sigaa-client/sigaa_client/config.py"
       },
@@ -7383,7 +7637,7 @@
         "name": "exceptions.py",
         "type": "file",
         "language": "Python",
-        "size": 1685,
+        "size": 2363,
         "extension": ".py",
         "path": "packages/sigaa-client/sigaa_client/exceptions.py"
       },
@@ -7391,7 +7645,7 @@
         "name": "models.py",
         "type": "file",
         "language": "Python",
-        "size": 15772,
+        "size": 17168,
         "extension": ".py",
         "path": "packages/sigaa-client/sigaa_client/models.py"
       },
@@ -7432,6 +7686,30 @@
         "size": 3323,
         "extension": ".py",
         "path": "packages/sigaa-client/sigaa_client/private/documents.py"
+      },
+      {
+        "name": "institutional_evaluation.py",
+        "type": "file",
+        "language": "Python",
+        "size": 14434,
+        "extension": ".py",
+        "path": "packages/sigaa-client/sigaa_client/private/institutional_evaluation.py"
+      },
+      {
+        "name": "institutional_evaluation_answers.py",
+        "type": "file",
+        "language": "Python",
+        "size": 4841,
+        "extension": ".py",
+        "path": "packages/sigaa-client/sigaa_client/private/institutional_evaluation_answers.py"
+      },
+      {
+        "name": "institutional_questionnaire.py",
+        "type": "file",
+        "language": "Python",
+        "size": 7125,
+        "extension": ".py",
+        "path": "packages/sigaa-client/sigaa_client/private/institutional_questionnaire.py"
       },
       {
         "name": "internships.py",
@@ -7485,7 +7763,7 @@
         "name": "session.py",
         "type": "file",
         "language": "Python",
-        "size": 10601,
+        "size": 11371,
         "extension": ".py",
         "path": "packages/sigaa-client/sigaa_client/private/session.py"
       },
@@ -7609,7 +7887,7 @@
         "name": "jsf.py",
         "type": "file",
         "language": "Python",
-        "size": 3824,
+        "size": 4616,
         "extension": ".py",
         "path": "packages/sigaa-client/sigaa_client/utils/jsf.py"
       },
@@ -7666,6 +7944,14 @@
         "path": "packages/sigaa-client/tests/fixtures/carteirinha.pdf"
       },
       {
+        "name": "classroom-statistics.png",
+        "type": "file",
+        "language": "PNG Image",
+        "size": 36975,
+        "extension": ".png",
+        "path": "packages/sigaa-client/tests/fixtures/classroom-statistics.png"
+      },
+      {
         "name": "private",
         "type": "directory",
         "path": "packages/sigaa-client/tests/private",
@@ -7705,7 +7991,7 @@
         "name": "test_estatisticas.py",
         "type": "file",
         "language": "Python",
-        "size": 4921,
+        "size": 3528,
         "extension": ".py",
         "path": "packages/sigaa-client/tests/private/classrooms/test_estatisticas.py"
       },
@@ -7756,6 +8042,60 @@
         "size": 7187,
         "extension": ".py",
         "path": "packages/sigaa-client/tests/private/classrooms/test_plano_de_ensino.py"
+      },
+      {
+        "name": "institutional_evaluation",
+        "type": "directory",
+        "path": "packages/sigaa-client/tests/private/institutional_evaluation",
+        "children": []
+      },
+      {
+        "name": "__init__.py",
+        "type": "file",
+        "language": "Python",
+        "size": 0,
+        "extension": ".py",
+        "path": "packages/sigaa-client/tests/private/institutional_evaluation/__init__.py"
+      },
+      {
+        "name": "fakes.py",
+        "type": "file",
+        "language": "Python",
+        "size": 5803,
+        "extension": ".py",
+        "path": "packages/sigaa-client/tests/private/institutional_evaluation/fakes.py"
+      },
+      {
+        "name": "test_anteriores.py",
+        "type": "file",
+        "language": "Python",
+        "size": 5540,
+        "extension": ".py",
+        "path": "packages/sigaa-client/tests/private/institutional_evaluation/test_anteriores.py"
+      },
+      {
+        "name": "test_gravacao.py",
+        "type": "file",
+        "language": "Python",
+        "size": 9252,
+        "extension": ".py",
+        "path": "packages/sigaa-client/tests/private/institutional_evaluation/test_gravacao.py"
+      },
+      {
+        "name": "test_listagem.py",
+        "type": "file",
+        "language": "Python",
+        "size": 4445,
+        "extension": ".py",
+        "path": "packages/sigaa-client/tests/private/institutional_evaluation/test_listagem.py"
+      },
+      {
+        "name": "test_questionario.py",
+        "type": "file",
+        "language": "Python",
+        "size": 5270,
+        "extension": ".py",
+        "path": "packages/sigaa-client/tests/private/institutional_evaluation/test_questionario.py"
       },
       {
         "name": "materials",
@@ -7991,7 +8331,7 @@
         "name": "README.md",
         "type": "file",
         "language": "Markdown",
-        "size": 817,
+        "size": 947,
         "extension": ".md",
         "path": "packages/unb-browser/README.md"
       },
@@ -7999,7 +8339,7 @@
         "name": "pyproject.toml",
         "type": "file",
         "language": "TOML",
-        "size": 656,
+        "size": 657,
         "extension": ".toml",
         "path": "packages/unb-browser/pyproject.toml"
       },
@@ -8008,6 +8348,14 @@
         "type": "directory",
         "path": "packages/unb-browser/tests",
         "children": []
+      },
+      {
+        "name": "__init__.py",
+        "type": "file",
+        "language": "Python",
+        "size": 0,
+        "extension": ".py",
+        "path": "packages/unb-browser/tests/__init__.py"
       },
       {
         "name": "fixtures",
@@ -8056,20 +8404,50 @@
         "path": "packages/unb-browser/tests/fixtures/cardapio-gama-28-09.pdf"
       },
       {
+        "name": "restaurant",
+        "type": "directory",
+        "path": "packages/unb-browser/tests/restaurant",
+        "children": []
+      },
+      {
+        "name": "__init__.py",
+        "type": "file",
+        "language": "Python",
+        "size": 0,
+        "extension": ".py",
+        "path": "packages/unb-browser/tests/restaurant/__init__.py"
+      },
+      {
+        "name": "conftest.py",
+        "type": "file",
+        "language": "Python",
+        "size": 937,
+        "extension": ".py",
+        "path": "packages/unb-browser/tests/restaurant/conftest.py"
+      },
+      {
+        "name": "test_coleta.py",
+        "type": "file",
+        "language": "Python",
+        "size": 13129,
+        "extension": ".py",
+        "path": "packages/unb-browser/tests/restaurant/test_coleta.py"
+      },
+      {
+        "name": "test_pdf.py",
+        "type": "file",
+        "language": "Python",
+        "size": 5259,
+        "extension": ".py",
+        "path": "packages/unb-browser/tests/restaurant/test_pdf.py"
+      },
+      {
         "name": "test_calendar.py",
         "type": "file",
         "language": "Python",
         "size": 4033,
         "extension": ".py",
         "path": "packages/unb-browser/tests/test_calendar.py"
-      },
-      {
-        "name": "test_restaurant.py",
-        "type": "file",
-        "language": "Python",
-        "size": 13580,
-        "extension": ".py",
-        "path": "packages/unb-browser/tests/test_restaurant.py"
       },
       {
         "name": "unb_browser",
@@ -8132,10 +8510,18 @@
         "path": "packages/unb-browser/unb_browser/calendar/resource.py"
       },
       {
-        "name": "config.py",
+        "name": "campus.py",
         "type": "file",
         "language": "Python",
         "size": 210,
+        "extension": ".py",
+        "path": "packages/unb-browser/unb_browser/campus.py"
+      },
+      {
+        "name": "config.py",
+        "type": "file",
+        "language": "Python",
+        "size": 598,
         "extension": ".py",
         "path": "packages/unb-browser/unb_browser/config.py"
       },
@@ -8157,7 +8543,7 @@
         "name": "__init__.py",
         "type": "file",
         "language": "Python",
-        "size": 182,
+        "size": 202,
         "extension": ".py",
         "path": "packages/unb-browser/unb_browser/restaurant/__init__.py"
       },
@@ -8165,7 +8551,7 @@
         "name": "models.py",
         "type": "file",
         "language": "Python",
-        "size": 1426,
+        "size": 1241,
         "extension": ".py",
         "path": "packages/unb-browser/unb_browser/restaurant/models.py"
       },
@@ -8181,7 +8567,7 @@
         "name": "resource.py",
         "type": "file",
         "language": "Python",
-        "size": 3168,
+        "size": 4973,
         "extension": ".py",
         "path": "packages/unb-browser/unb_browser/restaurant/resource.py"
       },
@@ -8249,7 +8635,7 @@
         "name": "uv.lock",
         "type": "file",
         "language": "Lock File",
-        "size": 405685,
+        "size": 405812,
         "extension": ".lock",
         "path": "uv.lock"
       },
@@ -8264,7 +8650,7 @@
     ]
   },
   "_metadata": {
-    "extracted_at": "2026-11-30T17:48:47.279655+00:00",
+    "extracted_at": "2026-12-02T00:39:46.566817+00:00",
     "file_path": "data/silver/hierarchy_2026-2-Followw.json"
   }
 }

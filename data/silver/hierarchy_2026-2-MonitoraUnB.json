@@ -2,16 +2,24 @@
   "repository": "2026-2-MonitoraUnB",
   "owner": "unb-mds",
   "branch": "main",
-  "extracted_at": "2026-11-30T17:47:11.898232+00:00",
+  "extracted_at": "2026-12-02T00:38:29.575039+00:00",
   "hierarchy": {
     "name": "root",
     "type": "directory",
     "children": [
       {
+        "name": ".dockerignore",
+        "type": "file",
+        "language": "Docker Ignore",
+        "size": 73,
+        "extension": ".dockerignore",
+        "path": ".dockerignore"
+      },
+      {
         "name": ".env.example",
         "type": "file",
         "language": "Unknown",
-        "size": 464,
+        "size": 704,
         "extension": ".example",
         "path": ".env.example"
       },
@@ -65,7 +73,7 @@
         "name": "config.py",
         "type": "file",
         "language": "Python",
-        "size": 1590,
+        "size": 1784,
         "extension": ".py",
         "path": "backend/config.py"
       },
@@ -95,7 +103,7 @@
         "name": "models.py",
         "type": "file",
         "language": "Python",
-        "size": 10771,
+        "size": 11815,
         "extension": ".py",
         "path": "backend/database/models.py"
       },
@@ -103,7 +111,7 @@
         "name": "setup_db.py",
         "type": "file",
         "language": "Python",
-        "size": 5415,
+        "size": 6836,
         "extension": ".py",
         "path": "backend/database/setup_db.py"
       },
@@ -190,6 +198,14 @@
         "size": 4499,
         "extension": ".sql",
         "path": "backend/database/sql/migrations/002_integrar_dados_scraping.sql"
+      },
+      {
+        "name": "003_otimizacao_scraping.sql",
+        "type": "file",
+        "language": "SQL",
+        "size": 1594,
+        "extension": ".sql",
+        "path": "backend/database/sql/migrations/003_otimizacao_scraping.sql"
       },
       {
         "name": "testes.sql",
@@ -341,7 +357,7 @@
         "name": "scraping.py",
         "type": "file",
         "language": "Python",
-        "size": 19364,
+        "size": 19156,
         "extension": ".py",
         "path": "backend/routers/scraping.py"
       },
@@ -379,7 +395,7 @@
         "name": "schemas.py",
         "type": "file",
         "language": "Python",
-        "size": 2655,
+        "size": 2656,
         "extension": ".py",
         "path": "backend/schemas/schemas.py"
       },
@@ -387,7 +403,7 @@
         "name": "scraping.py",
         "type": "file",
         "language": "Python",
-        "size": 3921,
+        "size": 4584,
         "extension": ".py",
         "path": "backend/schemas/scraping.py"
       },
@@ -409,7 +425,7 @@
         "name": "sigaa.py",
         "type": "file",
         "language": "Python",
-        "size": 24239,
+        "size": 44261,
         "extension": ".py",
         "path": "backend/scraping/sigaa.py"
       },
@@ -531,7 +547,7 @@
         "name": "inscricoes_service.py",
         "type": "file",
         "language": "Python",
-        "size": 9383,
+        "size": 9863,
         "extension": ".py",
         "path": "backend/services/inscricoes_service.py"
       },
@@ -547,7 +563,7 @@
         "name": "scraping_service.py",
         "type": "file",
         "language": "Python",
-        "size": 10015,
+        "size": 37199,
         "extension": ".py",
         "path": "backend/services/scraping_service.py"
       },
@@ -598,6 +614,22 @@
         "path": "backend/tests/test_inscricoes_resultados_email.py"
       },
       {
+        "name": "test_scraping_service_and_routes.py",
+        "type": "file",
+        "language": "Python",
+        "size": 20671,
+        "extension": ".py",
+        "path": "backend/tests/test_scraping_service_and_routes.py"
+      },
+      {
+        "name": "test_sigaa_scraper.py",
+        "type": "file",
+        "language": "Python",
+        "size": 16949,
+        "extension": ".py",
+        "path": "backend/tests/test_sigaa_scraper.py"
+      },
+      {
         "name": "test_spreadsheet_service.py",
         "type": "file",
         "language": "Python",
@@ -609,7 +641,7 @@
         "name": "compose.yaml",
         "type": "file",
         "language": "YAML",
-        "size": 2947,
+        "size": 3735,
         "extension": ".yaml",
         "path": "compose.yaml"
       },
@@ -932,6 +964,14 @@
         "path": "front-end/Dockerfile"
       },
       {
+        "name": "nginx.conf",
+        "type": "file",
+        "language": "Config",
+        "size": 294,
+        "extension": ".conf",
+        "path": "front-end/nginx.conf"
+      },
+      {
         "name": "nginx",
         "type": "directory",
         "path": "front-end/nginx",
@@ -941,7 +981,7 @@
         "name": "default.conf",
         "type": "file",
         "language": "Config",
-        "size": 959,
+        "size": 1710,
         "extension": ".conf",
         "path": "front-end/nginx/default.conf"
       },
@@ -971,7 +1011,7 @@
         "name": "botao_admin.html",
         "type": "file",
         "language": "HTML",
-        "size": 2043,
+        "size": 4450,
         "extension": ".html",
         "path": "front-end/pages/botao_admin.html"
       },
@@ -979,7 +1019,7 @@
         "name": "inicio.html",
         "type": "file",
         "language": "HTML",
-        "size": 1069,
+        "size": 10466,
         "extension": ".html",
         "path": "front-end/pages/inicio.html"
       },
@@ -987,7 +1027,7 @@
         "name": "inscricao.html",
         "type": "file",
         "language": "HTML",
-        "size": 3289,
+        "size": 6012,
         "extension": ".html",
         "path": "front-end/pages/inscricao.html"
       },
@@ -995,7 +1035,7 @@
         "name": "login-professor.html",
         "type": "file",
         "language": "HTML",
-        "size": 1897,
+        "size": 2914,
         "extension": ".html",
         "path": "front-end/pages/login-professor.html"
       },
@@ -1003,7 +1043,7 @@
         "name": "nao-apto.html",
         "type": "file",
         "language": "HTML",
-        "size": 1697,
+        "size": 2130,
         "extension": ".html",
         "path": "front-end/pages/nao-apto.html"
       },
@@ -1011,7 +1051,7 @@
         "name": "ranking.html",
         "type": "file",
         "language": "HTML",
-        "size": 5195,
+        "size": 6561,
         "extension": ".html",
         "path": "front-end/pages/ranking.html"
       },
@@ -1019,7 +1059,7 @@
         "name": "revisao.html",
         "type": "file",
         "language": "HTML",
-        "size": 3130,
+        "size": 5742,
         "extension": ".html",
         "path": "front-end/pages/revisao.html"
       },
@@ -1027,7 +1067,7 @@
         "name": "solicitacao-registrada.html",
         "type": "file",
         "language": "HTML",
-        "size": 1656,
+        "size": 3436,
         "extension": ".html",
         "path": "front-end/pages/solicitacao-registrada.html"
       },
@@ -1047,7 +1087,7 @@
         "name": "admin.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 7477,
+        "size": 8618,
         "extension": ".ts",
         "path": "front-end/src/pages/admin.ts"
       },
@@ -1055,7 +1095,7 @@
         "name": "formulario-inscricao.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 3992,
+        "size": 11924,
         "extension": ".ts",
         "path": "front-end/src/pages/formulario-inscricao.ts"
       },
@@ -1063,15 +1103,23 @@
         "name": "iniciar_processo.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 10734,
+        "size": 11361,
         "extension": ".ts",
         "path": "front-end/src/pages/iniciar_processo.ts"
+      },
+      {
+        "name": "inicio.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 1320,
+        "extension": ".ts",
+        "path": "front-end/src/pages/inicio.ts"
       },
       {
         "name": "login-professor.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 1525,
+        "size": 3083,
         "extension": ".ts",
         "path": "front-end/src/pages/login-professor.ts"
       },
@@ -1079,7 +1127,7 @@
         "name": "nao-apto.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 197,
+        "size": 272,
         "extension": ".ts",
         "path": "front-end/src/pages/nao-apto.ts"
       },
@@ -1095,7 +1143,7 @@
         "name": "ranking.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 7174,
+        "size": 10907,
         "extension": ".ts",
         "path": "front-end/src/pages/ranking.ts"
       },
@@ -1103,7 +1151,7 @@
         "name": "revisao.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 1674,
+        "size": 3233,
         "extension": ".ts",
         "path": "front-end/src/pages/revisao.ts"
       },
@@ -1111,7 +1159,7 @@
         "name": "solicitacao.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 154,
+        "size": 1098,
         "extension": ".ts",
         "path": "front-end/src/pages/solicitacao.ts"
       },
@@ -1141,7 +1189,7 @@
         "name": "inscricao.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 4014,
+        "size": 6698,
         "extension": ".ts",
         "path": "front-end/src/services/inscricao.ts"
       },
@@ -1174,6 +1222,14 @@
         "children": []
       },
       {
+        "name": "animacoes.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 3456,
+        "extension": ".ts",
+        "path": "front-end/src/utils/animacoes.ts"
+      },
+      {
         "name": "storage.ts",
         "type": "file",
         "language": "TypeScript",
@@ -1196,18 +1252,26 @@
         "children": []
       },
       {
-        "name": "botao.css",
+        "name": "animacoes.css",
         "type": "file",
         "language": "CSS",
-        "size": 3643,
+        "size": 4445,
         "extension": ".css",
-        "path": "front-end/styles/botao.css"
+        "path": "front-end/styles/animacoes.css"
+      },
+      {
+        "name": "botao-admin.css",
+        "type": "file",
+        "language": "CSS",
+        "size": 3385,
+        "extension": ".css",
+        "path": "front-end/styles/botao-admin.css"
       },
       {
         "name": "global.css",
         "type": "file",
         "language": "CSS",
-        "size": 6420,
+        "size": 11152,
         "extension": ".css",
         "path": "front-end/styles/global.css"
       },
@@ -1215,7 +1279,7 @@
         "name": "inicio.css",
         "type": "file",
         "language": "CSS",
-        "size": 710,
+        "size": 11738,
         "extension": ".css",
         "path": "front-end/styles/inicio.css"
       },
@@ -1223,7 +1287,7 @@
         "name": "inscricao.css",
         "type": "file",
         "language": "CSS",
-        "size": 1022,
+        "size": 5565,
         "extension": ".css",
         "path": "front-end/styles/inscricao.css"
       },
@@ -1231,7 +1295,7 @@
         "name": "login-professor.css",
         "type": "file",
         "language": "CSS",
-        "size": 739,
+        "size": 1236,
         "extension": ".css",
         "path": "front-end/styles/login-professor.css"
       },
@@ -1239,7 +1303,7 @@
         "name": "nao-apto.css",
         "type": "file",
         "language": "CSS",
-        "size": 682,
+        "size": 1094,
         "extension": ".css",
         "path": "front-end/styles/nao-apto.css"
       },
@@ -1247,23 +1311,15 @@
         "name": "processo-admin.css",
         "type": "file",
         "language": "CSS",
-        "size": 2664,
+        "size": 2729,
         "extension": ".css",
         "path": "front-end/styles/processo-admin.css"
-      },
-      {
-        "name": "processo_admin.css",
-        "type": "file",
-        "language": "CSS",
-        "size": 1622,
-        "extension": ".css",
-        "path": "front-end/styles/processo_admin.css"
       },
       {
         "name": "ranking.css",
         "type": "file",
         "language": "CSS",
-        "size": 4216,
+        "size": 5611,
         "extension": ".css",
         "path": "front-end/styles/ranking.css"
       },
@@ -1271,7 +1327,7 @@
         "name": "revisao.css",
         "type": "file",
         "language": "CSS",
-        "size": 1083,
+        "size": 2342,
         "extension": ".css",
         "path": "front-end/styles/revisao.css"
       },
@@ -1279,7 +1335,7 @@
         "name": "solicitacao-registrada.css",
         "type": "file",
         "language": "CSS",
-        "size": 753,
+        "size": 1507,
         "extension": ".css",
         "path": "front-end/styles/solicitacao-registrada.css"
       },
@@ -1311,7 +1367,7 @@
         "name": "requirements.txt",
         "type": "file",
         "language": "Text",
-        "size": 138,
+        "size": 143,
         "extension": ".txt",
         "path": "requirements.txt"
       },
@@ -1340,7 +1396,7 @@
     ]
   },
   "_metadata": {
-    "extracted_at": "2026-11-30T17:48:47.289694+00:00",
+    "extracted_at": "2026-12-02T00:39:46.579862+00:00",
     "file_path": "data/silver/hierarchy_2026-2-MonitoraUnB.json"
   }
 }

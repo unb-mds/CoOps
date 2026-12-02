@@ -2,7 +2,7 @@
   "repository": "2026-02-UnDb",
   "owner": "unb-mds",
   "branch": "main",
-  "extracted_at": "2026-11-30T17:47:08.316867+00:00",
+  "extracted_at": "2026-12-02T00:38:26.645843+00:00",
   "hierarchy": {
     "name": "root",
     "type": "directory",
@@ -543,15 +543,31 @@
         "name": "cache_catalogo.py",
         "type": "file",
         "language": "Python",
-        "size": 1547,
+        "size": 623,
         "extension": ".py",
         "path": "backend/app/core/cache_catalogo.py"
+      },
+      {
+        "name": "cache_publico.py",
+        "type": "file",
+        "language": "Python",
+        "size": 915,
+        "extension": ".py",
+        "path": "backend/app/core/cache_publico.py"
+      },
+      {
+        "name": "cache_ttl.py",
+        "type": "file",
+        "language": "Python",
+        "size": 1541,
+        "extension": ".py",
+        "path": "backend/app/core/cache_ttl.py"
       },
       {
         "name": "config.py",
         "type": "file",
         "language": "Python",
-        "size": 7869,
+        "size": 7940,
         "extension": ".py",
         "path": "backend/app/core/config.py"
       },
@@ -623,7 +639,7 @@
         "name": "safe_logging.py",
         "type": "file",
         "language": "Python",
-        "size": 3967,
+        "size": 4202,
         "extension": ".py",
         "path": "backend/app/core/safe_logging.py"
       },
@@ -680,6 +696,14 @@
         "path": "backend/app/domain/avaliacoes.py"
       },
       {
+        "name": "cliente_http.py",
+        "type": "file",
+        "language": "Python",
+        "size": 2166,
+        "extension": ".py",
+        "path": "backend/app/domain/cliente_http.py"
+      },
+      {
         "name": "email.py",
         "type": "file",
         "language": "Python",
@@ -731,7 +755,7 @@
         "name": "main.py",
         "type": "file",
         "language": "Python",
-        "size": 3022,
+        "size": 3574,
         "extension": ".py",
         "path": "backend/app/main.py"
       },
@@ -1125,7 +1149,7 @@
         "name": "disciplinas.py",
         "type": "file",
         "language": "Python",
-        "size": 4893,
+        "size": 5188,
         "extension": ".py",
         "path": "backend/app/routers/disciplinas.py"
       },
@@ -1149,7 +1173,7 @@
         "name": "professores.py",
         "type": "file",
         "language": "Python",
-        "size": 5019,
+        "size": 5573,
         "extension": ".py",
         "path": "backend/app/routers/professores.py"
       },
@@ -1728,6 +1752,22 @@
         "path": "backend/tests/test_cache_catalogo.py"
       },
       {
+        "name": "test_cache_publico.py",
+        "type": "file",
+        "language": "Python",
+        "size": 1494,
+        "extension": ".py",
+        "path": "backend/tests/test_cache_publico.py"
+      },
+      {
+        "name": "test_cliente_http.py",
+        "type": "file",
+        "language": "Python",
+        "size": 2816,
+        "extension": ".py",
+        "path": "backend/tests/test_cliente_http.py"
+      },
+      {
         "name": "test_comentario.py",
         "type": "file",
         "language": "Python",
@@ -1747,7 +1787,7 @@
         "name": "test_consulta_agregada.py",
         "type": "file",
         "language": "Python",
-        "size": 13127,
+        "size": 13296,
         "extension": ".py",
         "path": "backend/tests/test_consulta_agregada.py"
       },
@@ -6161,7 +6201,7 @@
         "name": "requisitos.md",
         "type": "file",
         "language": "Markdown",
-        "size": 80718,
+        "size": 88575,
         "extension": ".md",
         "path": "docs/requisitos.md"
       },
@@ -7810,6 +7850,14 @@
         "children": []
       },
       {
+        "name": "undb-logo-escuro.png",
+        "type": "file",
+        "language": "PNG Image",
+        "size": 44310,
+        "extension": ".png",
+        "path": "frontend/public/brand/undb-logo-escuro.png"
+      },
+      {
         "name": "undb-logo.png",
         "type": "file",
         "language": "PNG Image",
@@ -8121,7 +8169,7 @@
         "name": "page.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 4159,
+        "size": 4201,
         "extension": ".tsx",
         "path": "frontend/src/app/disciplinas/[id]/page.tsx"
       },
@@ -8175,7 +8223,7 @@
         "name": "globals.css",
         "type": "file",
         "language": "CSS",
-        "size": 42662,
+        "size": 46394,
         "extension": ".css",
         "path": "frontend/src/app/globals.css"
       },
@@ -8191,7 +8239,7 @@
         "name": "layout.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 1141,
+        "size": 1401,
         "extension": ".tsx",
         "path": "frontend/src/app/layout.tsx"
       },
@@ -8373,7 +8421,7 @@
         "name": "page.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 4060,
+        "size": 4145,
         "extension": ".tsx",
         "path": "frontend/src/app/professores/[id]/disciplinas/[disciplinaId]/avaliar/page.tsx"
       },
@@ -8389,7 +8437,7 @@
         "name": "page.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 11692,
+        "size": 11781,
         "extension": ".tsx",
         "path": "frontend/src/app/professores/[id]/disciplinas/[disciplinaId]/page.tsx"
       },
@@ -8397,7 +8445,7 @@
         "name": "page.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 3110,
+        "size": 3152,
         "extension": ".tsx",
         "path": "frontend/src/app/professores/[id]/page.tsx"
       },
@@ -8614,6 +8662,14 @@
         "children": []
       },
       {
+        "name": "alternar-tema.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 1663,
+        "extension": ".tsx",
+        "path": "frontend/src/components/alternar-tema.tsx"
+      },
+      {
         "name": "aviso-agradecimento.tsx",
         "type": "file",
         "language": "TypeScript",
@@ -8657,7 +8713,7 @@
         "name": "cabecalho.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 4710,
+        "size": 4922,
         "extension": ".tsx",
         "path": "frontend/src/components/cabecalho.tsx"
       },
@@ -8745,7 +8801,7 @@
         "name": "destino-avaliacao.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 1584,
+        "size": 1669,
         "extension": ".tsx",
         "path": "frontend/src/components/destino-avaliacao.tsx"
       },
@@ -8857,7 +8913,7 @@
         "name": "mapa-vento.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 7270,
+        "size": 7708,
         "extension": ".tsx",
         "path": "frontend/src/components/mapa-vento.tsx"
       },
@@ -8889,7 +8945,7 @@
         "name": "moldura-conta.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 1809,
+        "size": 1968,
         "extension": ".tsx",
         "path": "frontend/src/components/moldura-conta.tsx"
       },
@@ -8913,7 +8969,7 @@
         "name": "rodape.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 1021,
+        "size": 1164,
         "extension": ".tsx",
         "path": "frontend/src/components/rodape.tsx"
       },
@@ -8975,7 +9031,7 @@
         "name": "consultas-publicas.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 1519,
+        "size": 1837,
         "extension": ".ts",
         "path": "frontend/src/lib/consultas-publicas.ts"
       },
@@ -9067,7 +9123,7 @@
         "name": "api-client.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 2860,
+        "size": 3253,
         "extension": ".ts",
         "path": "frontend/src/lib/services/api-client.ts"
       },
@@ -9083,7 +9139,7 @@
         "name": "avaliacoes.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 4146,
+        "size": 4218,
         "extension": ".ts",
         "path": "frontend/src/lib/services/avaliacoes.ts"
       },
@@ -9091,7 +9147,7 @@
         "name": "comentarios.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 3580,
+        "size": 3668,
         "extension": ".ts",
         "path": "frontend/src/lib/services/comentarios.ts"
       },
@@ -9115,7 +9171,7 @@
         "name": "disciplinas.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 5834,
+        "size": 5933,
         "extension": ".ts",
         "path": "frontend/src/lib/services/disciplinas.ts"
       },
@@ -9155,7 +9211,7 @@
         "name": "professores.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 2181,
+        "size": 2284,
         "extension": ".ts",
         "path": "frontend/src/lib/services/professores.ts"
       },
@@ -9174,6 +9230,14 @@
         "size": 1448,
         "extension": ".ts",
         "path": "frontend/src/lib/services/votos-comentario.ts"
+      },
+      {
+        "name": "tema.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 1173,
+        "extension": ".ts",
+        "path": "frontend/src/lib/tema.ts"
       },
       {
         "name": "termos.ts",
@@ -9471,7 +9535,7 @@
         "name": "paleta.test.mjs",
         "type": "file",
         "language": "Unknown",
-        "size": 2779,
+        "size": 3708,
         "extension": ".mjs",
         "path": "frontend/tests/paleta.test.mjs"
       },
@@ -10288,7 +10352,7 @@
     ]
   },
   "_metadata": {
-    "extracted_at": "2026-11-30T17:48:47.199389+00:00",
+    "extracted_at": "2026-12-02T00:39:46.464747+00:00",
     "file_path": "data/silver/hierarchy_2026-02-UnDb.json"
   }
 }

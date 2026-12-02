@@ -2,19 +2,87 @@
   "repository": "2026-2-MonitoraUnB",
   "owner": "unb-mds",
   "branch": "main",
-  "analyzed_at": "2026-11-30T17:47:11.898232+00:00",
+  "analyzed_at": "2026-12-02T00:38:29.575039+00:00",
   "sample_config": {
     "max_files_per_language": 10,
     "strategy": "largest"
   },
-  "total_files": 146,
-  "total_bytes": 746998,
+  "total_files": 153,
+  "total_bytes": 913178,
   "languages": [
+    {
+      "language": "Python",
+      "file_count": 48,
+      "total_bytes": 256507,
+      "percentage": 28.09,
+      "files": [
+        {
+          "path": "backend/scraping/sigaa.py",
+          "name": "sigaa.py",
+          "size": 44261,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/services/scraping_service.py",
+          "name": "scraping_service.py",
+          "size": 37199,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/tests/test_scraping_service_and_routes.py",
+          "name": "test_scraping_service_and_routes.py",
+          "size": 20671,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/routers/scraping.py",
+          "name": "scraping.py",
+          "size": 19156,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/tests/test_sigaa_scraper.py",
+          "name": "test_sigaa_scraper.py",
+          "size": 16949,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/routers/inscricoes.py",
+          "name": "inscricoes.py",
+          "size": 12252,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/database/models.py",
+          "name": "models.py",
+          "size": 11815,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/scripts/criar_processo_seletivo.py",
+          "name": "criar_processo_seletivo.py",
+          "size": 10289,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/services/inscricoes_service.py",
+          "name": "inscricoes_service.py",
+          "size": 9863,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/database/setup_db.py",
+          "name": "setup_db.py",
+          "size": 6836,
+          "extension": ".py"
+        }
+      ]
+    },
     {
       "language": "Markdown",
       "file_count": 28,
       "total_bytes": 188415,
-      "percentage": 25.22,
+      "percentage": 20.63,
       "files": [
         {
           "path": "docs/Documento_de_requisitos.md",
@@ -82,7 +150,7 @@
       "language": "PDF",
       "file_count": 2,
       "total_bytes": 185760,
-      "percentage": 24.87,
+      "percentage": 20.34,
       "files": [
         {
           "path": "docs/estudos/HTML_parte1_.pdf",
@@ -99,78 +167,146 @@
       ]
     },
     {
-      "language": "Python",
-      "file_count": 46,
-      "total_bytes": 168086,
-      "percentage": 22.5,
+      "language": "TypeScript",
+      "file_count": 18,
+      "total_bytes": 69594,
+      "percentage": 7.62,
       "files": [
         {
-          "path": "backend/scraping/sigaa.py",
-          "name": "sigaa.py",
-          "size": 24239,
-          "extension": ".py"
+          "path": "front-end/src/pages/formulario-inscricao.ts",
+          "name": "formulario-inscricao.ts",
+          "size": 11924,
+          "extension": ".ts"
         },
         {
-          "path": "backend/routers/scraping.py",
-          "name": "scraping.py",
-          "size": 19364,
-          "extension": ".py"
+          "path": "front-end/src/pages/iniciar_processo.ts",
+          "name": "iniciar_processo.ts",
+          "size": 11361,
+          "extension": ".ts"
         },
         {
-          "path": "backend/routers/inscricoes.py",
-          "name": "inscricoes.py",
-          "size": 12252,
-          "extension": ".py"
+          "path": "front-end/src/pages/ranking.ts",
+          "name": "ranking.ts",
+          "size": 10907,
+          "extension": ".ts"
         },
         {
-          "path": "backend/database/models.py",
-          "name": "models.py",
-          "size": 10771,
-          "extension": ".py"
+          "path": "front-end/src/pages/admin.ts",
+          "name": "admin.ts",
+          "size": 8618,
+          "extension": ".ts"
         },
         {
-          "path": "backend/scripts/criar_processo_seletivo.py",
-          "name": "criar_processo_seletivo.py",
-          "size": 10289,
-          "extension": ".py"
+          "path": "front-end/src/services/inscricao.ts",
+          "name": "inscricao.ts",
+          "size": 6698,
+          "extension": ".ts"
         },
         {
-          "path": "backend/services/scraping_service.py",
-          "name": "scraping_service.py",
-          "size": 10015,
-          "extension": ".py"
+          "path": "front-end/src/utils/animacoes.ts",
+          "name": "animacoes.ts",
+          "size": 3456,
+          "extension": ".ts"
         },
         {
-          "path": "backend/services/inscricoes_service.py",
-          "name": "inscricoes_service.py",
-          "size": 9383,
-          "extension": ".py"
+          "path": "front-end/src/pages/revisao.ts",
+          "name": "revisao.ts",
+          "size": 3233,
+          "extension": ".ts"
         },
         {
-          "path": "backend/routers/rotas_botao.py",
-          "name": "rotas_botao.py",
-          "size": 6816,
-          "extension": ".py"
+          "path": "front-end/src/pages/login-professor.ts",
+          "name": "login-professor.ts",
+          "size": 3083,
+          "extension": ".ts"
         },
         {
-          "path": "backend/services/historico/leitura_creditos.py",
-          "name": "leitura_creditos.py",
-          "size": 6100,
-          "extension": ".py"
+          "path": "front-end/src/services/inscricao-service.ts",
+          "name": "inscricao-service.ts",
+          "size": 2107,
+          "extension": ".ts"
         },
         {
-          "path": "backend/database/setup_db.py",
-          "name": "setup_db.py",
-          "size": 5415,
-          "extension": ".py"
+          "path": "front-end/src/services/auth.ts",
+          "name": "auth.ts",
+          "size": 1944,
+          "extension": ".ts"
+        }
+      ]
+    },
+    {
+      "language": "CSS",
+      "file_count": 12,
+      "total_bytes": 56208,
+      "percentage": 6.16,
+      "files": [
+        {
+          "path": "front-end/styles/inicio.css",
+          "name": "inicio.css",
+          "size": 11738,
+          "extension": ".css"
+        },
+        {
+          "path": "front-end/styles/global.css",
+          "name": "global.css",
+          "size": 11152,
+          "extension": ".css"
+        },
+        {
+          "path": "front-end/styles/ranking.css",
+          "name": "ranking.css",
+          "size": 5611,
+          "extension": ".css"
+        },
+        {
+          "path": "front-end/styles/inscricao.css",
+          "name": "inscricao.css",
+          "size": 5565,
+          "extension": ".css"
+        },
+        {
+          "path": "docs/assets/tema.css",
+          "name": "tema.css",
+          "size": 5404,
+          "extension": ".css"
+        },
+        {
+          "path": "front-end/styles/animacoes.css",
+          "name": "animacoes.css",
+          "size": 4445,
+          "extension": ".css"
+        },
+        {
+          "path": "front-end/styles/botao-admin.css",
+          "name": "botao-admin.css",
+          "size": 3385,
+          "extension": ".css"
+        },
+        {
+          "path": "front-end/styles/processo-admin.css",
+          "name": "processo-admin.css",
+          "size": 2729,
+          "extension": ".css"
+        },
+        {
+          "path": "front-end/styles/revisao.css",
+          "name": "revisao.css",
+          "size": 2342,
+          "extension": ".css"
+        },
+        {
+          "path": "front-end/styles/solicitacao-registrada.css",
+          "name": "solicitacao-registrada.css",
+          "size": 1507,
+          "extension": ".css"
         }
       ]
     },
     {
       "language": "SQL",
-      "file_count": 8,
-      "total_bytes": 50073,
-      "percentage": 6.7,
+      "file_count": 9,
+      "total_bytes": 51667,
+      "percentage": 5.66,
       "files": [
         {
           "path": "backend/database/sql/01_schema(new).sql",
@@ -209,6 +345,12 @@
           "extension": ".sql"
         },
         {
+          "path": "backend/database/sql/migrations/003_otimizacao_scraping.sql",
+          "name": "003_otimizacao_scraping.sql",
+          "size": 1594,
+          "extension": ".sql"
+        },
+        {
           "path": "backend/database/sql/04_primeiro_admin.sql",
           "name": "04_primeiro_admin.sql",
           "size": 1043,
@@ -223,147 +365,35 @@
       ]
     },
     {
-      "language": "TypeScript",
-      "file_count": 16,
-      "total_bytes": 44565,
-      "percentage": 5.97,
-      "files": [
-        {
-          "path": "front-end/src/pages/iniciar_processo.ts",
-          "name": "iniciar_processo.ts",
-          "size": 10734,
-          "extension": ".ts"
-        },
-        {
-          "path": "front-end/src/pages/admin.ts",
-          "name": "admin.ts",
-          "size": 7477,
-          "extension": ".ts"
-        },
-        {
-          "path": "front-end/src/pages/ranking.ts",
-          "name": "ranking.ts",
-          "size": 7174,
-          "extension": ".ts"
-        },
-        {
-          "path": "front-end/src/services/inscricao.ts",
-          "name": "inscricao.ts",
-          "size": 4014,
-          "extension": ".ts"
-        },
-        {
-          "path": "front-end/src/pages/formulario-inscricao.ts",
-          "name": "formulario-inscricao.ts",
-          "size": 3992,
-          "extension": ".ts"
-        },
-        {
-          "path": "front-end/src/services/inscricao-service.ts",
-          "name": "inscricao-service.ts",
-          "size": 2107,
-          "extension": ".ts"
-        },
-        {
-          "path": "front-end/src/services/auth.ts",
-          "name": "auth.ts",
-          "size": 1944,
-          "extension": ".ts"
-        },
-        {
-          "path": "front-end/src/pages/revisao.ts",
-          "name": "revisao.ts",
-          "size": 1674,
-          "extension": ".ts"
-        },
-        {
-          "path": "front-end/src/pages/login-professor.ts",
-          "name": "login-professor.ts",
-          "size": 1525,
-          "extension": ".ts"
-        },
-        {
-          "path": "front-end/src/utils/storage.ts",
-          "name": "storage.ts",
-          "size": 1027,
-          "extension": ".ts"
-        }
-      ]
-    },
-    {
-      "language": "CSS",
-      "file_count": 12,
-      "total_bytes": 28958,
-      "percentage": 3.88,
-      "files": [
-        {
-          "path": "front-end/styles/global.css",
-          "name": "global.css",
-          "size": 6420,
-          "extension": ".css"
-        },
-        {
-          "path": "docs/assets/tema.css",
-          "name": "tema.css",
-          "size": 5404,
-          "extension": ".css"
-        },
-        {
-          "path": "front-end/styles/ranking.css",
-          "name": "ranking.css",
-          "size": 4216,
-          "extension": ".css"
-        },
-        {
-          "path": "front-end/styles/botao.css",
-          "name": "botao.css",
-          "size": 3643,
-          "extension": ".css"
-        },
-        {
-          "path": "front-end/styles/processo-admin.css",
-          "name": "processo-admin.css",
-          "size": 2664,
-          "extension": ".css"
-        },
-        {
-          "path": "front-end/styles/processo_admin.css",
-          "name": "processo_admin.css",
-          "size": 1622,
-          "extension": ".css"
-        },
-        {
-          "path": "front-end/styles/revisao.css",
-          "name": "revisao.css",
-          "size": 1083,
-          "extension": ".css"
-        },
-        {
-          "path": "front-end/styles/inscricao.css",
-          "name": "inscricao.css",
-          "size": 1022,
-          "extension": ".css"
-        },
-        {
-          "path": "front-end/styles/solicitacao-registrada.css",
-          "name": "solicitacao-registrada.css",
-          "size": 753,
-          "extension": ".css"
-        },
-        {
-          "path": "front-end/styles/login-professor.css",
-          "name": "login-professor.css",
-          "size": 739,
-          "extension": ".css"
-        }
-      ]
-    },
-    {
       "language": "HTML",
       "file_count": 10,
-      "total_bytes": 27598,
-      "percentage": 3.69,
+      "total_bytes": 49333,
+      "percentage": 5.4,
       "files": [
+        {
+          "path": "front-end/pages/inicio.html",
+          "name": "inicio.html",
+          "size": 10466,
+          "extension": ".html"
+        },
+        {
+          "path": "front-end/pages/ranking.html",
+          "name": "ranking.html",
+          "size": 6561,
+          "extension": ".html"
+        },
+        {
+          "path": "front-end/pages/inscricao.html",
+          "name": "inscricao.html",
+          "size": 6012,
+          "extension": ".html"
+        },
+        {
+          "path": "front-end/pages/revisao.html",
+          "name": "revisao.html",
+          "size": 5742,
+          "extension": ".html"
+        },
         {
           "path": "docs/index.html",
           "name": "index.html",
@@ -371,57 +401,33 @@
           "extension": ".html"
         },
         {
-          "path": "front-end/pages/ranking.html",
-          "name": "ranking.html",
-          "size": 5195,
-          "extension": ".html"
-        },
-        {
-          "path": "front-end/pages/inscricao.html",
-          "name": "inscricao.html",
-          "size": 3289,
-          "extension": ".html"
-        },
-        {
-          "path": "front-end/pages/revisao.html",
-          "name": "revisao.html",
-          "size": 3130,
-          "extension": ".html"
-        },
-        {
           "path": "front-end/pages/botao_admin.html",
           "name": "botao_admin.html",
-          "size": 2043,
+          "size": 4450,
+          "extension": ".html"
+        },
+        {
+          "path": "front-end/pages/solicitacao-registrada.html",
+          "name": "solicitacao-registrada.html",
+          "size": 3436,
+          "extension": ".html"
+        },
+        {
+          "path": "front-end/pages/login-professor.html",
+          "name": "login-professor.html",
+          "size": 2914,
+          "extension": ".html"
+        },
+        {
+          "path": "front-end/pages/nao-apto.html",
+          "name": "nao-apto.html",
+          "size": 2130,
           "extension": ".html"
         },
         {
           "path": "backend/database/sql/Admin_botao.html",
           "name": "Admin_botao.html",
           "size": 2024,
-          "extension": ".html"
-        },
-        {
-          "path": "front-end/pages/login-professor.html",
-          "name": "login-professor.html",
-          "size": 1897,
-          "extension": ".html"
-        },
-        {
-          "path": "front-end/pages/nao-apto.html",
-          "name": "nao-apto.html",
-          "size": 1697,
-          "extension": ".html"
-        },
-        {
-          "path": "front-end/pages/solicitacao-registrada.html",
-          "name": "solicitacao-registrada.html",
-          "size": 1656,
-          "extension": ".html"
-        },
-        {
-          "path": "front-end/pages/inicio.html",
-          "name": "inicio.html",
-          "size": 1069,
           "extension": ".html"
         }
       ]
@@ -430,7 +436,7 @@
       "language": "SVG Image",
       "file_count": 1,
       "total_bytes": 17173,
-      "percentage": 2.3,
+      "percentage": 1.88,
       "files": [
         {
           "path": "docs/assets/banner.svg",
@@ -444,7 +450,7 @@
       "language": "JSON",
       "file_count": 4,
       "total_bytes": 9900,
-      "percentage": 1.33,
+      "percentage": 1.08,
       "files": [
         {
           "path": "front-end/package-lock.json",
@@ -476,7 +482,7 @@
       "language": "Batch",
       "file_count": 1,
       "total_bytes": 6691,
-      "percentage": 0.9,
+      "percentage": 0.73,
       "files": [
         {
           "path": "scripts/setup.bat",
@@ -490,7 +496,7 @@
       "language": "Shell",
       "file_count": 1,
       "total_bytes": 5947,
-      "percentage": 0.8,
+      "percentage": 0.65,
       "files": [
         {
           "path": "scripts/setup.sh",
@@ -504,7 +510,7 @@
       "language": "No Extension",
       "file_count": 4,
       "total_bytes": 5234,
-      "percentage": 0.7,
+      "percentage": 0.57,
       "files": [
         {
           "path": "docs/estudos/leitura do histórico",
@@ -535,8 +541,8 @@
     {
       "language": "Text",
       "file_count": 8,
-      "total_bytes": 3950,
-      "percentage": 0.53,
+      "total_bytes": 3955,
+      "percentage": 0.43,
       "files": [
         {
           "path": "docs/estudos/estudo fast api e django.txt",
@@ -559,7 +565,7 @@
         {
           "path": "requirements.txt",
           "name": "requirements.txt",
-          "size": 138,
+          "size": 143,
           "extension": ".txt"
         },
         {
@@ -591,27 +597,33 @@
     {
       "language": "YAML",
       "file_count": 1,
-      "total_bytes": 2947,
-      "percentage": 0.39,
+      "total_bytes": 3735,
+      "percentage": 0.41,
       "files": [
         {
           "path": "compose.yaml",
           "name": "compose.yaml",
-          "size": 2947,
+          "size": 3735,
           "extension": ".yaml"
         }
       ]
     },
     {
       "language": "Config",
-      "file_count": 1,
-      "total_bytes": 959,
-      "percentage": 0.13,
+      "file_count": 2,
+      "total_bytes": 2004,
+      "percentage": 0.22,
       "files": [
         {
           "path": "front-end/nginx/default.conf",
           "name": "default.conf",
-          "size": 959,
+          "size": 1710,
+          "extension": ".conf"
+        },
+        {
+          "path": "front-end/nginx.conf",
+          "name": "nginx.conf",
+          "size": 294,
           "extension": ".conf"
         }
       ]
@@ -619,13 +631,13 @@
     {
       "language": "Unknown",
       "file_count": 2,
-      "total_bytes": 617,
-      "percentage": 0.08,
+      "total_bytes": 857,
+      "percentage": 0.09,
       "files": [
         {
           "path": ".env.example",
           "name": ".env.example",
-          "size": 464,
+          "size": 704,
           "extension": ".example"
         },
         {
@@ -637,10 +649,24 @@
       ]
     },
     {
+      "language": "Docker Ignore",
+      "file_count": 1,
+      "total_bytes": 73,
+      "percentage": 0.01,
+      "files": [
+        {
+          "path": ".dockerignore",
+          "name": ".dockerignore",
+          "size": 73,
+          "extension": ".dockerignore"
+        }
+      ]
+    },
+    {
       "language": "Git Ignore",
       "file_count": 1,
       "total_bytes": 125,
-      "percentage": 0.02,
+      "percentage": 0.01,
       "files": [
         {
           "path": ".gitignore",
@@ -652,7 +678,7 @@
     }
   ],
   "_metadata": {
-    "extracted_at": "2026-11-30T17:48:47.288758+00:00",
+    "extracted_at": "2026-12-02T00:39:46.578563+00:00",
     "file_path": "data/silver/language_analysis_2026-2-MonitoraUnB.json"
   }
 }
