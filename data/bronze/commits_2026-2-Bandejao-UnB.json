@@ -1,10 +1,340 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-12-02T00:31:47.884569+00:00",
+      "extracted_at": "2026-12-03T05:32:31.160437+00:00",
       "file_path": "data/bronze/commits_2026-2-Bandejao-UnB.json",
-      "record_count": 1303
+      "record_count": 1316
     }
+  },
+  {
+    "sha": "2ae45cd09c5f60f77dbee0fceca721cff6245efa",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-02T04:06:36Z",
+        "login": "AlvaroBento12",
+        "id": 209044765,
+        "author_email_hash": "3b66d8887e38a8caac833b0fb965f76aa52dbb604c5d4581fd7558e119e373b7"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-12-02T04:06:36Z"
+      },
+      "message": "Merge pull request #315 from unb-mds/develop\n\nRelease: develop → main (leitor reconhece \"OVOLACTO-VEGETARIANO\", #311; npm audit do front, #313)"
+    },
+    "parents": [
+      "caf4283503cfa461ad826d3475dca6e202f6a3a5",
+      "7ae4c28db4b7401d36c50bebd5de084d3ca95d60"
+    ],
+    "additions": 93,
+    "deletions": 47,
+    "total_changes": 140,
+    "repo_name": "2026-2-Bandejao-UnB"
+  },
+  {
+    "sha": "7ae4c28db4b7401d36c50bebd5de084d3ca95d60",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-02T03:49:42Z",
+        "login": "AlvaroBento12",
+        "id": 209044765,
+        "author_email_hash": "3b66d8887e38a8caac833b0fb965f76aa52dbb604c5d4581fd7558e119e373b7"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-12-02T03:49:42Z"
+      },
+      "message": "Merge branch 'main' into develop"
+    },
+    "parents": [
+      "7be2fc9e1a3f7abc0dfcf2334d9e26345534802c",
+      "caf4283503cfa461ad826d3475dca6e202f6a3a5"
+    ],
+    "additions": 0,
+    "deletions": 0,
+    "total_changes": 0,
+    "repo_name": "2026-2-Bandejao-UnB"
+  },
+  {
+    "sha": "7be2fc9e1a3f7abc0dfcf2334d9e26345534802c",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-02T03:46:42Z",
+        "login": "AlvaroBento12",
+        "id": 209044765,
+        "author_email_hash": "3b66d8887e38a8caac833b0fb965f76aa52dbb604c5d4581fd7558e119e373b7"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-12-02T03:46:42Z"
+      },
+      "message": "Merge pull request #312 from unb-mds/fix/311-dieta-ovolacto-com-hifen\n\nfix(cardapio): leitor reconhece a dieta \"OVOLACTO-VEGETARIANO\" (#311)"
+    },
+    "parents": [
+      "8dbb7308ebe9852047815adf91ded4b410bc7310",
+      "26fa6ba6cf575954562456566f7653f4707b57fb"
+    ],
+    "additions": 68,
+    "deletions": 1,
+    "total_changes": 69,
+    "repo_name": "2026-2-Bandejao-UnB"
+  },
+  {
+    "sha": "26fa6ba6cf575954562456566f7653f4707b57fb",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-02T02:13:47Z",
+        "login": "AlvaroBento12",
+        "id": 209044765,
+        "author_email_hash": "3b66d8887e38a8caac833b0fb965f76aa52dbb604c5d4581fd7558e119e373b7"
+      },
+      "committer": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-02T02:13:47Z"
+      },
+      "message": "Merge remote-tracking branch 'origin/develop' into fix/311-dieta-ovolacto-com-hifen\n\n# Conflicts:\n#\tAI-USAGE.md"
+    },
+    "parents": [
+      "faf21883e29373c6d00aa730333d52f59b29fa11",
+      "8dbb7308ebe9852047815adf91ded4b410bc7310"
+    ],
+    "additions": 25,
+    "deletions": 46,
+    "total_changes": 71,
+    "repo_name": "2026-2-Bandejao-UnB"
+  },
+  {
+    "sha": "8dbb7308ebe9852047815adf91ded4b410bc7310",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-02T02:01:51Z",
+        "login": "AlvaroBento12",
+        "id": 209044765,
+        "author_email_hash": "3b66d8887e38a8caac833b0fb965f76aa52dbb604c5d4581fd7558e119e373b7"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-12-02T02:01:51Z"
+      },
+      "message": "Merge pull request #314 from unb-mds/fix/313-npm-audit-cross-spawn\n\nfix(front): cross-spawn e qs corrigidos no package-lock para o npm audit (#313)"
+    },
+    "parents": [
+      "33e35a61edf3a370dc2ec3f7804297e97970a4ce",
+      "e8187c6ecb2af2c48b09674e5897eb29de6e8971"
+    ],
+    "additions": 25,
+    "deletions": 46,
+    "total_changes": 71,
+    "repo_name": "2026-2-Bandejao-UnB"
+  },
+  {
+    "sha": "e8187c6ecb2af2c48b09674e5897eb29de6e8971",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-02T01:51:46Z",
+        "login": "AlvaroBento12",
+        "id": 209044765,
+        "author_email_hash": "3b66d8887e38a8caac833b0fb965f76aa52dbb604c5d4581fd7558e119e373b7"
+      },
+      "committer": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-02T01:51:46Z"
+      },
+      "message": "docs: ajustes da revisão do #314 no AI-USAGE\n\nContagem dos pacotes opcionais, alertas do qs, link da revisão e\nlink do recheck do #299 que tinha ficado como placeholder.\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "06e6748f4ea1a97c2cb8f6a4ed17f61614f9d42f"
+    ],
+    "additions": 5,
+    "deletions": 4,
+    "total_changes": 9,
+    "repo_name": "2026-2-Bandejao-UnB"
+  },
+  {
+    "sha": "06e6748f4ea1a97c2cb8f6a4ed17f61614f9d42f",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-01T18:24:45Z",
+        "login": "AlvaroBento12",
+        "id": 209044765,
+        "author_email_hash": "3b66d8887e38a8caac833b0fb965f76aa52dbb604c5d4581fd7558e119e373b7"
+      },
+      "committer": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-01T18:24:45Z"
+      },
+      "message": "docs: link do PR #314 no registro da #313 no AI-USAGE\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "ef44b69e41518372b116876395016129e290f4c6"
+    ],
+    "additions": 1,
+    "deletions": 1,
+    "total_changes": 2,
+    "repo_name": "2026-2-Bandejao-UnB"
+  },
+  {
+    "sha": "ef44b69e41518372b116876395016129e290f4c6",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-01T18:24:14Z",
+        "login": "AlvaroBento12",
+        "id": 209044765,
+        "author_email_hash": "3b66d8887e38a8caac833b0fb965f76aa52dbb604c5d4581fd7558e119e373b7"
+      },
+      "committer": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-01T18:24:14Z"
+      },
+      "message": "docs: registro da #313 no AI-USAGE\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "484423f83ed567e71fb48c55d2fb0fdacce1adf8"
+    ],
+    "additions": 10,
+    "deletions": 0,
+    "total_changes": 10,
+    "repo_name": "2026-2-Bandejao-UnB"
+  },
+  {
+    "sha": "484423f83ed567e71fb48c55d2fb0fdacce1adf8",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-01T18:24:14Z",
+        "login": "AlvaroBento12",
+        "id": 209044765,
+        "author_email_hash": "3b66d8887e38a8caac833b0fb965f76aa52dbb604c5d4581fd7558e119e373b7"
+      },
+      "committer": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-01T18:24:14Z"
+      },
+      "message": "fix(front): cross-spawn 7.1.2 e qs 6.17.1 no package-lock (#313)\n\nnpm audit fix, sem --force: o cross-spawn 7.0.6 tinha um alerta crítico\n(GHSA-ghv9-86vm-4v8m) e derrubava o seguranca (front). O typed-rest-client\ndo Stryker volta para 2.3.0, que aceita o qs corrigido. O package.json não\nmuda.\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "33e35a61edf3a370dc2ec3f7804297e97970a4ce"
+    ],
+    "additions": 13,
+    "deletions": 45,
+    "total_changes": 58,
+    "repo_name": "2026-2-Bandejao-UnB"
+  },
+  {
+    "sha": "faf21883e29373c6d00aa730333d52f59b29fa11",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-01T16:11:49Z",
+        "login": "AlvaroBento12",
+        "id": 209044765,
+        "author_email_hash": "3b66d8887e38a8caac833b0fb965f76aa52dbb604c5d4581fd7558e119e373b7"
+      },
+      "committer": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-01T16:11:49Z"
+      },
+      "message": "docs: link do PR #312 no registro da #311 no AI-USAGE\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "69c47a0e5e9b4064de7bc91b3de446833ed0df5a"
+    ],
+    "additions": 1,
+    "deletions": 1,
+    "total_changes": 2,
+    "repo_name": "2026-2-Bandejao-UnB"
+  },
+  {
+    "sha": "69c47a0e5e9b4064de7bc91b3de446833ed0df5a",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-01T16:11:18Z",
+        "login": "AlvaroBento12",
+        "id": 209044765,
+        "author_email_hash": "3b66d8887e38a8caac833b0fb965f76aa52dbb604c5d4581fd7558e119e373b7"
+      },
+      "committer": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-01T16:11:18Z"
+      },
+      "message": "docs: registro da #311 no AI-USAGE\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "4b004c26acb7960b4c85c2c1347a789535ffb191"
+    ],
+    "additions": 11,
+    "deletions": 0,
+    "total_changes": 11,
+    "repo_name": "2026-2-Bandejao-UnB"
+  },
+  {
+    "sha": "4b004c26acb7960b4c85c2c1347a789535ffb191",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-01T16:11:18Z",
+        "login": "AlvaroBento12",
+        "id": 209044765,
+        "author_email_hash": "3b66d8887e38a8caac833b0fb965f76aa52dbb604c5d4581fd7558e119e373b7"
+      },
+      "committer": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-01T16:11:18Z"
+      },
+      "message": "fix(cardapio): dieta comparada sem espaços nem hífens no leitor (#311)\n\nDesde a semana de 30/11/2026, o RU escreve \"OVOLACTO-VEGETARIANO\", que\nchega do PDF como \"OVOLACTO VEGETARIANO\". O _dieta só aceitava\n\"OVOLACTOVEGETARIANO\" e recusava os PDFs dos cinco campi. Uma dieta\ndesconhecida continua recusando o PDF.\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "5eab7d606cadf91100239cf50d9e5246b2eb2784"
+    ],
+    "additions": 5,
+    "deletions": 1,
+    "total_changes": 6,
+    "repo_name": "2026-2-Bandejao-UnB"
+  },
+  {
+    "sha": "5eab7d606cadf91100239cf50d9e5246b2eb2784",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-01T16:11:18Z",
+        "login": "AlvaroBento12",
+        "id": 209044765,
+        "author_email_hash": "3b66d8887e38a8caac833b0fb965f76aa52dbb604c5d4581fd7558e119e373b7"
+      },
+      "committer": {
+        "name": "Alvaro Bento",
+        "date": "2026-12-01T16:11:18Z"
+      },
+      "message": "test(cardapio): dieta \"OVOLACTO-VEGETARIANO\" nos PDFs de 30/11 (#311)\n\nTestes do _dieta com hífen ou espaço entre as palavras e com os PDFs do\nDarcy Ribeiro e do Gama da semana de 30/11/2026, baixados da página do\nRU em 01/12/2026. Falham antes da correção.\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "33e35a61edf3a370dc2ec3f7804297e97970a4ce"
+    ],
+    "additions": 52,
+    "deletions": 0,
+    "total_changes": 52,
+    "repo_name": "2026-2-Bandejao-UnB"
   },
   {
     "sha": "caf4283503cfa461ad826d3475dca6e202f6a3a5",
