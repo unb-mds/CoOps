@@ -1,10 +1,518 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-12-03T05:33:04.503350+00:00",
+      "extracted_at": "2026-12-04T06:50:44.703080+00:00",
       "file_path": "data/bronze/commits_2026-02-UnDb.json",
-      "record_count": 680
+      "record_count": 721
     }
+  },
+  {
+    "sha": "0f362677d0e01344687e1fe2c06ebb14f72692ca",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-04T00:56:42Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-12-04T00:56:42Z"
+      },
+      "message": "Merge pull request #338 from unb-mds/release/2.1.0\n\nrelease: UnDb 2.1.0"
+    },
+    "parents": [
+      "1703e5d758e27b9562a4d22728f1c08d82b49a02",
+      "21284a0ac74b1a39a6f902a4814ea409ebeaa6a8"
+    ],
+    "additions": 2002,
+    "deletions": 36,
+    "total_changes": 2038,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "21284a0ac74b1a39a6f902a4814ea409ebeaa6a8",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-04T00:46:21Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-04T00:46:21Z"
+      },
+      "message": "docs: não afirmar publicação dos hotfixes na nota da 2.1.0\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "bf7e54846a21b6b0ee8cf4302f498c66d7571d30"
+    ],
+    "additions": 2,
+    "deletions": 2,
+    "total_changes": 4,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "bf7e54846a21b6b0ee8cf4302f498c66d7571d30",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-04T00:46:12Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-04T00:46:12Z"
+      },
+      "message": "release: UnDb 2.1.0\n\n- Versão 2.1.0 no pacote e no lockfile do frontend.\n- Entrada no CHANGELOG e notas em docs/releases/2.1.0.md, no menu da\n  documentação.\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "99eeea28d512a6491e381219ccbdf3e65e3c224f"
+    ],
+    "additions": 88,
+    "deletions": 3,
+    "total_changes": 91,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "99eeea28d512a6491e381219ccbdf3e65e3c224f",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-04T00:45:23Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-04T00:45:23Z"
+      },
+      "message": "chore: sincronizar main com a release 2.1.0\n\nTraz para a release os hotfixes publicados em main depois da 2.0.0. Em\ndocs/requisitos.md vale o texto da develop, que já registra as decisões\nde 02/12/2026 sobre o RF28.\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "47bf7812743f697eb80543fa97e07f4de1b1fdd5",
+      "1703e5d758e27b9562a4d22728f1c08d82b49a02"
+    ],
+    "additions": 4,
+    "deletions": 0,
+    "total_changes": 4,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "47bf7812743f697eb80543fa97e07f4de1b1fdd5",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-04T00:43:57Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-12-04T00:43:57Z"
+      },
+      "message": "Merge pull request #337 from unb-mds/feature/314-315-painel-cobertura\n\nfeat: painel público de cobertura (RF32)"
+    },
+    "parents": [
+      "f5188708c1cbf0be02221ca2129617adc7ca01e9",
+      "f5ba5ec4d6d9604b1cadf34e11ec03d402314c38"
+    ],
+    "additions": 644,
+    "deletions": 3,
+    "total_changes": 647,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "f5ba5ec4d6d9604b1cadf34e11ec03d402314c38",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-03T22:10:28Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-03T22:10:28Z"
+      },
+      "message": "feat: página pública de cobertura da base (#315)\n\n/cobertura mostra os totais e a tabela por unidade em ordem alfabética, sem\nranking nem destaque, com texto equivalente às barras e linhas empilhadas no\ncelular (AC32-02, AC32-04). Link no rodapé e no sitemap; teste de navegador\nem 320/390/768/1440 px nos dois temas.\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "69f5abc8f3756f48a07a392e0bdfe17be26909b4"
+    ],
+    "additions": 232,
+    "deletions": 3,
+    "total_changes": 235,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "69f5abc8f3756f48a07a392e0bdfe17be26909b4",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-03T22:10:28Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-03T22:10:28Z"
+      },
+      "message": "feat: endpoint público de cobertura agregada (#314)\n\nGET /api/cobertura retorna, por unidade e no total, quantos professores e\ndisciplinas do catálogo têm pelo menos MIN_COBERTURA_N (3) avaliações ativas,\ncom percentual e instante do cálculo. Só agregados: sem critérios, sem\ncontagem abaixo do mínimo e unidades em ordem alfabética (AC32-01, AC32-03,\nAC32-05). Regra em app/domain/cobertura.py, sem banco; resposta no cache\npúblico curto da #303.\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "f5188708c1cbf0be02221ca2129617adc7ca01e9"
+    ],
+    "additions": 412,
+    "deletions": 0,
+    "total_changes": 412,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "f5188708c1cbf0be02221ca2129617adc7ca01e9",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-03T02:59:26Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-12-03T02:59:26Z"
+      },
+      "message": "Merge pull request #336 from unb-mds/feature/313-reportar-dado-incorreto\n\nfeat: atalho \"Reportar dado incorreto\" (RF34)"
+    },
+    "parents": [
+      "780830f0f8806e9c332aca9fd32618ff514e12be",
+      "481bee7a6725819305b35af509ae2ac4589da68a"
+    ],
+    "additions": 196,
+    "deletions": 9,
+    "total_changes": 205,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "481bee7a6725819305b35af509ae2ac4589da68a",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-03T02:46:51Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-03T02:46:51Z"
+      },
+      "message": "feat: atalho \"Reportar dado incorreto\" nas páginas públicas (#313)\n\nRF34: professor, disciplina e professor na disciplina ganham um atalho que\nabre /contato (RF25) com a categoria DADO_INCORRETO e a referência da página\npreenchidas e editáveis. A querystring aceita só categoria conhecida e alvo\nlimitado a 1000 caracteres; nenhum campo novo é coletado.\n\nTestes: unitário do link/leitura da querystring e teste de navegador em\n320/390/768/1440 px, temas claro e escuro, contraste AA, teclado e envio.\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "780830f0f8806e9c332aca9fd32618ff514e12be"
+    ],
+    "additions": 196,
+    "deletions": 9,
+    "total_changes": 205,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "780830f0f8806e9c332aca9fd32618ff514e12be",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-03T01:30:03Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-12-03T01:30:03Z"
+      },
+      "message": "Merge pull request #334 from unb-mds/docs/310-311-312-estudos\n\ndocs: estudos #310, #311 e #312 (histórico em PDF, fórmula do IRA, horários de turma)"
+    },
+    "parents": [
+      "af724abda701dbe967f0f79c07c804c7100bdc1c",
+      "08ee4cd72fc2422f0d4b129b18d4b34c40d26b1d"
+    ],
+    "additions": 509,
+    "deletions": 3,
+    "total_changes": 512,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "08ee4cd72fc2422f0d4b129b18d4b34c40d26b1d",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-03T00:35:31Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-03T00:35:31Z"
+      },
+      "message": "docs: registrar os estudos #310, #311 e #312\n\n- #310: leitura do histórico em PDF no dispositivo com PDF.js, testada em\n  4 históricos de 3 pessoas, e script de medição sem dados pessoais.\n- #311: fórmula do IRA e da MP conferida no texto da Resolução CEG\n  nº 0001/2020 e divergências do CalculaIRA.\n- #312: horários de turma coletáveis na busca pública do SIGAA; montador\n  no próprio site, sem vagas.\n- requisitos.md: pendências do RF28, RF29 e RF35 apontam os estudos.\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "af724abda701dbe967f0f79c07c804c7100bdc1c"
+    ],
+    "additions": 509,
+    "deletions": 3,
+    "total_changes": 512,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "af724abda701dbe967f0f79c07c804c7100bdc1c",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-02T23:37:37Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-12-02T23:37:37Z"
+      },
+      "message": "Merge pull request #333 from unb-mds/docs/308-309-decisoes-rf28-a-rf36\n\ndocs: decisões das issues #308 e #309 e derivados do RF28 a RF36 (#332)"
+    },
+    "parents": [
+      "a93e06b8d029e4ebbbc3e0601088a88623be3484",
+      "6c0ed9573c4cae2a52de3946fc6a468d02dd5231"
+    ],
+    "additions": 393,
+    "deletions": 63,
+    "total_changes": 456,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "6c0ed9573c4cae2a52de3946fc6a468d02dd5231",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-02T23:16:33Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-02T23:16:33Z"
+      },
+      "message": "docs: derivar o specs.md e os demais documentos do RF28 a RF36 (#332)\n\nAcrescenta ao specs.md a seção 13 com o contrato mínimo da Release 3 e da\nRelease 4, alinha a regra sobre dados acadêmicos ao RNF01 revalidado e\nregistra N = 3. Atualiza o modelo de dados da arquitetura (RF28 e RF30), a\ntransparência (linhas previstas, ainda não publicadas) e a matriz de\nrastreabilidade com as releases decididas.\n\nCo-Authored-By: Claude Sonnet 5.5 <[email removed]>"
+    },
+    "parents": [
+      "cefa64bec4902ded9a25a9e8aedbc7837514e8b6"
+    ],
+    "additions": 174,
+    "deletions": 3,
+    "total_changes": 177,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "cefa64bec4902ded9a25a9e8aedbc7837514e8b6",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-02T23:15:03Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-02T23:15:03Z"
+      },
+      "message": "docs: priorizar RF28 a RF36 e registrar a validação do time (#309)\n\nRegistra as decisões do PO: Release 3 com RF34, RF32, RF30 e RF28; Release 4\ncom RF31, RF33 e RF29; RF35 e RF36 sem release. Fecha as pendências do RF28\n(remoção imediata, pré-seleção), RF29 (conta obrigatória, integralização),\nRF30 (semestre opcional, recorte por professor e disciplina), RF31 (um\nlembrete por semestre) e RF32 (N = 3, sem contagem abaixo do mínimo).\n\nMarca o RF28 a RF36 como validados pelo time na reunião de 02/12/2026, por\nWhatsApp, e completa a data e a plataforma nas atas da #308 e da #309.\n\nCo-Authored-By: Claude Sonnet 5.5 <[email removed]>"
+    },
+    "parents": [
+      "1f2a4c81af96754b8097a3748047f6cb0f541581"
+    ],
+    "additions": 122,
+    "deletions": 60,
+    "total_changes": 182,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "1f2a4c81af96754b8097a3748047f6cb0f541581",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-02T23:10:21Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-02T23:10:21Z"
+      },
+      "message": "docs: revalidar RNF01 e RF01 para o RF28 (#308)\n\nRegistra a aprovação do time para o novo texto do RNF01 e do RF01, que\npermite guardar no servidor, com consentimento específico, só disciplina e\nprofessor da lista do RF28. Atualiza a restrição permanente do CLAUDE.md,\nadiciona a ata e separa o RNF01 na tabela de estados.\n\nO specs.md segue para regeneração na #332.\n\nCo-Authored-By: Claude Sonnet 5.5 <[email removed]>"
+    },
+    "parents": [
+      "a93e06b8d029e4ebbbc3e0601088a88623be3484"
+    ],
+    "additions": 108,
+    "deletions": 11,
+    "total_changes": 119,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "a93e06b8d029e4ebbbc3e0601088a88623be3484",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-02T21:00:11Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-12-02T21:00:11Z"
+      },
+      "message": "Merge pull request #307 from unb-mds/docs/rf29-ira-simulacao\n\ndocs: propor RF29 a RF36 (IRA, semestre e gráfico, ideias de expansão)"
+    },
+    "parents": [
+      "645927e1c075b125c2ba43b8147974d20dc69eff",
+      "f5256d06efd54a1cc8581b69794d175d8bf01ec5"
+    ],
+    "additions": 217,
+    "deletions": 0,
+    "total_changes": 217,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "f5256d06efd54a1cc8581b69794d175d8bf01ec5",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-02T18:36:14Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-02T18:36:14Z"
+      },
+      "message": "Merge remote-tracking branch 'origin/develop' into docs/rf29-ira-simulacao"
+    },
+    "parents": [
+      "769c5d18aecea2890114e679acea958bc8d8e59d",
+      "645927e1c075b125c2ba43b8147974d20dc69eff"
+    ],
+    "additions": 180,
+    "deletions": 66,
+    "total_changes": 246,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "769c5d18aecea2890114e679acea958bc8d8e59d",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-02T18:32:51Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-02T18:32:51Z"
+      },
+      "message": "docs: propor RF31 a RF36 com as ideias de expansão restantes\n\nRegistra como propostas o lembrete de avaliações pendentes (RF31), o painel de cobertura (RF32), o explorador de disciplinas (RF33), o atalho para reportar dado incorreto (RF34), o montador de grade (RF35) e o fluxograma do curso (RF36), cada uma com critérios e pendências. Seguem como propostas, sem validação do time nem do PO. O atalho do RF34 reaproveita o canal do RF25, e a grade e o fluxograma ficam como épicos.\n\nCo-Authored-By: Claude Sonnet 5.5 <[email removed]>"
+    },
+    "parents": [
+      "e5d92a6152b18fbcd33a8ac047382350955f0829"
+    ],
+    "additions": 121,
+    "deletions": 0,
+    "total_changes": 121,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "e5d92a6152b18fbcd33a8ac047382350955f0829",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-02T18:28:01Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-02T18:28:01Z"
+      },
+      "message": "docs: propor RF30 de semestre cursado e evolução da recomendação\n\nAdiciona a proposta do RF30, com critérios AC30-01 a AC30-08 e pendências.\nO registro de avaliação passa a pedir o semestre cursado e a página do\nprofessor mostra a evolução do percentual de recomendação por semestre,\nrespeitando o mínimo do RNF02 e sem nota geral.\n\nFoto do professor e materiais de estudo ficam descartados, com a razão\nregistrada na proposta. Segue como proposta, sem validação do time nem do PO.\n\nCo-Authored-By: Claude Sonnet 5.5 <[email removed]>"
+    },
+    "parents": [
+      "aefa29c3b6050666407117219c554f03061efb28"
+    ],
+    "additions": 42,
+    "deletions": 0,
+    "total_changes": 42,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "aefa29c3b6050666407117219c554f03061efb28",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-02T02:24:22Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-02T02:24:22Z"
+      },
+      "message": "docs: propor RF29 de planejamento de IRA no dispositivo do aluno\n\nAdiciona a proposta do RF29, com critérios AC29-01 a AC29-09, pendências e\no que fica fora do requisito. Os dados do histórico ficam só no dispositivo\nda pessoa e nada é gravado no servidor.\n\nA proposta parte do CalculaIRA e realiza a expansão prevista no RF28. Segue\ncomo proposta, sem validação do time nem do PO.\n\nCo-Authored-By: Claude Sonnet 5.5 <[email removed]>"
+    },
+    "parents": [
+      "e13dcd181bbf4c9c05d3481cf06be8f11fa94bf1"
+    ],
+    "additions": 54,
+    "deletions": 0,
+    "total_changes": 54,
+    "repo_name": "2026-02-UnDb"
   },
   {
     "sha": "1703e5d758e27b9562a4d22728f1c08d82b49a02",
@@ -108,6 +616,159 @@
     "repo_name": "2026-02-UnDb"
   },
   {
+    "sha": "645927e1c075b125c2ba43b8147974d20dc69eff",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-01T22:57:26Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-12-01T22:57:26Z"
+      },
+      "message": "Merge pull request #305 from unb-mds/docs/rf28-pendencias-avaliacao\n\ndocs: propor RF28 de pendências de avaliação na conta"
+    },
+    "parents": [
+      "791d98b35200e9917c53174ddc6e138408bd436a",
+      "694c073191cae37dea1c6736712380322caea0f3"
+    ],
+    "additions": 76,
+    "deletions": 0,
+    "total_changes": 76,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "694c073191cae37dea1c6736712380322caea0f3",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-01T22:53:33Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-12-01T22:53:33Z"
+      },
+      "message": "Merge branch 'develop' into docs/rf28-pendencias-avaliacao"
+    },
+    "parents": [
+      "e13dcd181bbf4c9c05d3481cf06be8f11fa94bf1",
+      "791d98b35200e9917c53174ddc6e138408bd436a"
+    ],
+    "additions": 180,
+    "deletions": 66,
+    "total_changes": 246,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "791d98b35200e9917c53174ddc6e138408bd436a",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-01T22:53:20Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-12-01T22:53:20Z"
+      },
+      "message": "Merge pull request #304 from unb-mds/feature/303-cache-leituras-publicas\n\nfeat: cache curto nas leituras públicas e repasse do user agent (#303)"
+    },
+    "parents": [
+      "f937cd84922b1f708365ac817d277ede3bfda606",
+      "69de06e56a475e56686c10a6e5257406d5d67a8a"
+    ],
+    "additions": 180,
+    "deletions": 66,
+    "total_changes": 246,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "69de06e56a475e56686c10a6e5257406d5d67a8a",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-01T22:42:12Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-01T22:42:12Z"
+      },
+      "message": "feat: cache curto nas leituras públicas e repasse do user agent (#303)\n\nAvaliação agregada, comparação de professores e comentários publicados\npassam por um cache em memória de 5 minutos (PUBLICO_CACHE_TTL), limpo a\ncada escrita bem-sucedida na API. O SSR passa a repassar o user agent\ntambém nessas chamadas.\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "f937cd84922b1f708365ac817d277ede3bfda606"
+    ],
+    "additions": 180,
+    "deletions": 66,
+    "total_changes": 246,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "e13dcd181bbf4c9c05d3481cf06be8f11fa94bf1",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-01T19:02:25Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-01T19:02:25Z"
+      },
+      "message": "docs: incluir importação opcional do histórico no RF28\n\nReescreve o RF28 para aceitar a importação opcional do histórico do\nSIGAA, com escolha item a item e por situação do que importar, um item\npor professor e gravação no servidor só de disciplina e professor.\nPropõe as alterações do RNF01 e do RF01: o servidor continua sem\nmatrícula, CPF e dados pessoais do documento, e dados acadêmicos como\nIRA e menções só podem ser guardados para finalidade definida em\nrequisito próprio, com consentimento específico. Mantém a dependência\nde revalidação da decisão de acesso de 09/09/2026.\n\nCo-Authored-By: Claude Sonnet 5.5 <[email removed]>"
+    },
+    "parents": [
+      "76560c6af79b773034cfd97d54fe006733abda59"
+    ],
+    "additions": 59,
+    "deletions": 33,
+    "total_changes": 92,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "76560c6af79b773034cfd97d54fe006733abda59",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-01T18:27:13Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-12-01T18:27:13Z"
+      },
+      "message": "docs: propor RF28 de pendências de avaliação na conta\n\nRegistra o RF28 como proposto, com critérios de aceitação, o conflito\ncom o RNF01 e a decisão de acesso de 09/09/2026 sobre histórico\nacadêmico, e as pendências que bloqueiam a implementação.\n\nCo-Authored-By: Claude Sonnet 5.5 <[email removed]>"
+    },
+    "parents": [
+      "f937cd84922b1f708365ac817d277ede3bfda606"
+    ],
+    "additions": 50,
+    "deletions": 0,
+    "total_changes": 50,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
     "sha": "12aaa80ec3f6fcecbb40879bcaec845961650452",
     "html_url": null,
     "commit": {
@@ -181,6 +842,57 @@
     "additions": 222,
     "deletions": 50,
     "total_changes": 272,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "f937cd84922b1f708365ac817d277ede3bfda606",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-30T22:37:29Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-11-30T22:37:29Z"
+      },
+      "message": "Merge pull request #301 from unb-mds/feature/300-identificar-robos\n\nfeat: registrar categoria do cliente nos logs HTTP (#300)"
+    },
+    "parents": [
+      "af6e4078fabf6a2e5892ac3b73d7f8d34de9fbbb",
+      "8a3b10f8e3e4ecb79ccd3db066e131643b9649fc"
+    ],
+    "additions": 155,
+    "deletions": 12,
+    "total_changes": 167,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "8a3b10f8e3e4ecb79ccd3db066e131643b9649fc",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-30T22:34:00Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-30T22:34:00Z"
+      },
+      "message": "feat: registrar categoria do cliente nos logs HTTP (#300)\n\n- Classifica o user agent em categorias fixas (googlebot, gptbot,\n  navegador etc.) e registra só a categoria em http.resposta.\n- O SSR das páginas públicas de professor, disciplina e avaliação repassa\n  o user agent original no cabeçalho X-UnDb-Cliente.\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "af6e4078fabf6a2e5892ac3b73d7f8d34de9fbbb"
+    ],
+    "additions": 155,
+    "deletions": 12,
+    "total_changes": 167,
     "repo_name": "2026-02-UnDb"
   },
   {
@@ -310,6 +1022,209 @@
     "repo_name": "2026-02-UnDb"
   },
   {
+    "sha": "af6e4078fabf6a2e5892ac3b73d7f8d34de9fbbb",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T03:59:47Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-11-29T03:59:47Z"
+      },
+      "message": "Merge pull request #297 from unb-mds/feature/otimizar-consultas-catalogo\n\nperf: reduzir acessos ao banco nas leituras de catálogo"
+    },
+    "parents": [
+      "7cdc8aee3449c6aa2ac7ceea812392d9f189db77",
+      "10a23f35e940a62bd16cd92ab65425fe20ffe9d2"
+    ],
+    "additions": 277,
+    "deletions": 40,
+    "total_changes": 317,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "10a23f35e940a62bd16cd92ab65425fe20ffe9d2",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T03:51:18Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T03:51:18Z"
+      },
+      "message": "test: ajustar mock da busca no navegador para o parâmetro termo\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "e7e098b26caa1edfca3fc08ea1983d073aa52db3"
+    ],
+    "additions": 2,
+    "deletions": 2,
+    "total_changes": 4,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "e7e098b26caa1edfca3fc08ea1983d073aa52db3",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T03:45:34Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-11-29T03:45:34Z"
+      },
+      "message": "Merge branch 'develop' into feature/otimizar-consultas-catalogo"
+    },
+    "parents": [
+      "98c6af958274b4965af2f3f89d1fc094e6bdbe26",
+      "7cdc8aee3449c6aa2ac7ceea812392d9f189db77"
+    ],
+    "additions": 222,
+    "deletions": 50,
+    "total_changes": 272,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "7cdc8aee3449c6aa2ac7ceea812392d9f189db77",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T03:45:14Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-11-29T03:45:14Z"
+      },
+      "message": "Merge pull request #296 from unb-mds/feature/295-modo-claro\n\nfeat: adicionar modo claro com alternância de tema (#295)"
+    },
+    "parents": [
+      "da71078227d45bc4999b99935121ae1a4231fdb6",
+      "dcbb83b263abeb2b13da900ed285d855331ab8bc"
+    ],
+    "additions": 222,
+    "deletions": 50,
+    "total_changes": 272,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "98c6af958274b4965af2f3f89d1fc094e6bdbe26",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T03:43:50Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T03:43:50Z"
+      },
+      "message": "test: atualizar teste da busca de disciplinas para chamada única com termo\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "51584e467cc3d44ce0dcd466f00a4583ec19b8eb"
+    ],
+    "additions": 8,
+    "deletions": 8,
+    "total_changes": 16,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "51584e467cc3d44ce0dcd466f00a4583ec19b8eb",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T03:35:12Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T03:35:12Z"
+      },
+      "message": "test: trocar lambda por def no teste de cache (ruff E731)\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "a4d0fd804498d283cbed6323d52f9c06c458c446"
+    ],
+    "additions": 7,
+    "deletions": 3,
+    "total_changes": 10,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "a4d0fd804498d283cbed6323d52f9c06c458c446",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T03:31:21Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T03:31:21Z"
+      },
+      "message": "perf: reduzir acessos ao banco nas leituras de catálogo\n\n- Busca de disciplinas por termo único em uma só chamada e um só SELECT\n  (código OU nome), preservando a ordem: código primeiro, depois nome.\n- Cache em memória com TTL (CATALOGO_CACHE_TTL, padrão 600 s) nos GETs de\n  disciplinas, professores e turmas, para o compute do Neon poder suspender.\n  Avaliações, destaques e comentários não são cacheados.\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "da71078227d45bc4999b99935121ae1a4231fdb6"
+    ],
+    "additions": 263,
+    "deletions": 30,
+    "total_changes": 293,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "dcbb83b263abeb2b13da900ed285d855331ab8bc",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T03:11:27Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-29T03:11:27Z"
+      },
+      "message": "feat: adicionar modo claro com alternância de tema (#295)\n\nAdiciona um modo claro opcional, com o tema escuro mantido como padrão.\nUm botão no cabeçalho (lua no escuro, sol no claro) alterna o tema; a\nescolha fica no navegador e é aplicada antes da primeira pintura.\n\n- paleta clara para os mesmos tokens de globals.css, com contraste AA\n- variante escura do logo para fundo claro\n- fundo animado da home redesenhado ao trocar de tema\n- teste de paleta passa a validar o contraste dos dois temas\n\nCo-Authored-By: Claude Opus 5.5 <[email removed]>"
+    },
+    "parents": [
+      "da71078227d45bc4999b99935121ae1a4231fdb6"
+    ],
+    "additions": 222,
+    "deletions": 50,
+    "total_changes": 272,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
     "sha": "b51a2a9fffb0a6697008253718f44af9fa8eaad1",
     "html_url": null,
     "commit": {
@@ -354,6 +1269,57 @@
     },
     "parents": [
       "5999d941baf27334a9f938f65b76471050009fca"
+    ],
+    "additions": 48,
+    "deletions": 19,
+    "total_changes": 67,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "da71078227d45bc4999b99935121ae1a4231fdb6",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-24T23:09:52Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-11-24T23:09:52Z"
+      },
+      "message": "Merge pull request #293 from unb-mds/docs/292-revisao-documentacao\n\ndocs: corrigir guias de instalação, uso e release (#292)"
+    },
+    "parents": [
+      "7a5bb99d4ae558da23a876e94d83f36f566ccab0",
+      "fcff03fa702cff246eaf41d9bf72e4d678aaca55"
+    ],
+    "additions": 48,
+    "deletions": 19,
+    "total_changes": 67,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "fcff03fa702cff246eaf41d9bf72e4d678aaca55",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-24T23:04:07Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-24T23:04:07Z"
+      },
+      "message": "docs: atualizar guias de instalação, uso e release (#292)"
+    },
+    "parents": [
+      "7a5bb99d4ae558da23a876e94d83f36f566ccab0"
     ],
     "additions": 48,
     "deletions": 19,
@@ -434,6 +1400,83 @@
     "additions": 225,
     "deletions": 78,
     "total_changes": 303,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "7a5bb99d4ae558da23a876e94d83f36f566ccab0",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-21T02:36:08Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-11-21T02:36:08Z"
+      },
+      "message": "Merge pull request #290 from unb-mds/fix/289-otimizar-comparacao-professores\n\nReduzir consultas na comparação de professores"
+    },
+    "parents": [
+      "dc119eb5eee0ccd2a36eee88c7157e8a5e14e6f6",
+      "d78dcb51295dfdbc0f6d0318d6417fb6e11096ad"
+    ],
+    "additions": 225,
+    "deletions": 78,
+    "total_changes": 303,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "d78dcb51295dfdbc0f6d0318d6417fb6e11096ad",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-21T01:37:47Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-21T01:37:47Z"
+      },
+      "message": "fix: reduzir consultas na comparação de professores (#289)"
+    },
+    "parents": [
+      "dc119eb5eee0ccd2a36eee88c7157e8a5e14e6f6"
+    ],
+    "additions": 225,
+    "deletions": 78,
+    "total_changes": 303,
+    "repo_name": "2026-02-UnDb"
+  },
+  {
+    "sha": "dc119eb5eee0ccd2a36eee88c7157e8a5e14e6f6",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Nicolas Zanin",
+        "date": "2026-11-20T18:06:34Z",
+        "login": "nicolaszanin06",
+        "id": 213249676,
+        "author_email_hash": "6ec024f120440b73442c168fbc6fedd1a1208f950f0ca0a58c5a55aff4a0d192"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2026-11-20T18:06:34Z"
+      },
+      "message": "Merge pull request #288 from unb-mds/release/2.0.0-rc.1-sync-main-develop\n\nrelease: sincronizar 2.0.0-rc.1 de main para develop"
+    },
+    "parents": [
+      "5cf2afe522ffd01e8aa2a12864bf4b5c6dbd6499",
+      "ca9d56b1930b42d9a2585fa6e707c36e545deda3"
+    ],
+    "additions": 67,
+    "deletions": 3,
+    "total_changes": 70,
     "repo_name": "2026-02-UnDb"
   },
   {
