@@ -2,19 +2,19 @@
   "repository": "2026-2-VeritasIA",
   "owner": "unb-mds",
   "branch": "main",
-  "analyzed_at": "2026-12-04T06:56:11.814502+00:00",
+  "analyzed_at": "2026-12-05T15:07:44.345418+00:00",
   "sample_config": {
     "max_files_per_language": 10,
     "strategy": "largest"
   },
   "total_files": 171,
-  "total_bytes": 3950282,
+  "total_bytes": 2940198,
   "languages": [
     {
       "language": "PNG Image",
       "file_count": 6,
       "total_bytes": 1955818,
-      "percentage": 49.51,
+      "percentage": 66.52,
       "files": [
         {
           "path": "Frontend/src/assets/logo2.png",
@@ -57,21 +57,9 @@
     {
       "language": "JSON",
       "file_count": 12,
-      "total_bytes": 1489734,
-      "percentage": 37.71,
+      "total_bytes": 479650,
+      "percentage": 16.31,
       "files": [
-        {
-          "path": "scrapers/resultados/resultados.json",
-          "name": "resultados.json",
-          "size": 516813,
-          "extension": ".json"
-        },
-        {
-          "path": "scrapers/resultados/metropoles.json",
-          "name": "metropoles.json",
-          "size": 385969,
-          "extension": ".json"
-        },
         {
           "path": "Frontend/package-lock.json",
           "name": "package-lock.json",
@@ -82,12 +70,6 @@
           "path": "package-lock.json",
           "name": "package-lock.json",
           "size": 216296,
-          "extension": ".json"
-        },
-        {
-          "path": "scrapers/resultados/g1.json",
-          "name": "g1.json",
-          "size": 118591,
           "extension": ".json"
         },
         {
@@ -103,21 +85,39 @@
           "extension": ".json"
         },
         {
-          "path": "scrapers/resultados/r7.json",
-          "name": "r7.json",
-          "size": 2582,
+          "path": "scrapers/resultados/resultados.json",
+          "name": "resultados.json",
+          "size": 7744,
           "extension": ".json"
         },
         {
-          "path": "scrapers/resultados/cnn.json",
-          "name": "cnn.json",
-          "size": 1427,
+          "path": "scrapers/resultados/metropoles.json",
+          "name": "metropoles.json",
+          "size": 5154,
+          "extension": ".json"
+        },
+        {
+          "path": "scrapers/resultados/r7.json",
+          "name": "r7.json",
+          "size": 2392,
           "extension": ".json"
         },
         {
           "path": "Frontend/package.json",
           "name": "package.json",
           "size": 1059,
+          "extension": ".json"
+        },
+        {
+          "path": "package.json",
+          "name": "package.json",
+          "size": 1026,
+          "extension": ".json"
+        },
+        {
+          "path": "scrapers/resultados/cnn.json",
+          "name": "cnn.json",
+          "size": 4,
           "extension": ".json"
         }
       ]
@@ -126,7 +126,7 @@
       "language": "Python",
       "file_count": 36,
       "total_bytes": 123108,
-      "percentage": 3.12,
+      "percentage": 4.19,
       "files": [
         {
           "path": "docs/productivity/collect_metrics.py",
@@ -194,7 +194,7 @@
       "language": "Unknown",
       "file_count": 16,
       "total_bytes": 117140,
-      "percentage": 2.97,
+      "percentage": 3.98,
       "files": [
         {
           "path": "backend/tests/__pycache__/test_dashboard_routes.cpython-314-pytest-9.1.1.pyc",
@@ -262,7 +262,7 @@
       "language": "Markdown",
       "file_count": 46,
       "total_bytes": 79157,
-      "percentage": 2.0,
+      "percentage": 2.69,
       "files": [
         {
           "path": "docs/backend/LangChain.md",
@@ -330,7 +330,7 @@
       "language": "JavaScript",
       "file_count": 26,
       "total_bytes": 71051,
-      "percentage": 1.8,
+      "percentage": 2.42,
       "files": [
         {
           "path": "Frontend/src/pages/Noticias.jsx",
@@ -398,7 +398,7 @@
       "language": "HTML",
       "file_count": 4,
       "total_bytes": 50878,
-      "percentage": 1.29,
+      "percentage": 1.73,
       "files": [
         {
           "path": "docs/dashboard/dashboard.html",
@@ -430,7 +430,7 @@
       "language": "CSS",
       "file_count": 8,
       "total_bytes": 44720,
-      "percentage": 1.13,
+      "percentage": 1.52,
       "files": [
         {
           "path": "Frontend/src/App.css",
@@ -486,7 +486,7 @@
       "language": "YAML",
       "file_count": 5,
       "total_bytes": 8607,
-      "percentage": 0.22,
+      "percentage": 0.29,
       "files": [
         {
           "path": ".github/workflows/static.yml",
@@ -524,7 +524,7 @@
       "language": "SVG Image",
       "file_count": 1,
       "total_bytes": 4126,
-      "percentage": 0.1,
+      "percentage": 0.14,
       "files": [
         {
           "path": "Frontend/src/assets/react.svg",
@@ -538,7 +538,7 @@
       "language": "XML",
       "file_count": 3,
       "total_bytes": 4023,
-      "percentage": 0.1,
+      "percentage": 0.14,
       "files": [
         {
           "path": "backend/tests/resultados/test-results_func.xml",
@@ -564,7 +564,7 @@
       "language": "No Extension",
       "file_count": 1,
       "total_bytes": 1060,
-      "percentage": 0.03,
+      "percentage": 0.04,
       "files": [
         {
           "path": "LICENSE",
@@ -650,7 +650,7 @@
     }
   ],
   "_metadata": {
-    "extracted_at": "2026-12-04T06:57:40.729624+00:00",
+    "extracted_at": "2026-12-05T15:09:00.837575+00:00",
     "file_path": "data/silver/language_analysis_2026-2-VeritasIA.json"
   }
 }
