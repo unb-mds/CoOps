@@ -2,7 +2,7 @@
   "repository": "2026-2-Followw",
   "owner": "unb-mds",
   "branch": "main",
-  "extracted_at": "2026-12-06T15:10:37.859588+00:00",
+  "extracted_at": "2026-12-07T17:49:36.811057+00:00",
   "hierarchy": {
     "name": "root",
     "type": "directory",
@@ -153,7 +153,7 @@
         "name": ".env.example",
         "type": "file",
         "language": "Unknown",
-        "size": 1378,
+        "size": 1161,
         "extension": ".example",
         "path": ".env.example"
       },
@@ -219,7 +219,7 @@
         "name": "ci.yml",
         "type": "file",
         "language": "YAML",
-        "size": 955,
+        "size": 2582,
         "extension": ".yml",
         "path": ".github/workflows/ci.yml"
       },
@@ -325,7 +325,7 @@
         "name": "AGENTS.md",
         "type": "file",
         "language": "Markdown",
-        "size": 5618,
+        "size": 5890,
         "extension": ".md",
         "path": "apps/api/AGENTS.md"
       },
@@ -377,7 +377,7 @@
         "name": "config.py",
         "type": "file",
         "language": "Python",
-        "size": 2367,
+        "size": 3634,
         "extension": ".py",
         "path": "apps/api/api/core/config.py"
       },
@@ -565,7 +565,7 @@
         "name": "logger.py",
         "type": "file",
         "language": "Python",
-        "size": 4151,
+        "size": 4518,
         "extension": ".py",
         "path": "apps/api/api/logger.py"
       },
@@ -573,7 +573,7 @@
         "name": "main.py",
         "type": "file",
         "language": "Python",
-        "size": 7442,
+        "size": 7284,
         "extension": ".py",
         "path": "apps/api/api/main.py"
       },
@@ -593,7 +593,7 @@
         "name": "account.py",
         "type": "file",
         "language": "Python",
-        "size": 3091,
+        "size": 3082,
         "extension": ".py",
         "path": "apps/api/api/modules/auth/account.py"
       },
@@ -674,6 +674,20 @@
         "size": 4491,
         "extension": ".py",
         "path": "apps/api/api/modules/classrooms/week.py"
+      },
+      {
+        "name": "health",
+        "type": "directory",
+        "path": "apps/api/api/modules/health",
+        "children": []
+      },
+      {
+        "name": "router.py",
+        "type": "file",
+        "language": "Python",
+        "size": 752,
+        "extension": ".py",
+        "path": "apps/api/api/modules/health/router.py"
       },
       {
         "name": "institutional_evaluations",
@@ -1167,7 +1181,7 @@
         "name": "rate_limit.py",
         "type": "file",
         "language": "Python",
-        "size": 5997,
+        "size": 6160,
         "extension": ".py",
         "path": "apps/api/api/rate_limit.py"
       },
@@ -1175,7 +1189,7 @@
         "name": "redis.py",
         "type": "file",
         "language": "Python",
-        "size": 776,
+        "size": 948,
         "extension": ".py",
         "path": "apps/api/api/redis.py"
       },
@@ -1205,7 +1219,7 @@
         "name": "__init__.py",
         "type": "file",
         "language": "Python",
-        "size": 1543,
+        "size": 1548,
         "extension": ".py",
         "path": "apps/api/api/sync/__init__.py"
       },
@@ -1213,7 +1227,7 @@
         "name": "engine.py",
         "type": "file",
         "language": "Python",
-        "size": 7944,
+        "size": 7589,
         "extension": ".py",
         "path": "apps/api/api/sync/engine.py"
       },
@@ -1221,23 +1235,23 @@
         "name": "queue.py",
         "type": "file",
         "language": "Python",
-        "size": 4475,
+        "size": 1886,
         "extension": ".py",
         "path": "apps/api/api/sync/queue.py"
       },
       {
-        "name": "router.py",
+        "name": "worker.py",
         "type": "file",
         "language": "Python",
-        "size": 3763,
+        "size": 5116,
         "extension": ".py",
-        "path": "apps/api/api/sync/router.py"
+        "path": "apps/api/api/sync/worker.py"
       },
       {
         "name": "pyproject.toml",
         "type": "file",
         "language": "TOML",
-        "size": 1074,
+        "size": 1017,
         "extension": ".toml",
         "path": "apps/api/pyproject.toml"
       },
@@ -1251,7 +1265,7 @@
         "name": "conftest.py",
         "type": "file",
         "language": "Python",
-        "size": 3381,
+        "size": 3013,
         "extension": ".py",
         "path": "apps/api/tests/conftest.py"
       },
@@ -1333,7 +1347,7 @@
         "name": "test_auth.py",
         "type": "file",
         "language": "Python",
-        "size": 11909,
+        "size": 11954,
         "extension": ".py",
         "path": "apps/api/tests/integration/auth/test_auth.py"
       },
@@ -1403,7 +1417,7 @@
         "name": "test_mencoes.py",
         "type": "file",
         "language": "Python",
-        "size": 5699,
+        "size": 5608,
         "extension": ".py",
         "path": "apps/api/tests/integration/classrooms/test_mencoes.py"
       },
@@ -1443,7 +1457,7 @@
         "name": "conftest.py",
         "type": "file",
         "language": "Python",
-        "size": 14440,
+        "size": 12687,
         "extension": ".py",
         "path": "apps/api/tests/integration/conftest.py"
       },
@@ -1481,7 +1495,7 @@
         "name": "test_aulas_da_semana.py",
         "type": "file",
         "language": "Python",
-        "size": 4145,
+        "size": 4096,
         "extension": ".py",
         "path": "apps/api/tests/integration/frequency/test_aulas_da_semana.py"
       },
@@ -1489,7 +1503,7 @@
         "name": "test_consulta.py",
         "type": "file",
         "language": "Python",
-        "size": 11844,
+        "size": 11829,
         "extension": ".py",
         "path": "apps/api/tests/integration/frequency/test_consulta.py"
       },
@@ -1587,7 +1601,7 @@
         "name": "test_documentos.py",
         "type": "file",
         "language": "Python",
-        "size": 3794,
+        "size": 3785,
         "extension": ".py",
         "path": "apps/api/tests/integration/me/test_documentos.py"
       },
@@ -1627,7 +1641,7 @@
         "name": "test_restaurante.py",
         "type": "file",
         "language": "Python",
-        "size": 9502,
+        "size": 9475,
         "extension": ".py",
         "path": "apps/api/tests/integration/me/test_restaurante.py"
       },
@@ -1649,7 +1663,7 @@
         "name": "test_acesso.py",
         "type": "file",
         "language": "Python",
-        "size": 4307,
+        "size": 4294,
         "extension": ".py",
         "path": "apps/api/tests/integration/oauth/test_acesso.py"
       },
@@ -1761,7 +1775,7 @@
         "name": "test_renovacao.py",
         "type": "file",
         "language": "Python",
-        "size": 8054,
+        "size": 8048,
         "extension": ".py",
         "path": "apps/api/tests/integration/oauth/test_renovacao.py"
       },
@@ -1769,7 +1783,7 @@
         "name": "test_troca_de_codigo.py",
         "type": "file",
         "language": "Python",
-        "size": 5613,
+        "size": 5562,
         "extension": ".py",
         "path": "apps/api/tests/integration/oauth/test_troca_de_codigo.py"
       },
@@ -1815,7 +1829,7 @@
         "name": "test_cache.py",
         "type": "file",
         "language": "Python",
-        "size": 11967,
+        "size": 11871,
         "extension": ".py",
         "path": "apps/api/tests/integration/posts/test_cache.py"
       },
@@ -1831,7 +1845,7 @@
         "name": "test_dashboard.py",
         "type": "file",
         "language": "Python",
-        "size": 5727,
+        "size": 5705,
         "extension": ".py",
         "path": "apps/api/tests/integration/posts/test_dashboard.py"
       },
@@ -1839,7 +1853,7 @@
         "name": "test_feed.py",
         "type": "file",
         "language": "Python",
-        "size": 5655,
+        "size": 5626,
         "extension": ".py",
         "path": "apps/api/tests/integration/posts/test_feed.py"
       },
@@ -1939,7 +1953,7 @@
         "name": "test_rate_limit.py",
         "type": "file",
         "language": "Python",
-        "size": 15614,
+        "size": 13945,
         "extension": ".py",
         "path": "apps/api/tests/integration/rate_limit/test_rate_limit.py"
       },
@@ -2049,7 +2063,7 @@
         "name": "test_sincronizacao.py",
         "type": "file",
         "language": "Python",
-        "size": 7050,
+        "size": 7024,
         "extension": ".py",
         "path": "apps/api/tests/integration/recommendations/test_sincronizacao.py"
       },
@@ -2133,7 +2147,7 @@
         "name": "conftest.py",
         "type": "file",
         "language": "Python",
-        "size": 1004,
+        "size": 995,
         "extension": ".py",
         "path": "apps/api/tests/integration/sync/conftest.py"
       },
@@ -2141,15 +2155,23 @@
         "name": "helpers.py",
         "type": "file",
         "language": "Python",
-        "size": 2646,
+        "size": 2795,
         "extension": ".py",
         "path": "apps/api/tests/integration/sync/helpers.py"
+      },
+      {
+        "name": "test_deduplicacao.py",
+        "type": "file",
+        "language": "Python",
+        "size": 1816,
+        "extension": ".py",
+        "path": "apps/api/tests/integration/sync/test_deduplicacao.py"
       },
       {
         "name": "test_jobs.py",
         "type": "file",
         "language": "Python",
-        "size": 15175,
+        "size": 13351,
         "extension": ".py",
         "path": "apps/api/tests/integration/sync/test_jobs.py"
       },
@@ -2157,7 +2179,7 @@
         "name": "test_revalidacao.py",
         "type": "file",
         "language": "Python",
-        "size": 10348,
+        "size": 10199,
         "extension": ".py",
         "path": "apps/api/tests/integration/sync/test_revalidacao.py"
       },
@@ -2187,7 +2209,7 @@
         "name": "test_cache.py",
         "type": "file",
         "language": "Python",
-        "size": 2932,
+        "size": 2914,
         "extension": ".py",
         "path": "apps/api/tests/integration/teaching_plan/test_cache.py"
       },
@@ -2211,7 +2233,7 @@
         "name": "test_sync.py",
         "type": "file",
         "language": "Python",
-        "size": 1717,
+        "size": 1697,
         "extension": ".py",
         "path": "apps/api/tests/integration/teaching_plan/test_sync.py"
       },
@@ -2240,10 +2262,18 @@
         "path": "apps/api/tests/integration/test_errors.py"
       },
       {
+        "name": "test_health.py",
+        "type": "file",
+        "language": "Python",
+        "size": 822,
+        "extension": ".py",
+        "path": "apps/api/tests/integration/test_health.py"
+      },
+      {
         "name": "test_logger.py",
         "type": "file",
         "language": "Python",
-        "size": 5045,
+        "size": 5903,
         "extension": ".py",
         "path": "apps/api/tests/integration/test_logger.py"
       },
@@ -2251,7 +2281,7 @@
         "name": "test_main.py",
         "type": "file",
         "language": "Python",
-        "size": 3482,
+        "size": 2833,
         "extension": ".py",
         "path": "apps/api/tests/integration/test_main.py"
       },
@@ -2259,7 +2289,7 @@
         "name": "test_restaurant.py",
         "type": "file",
         "language": "Python",
-        "size": 24480,
+        "size": 24471,
         "extension": ".py",
         "path": "apps/api/tests/integration/test_restaurant.py"
       },
@@ -2364,6 +2394,14 @@
         "path": "apps/api/tests/unit/test_cache.py"
       },
       {
+        "name": "test_config.py",
+        "type": "file",
+        "language": "Python",
+        "size": 2805,
+        "extension": ".py",
+        "path": "apps/api/tests/unit/test_config.py"
+      },
+      {
         "name": "test_cookies.py",
         "type": "file",
         "language": "Python",
@@ -2396,12 +2434,28 @@
         "path": "apps/api/tests/unit/test_recommendations.py"
       },
       {
+        "name": "test_redis.py",
+        "type": "file",
+        "language": "Python",
+        "size": 507,
+        "extension": ".py",
+        "path": "apps/api/tests/unit/test_redis.py"
+      },
+      {
         "name": "test_seed_campos_obrigatorios.py",
         "type": "file",
         "language": "Python",
         "size": 1740,
         "extension": ".py",
         "path": "apps/api/tests/unit/test_seed_campos_obrigatorios.py"
+      },
+      {
+        "name": "test_worker.py",
+        "type": "file",
+        "language": "Python",
+        "size": 1653,
+        "extension": ".py",
+        "path": "apps/api/tests/unit/test_worker.py"
       },
       {
         "name": "web",
@@ -2421,7 +2475,7 @@
         "name": "AGENTS.md",
         "type": "file",
         "language": "Markdown",
-        "size": 2866,
+        "size": 3177,
         "extension": ".md",
         "path": "apps/web/AGENTS.md"
       },
@@ -2459,7 +2513,7 @@
         "name": "package.json",
         "type": "file",
         "language": "JSON",
-        "size": 2175,
+        "size": 2174,
         "extension": ".json",
         "path": "apps/web/package.json"
       },
@@ -4397,7 +4451,7 @@
         "name": "client-ip.server.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 882,
+        "size": 1020,
         "extension": ".ts",
         "path": "apps/web/src/queries/client-ip.server.ts"
       },
@@ -4405,7 +4459,7 @@
         "name": "client.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 1954,
+        "size": 2536,
         "extension": ".ts",
         "path": "apps/web/src/queries/client.ts"
       },
@@ -4453,7 +4507,7 @@
         "name": "restaurant-share.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 980,
+        "size": 1035,
         "extension": ".ts",
         "path": "apps/web/src/queries/restaurant-share.ts"
       },
@@ -4469,7 +4523,7 @@
         "name": "ssr.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 623,
+        "size": 868,
         "extension": ".ts",
         "path": "apps/web/src/queries/ssr.ts"
       },
@@ -4673,7 +4727,7 @@
         "name": "privacidade.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 10181,
+        "size": 10201,
         "extension": ".tsx",
         "path": "apps/web/src/routes/privacidade.tsx"
       },
@@ -5677,7 +5731,7 @@
         "name": "client-ip.test.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 1598,
+        "size": 2342,
         "extension": ".ts",
         "path": "apps/web/tests/queries/client-ip.test.ts"
       },
@@ -5685,7 +5739,7 @@
         "name": "client.test.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 7023,
+        "size": 9344,
         "extension": ".ts",
         "path": "apps/web/tests/queries/client.test.ts"
       },
@@ -5949,7 +6003,7 @@
         "name": "restaurant-share.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 14643,
+        "size": 15645,
         "extension": ".tsx",
         "path": "apps/web/tests/routes/restaurant-share.test.tsx"
       },
@@ -5973,7 +6027,7 @@
         "name": "ru.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 12209,
+        "size": 12362,
         "extension": ".tsx",
         "path": "apps/web/tests/routes/ru.test.tsx"
       },
@@ -6083,7 +6137,7 @@
         "name": "vite.config.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 1262,
+        "size": 1772,
         "extension": ".ts",
         "path": "apps/web/vite.config.ts"
       },
@@ -6091,7 +6145,7 @@
         "name": "bun.lock",
         "type": "file",
         "language": "Lock File",
-        "size": 250247,
+        "size": 249943,
         "extension": ".lock",
         "path": "bun.lock"
       },
@@ -6107,9 +6161,47 @@
         "name": "compose.yml",
         "type": "file",
         "language": "YAML",
-        "size": 1183,
+        "size": 517,
         "extension": ".yml",
         "path": "compose.yml"
+      },
+      {
+        "name": "deploy",
+        "type": "directory",
+        "path": "deploy",
+        "children": []
+      },
+      {
+        "name": ".env.example",
+        "type": "file",
+        "language": "Unknown",
+        "size": 338,
+        "extension": ".example",
+        "path": "deploy/.env.example"
+      },
+      {
+        "name": "Dockerfile",
+        "type": "file",
+        "language": "No Extension",
+        "size": 1359,
+        "extension": "",
+        "path": "deploy/Dockerfile"
+      },
+      {
+        "name": "Dockerfile.dockerignore",
+        "type": "file",
+        "language": "Docker Ignore",
+        "size": 96,
+        "extension": ".dockerignore",
+        "path": "deploy/Dockerfile.dockerignore"
+      },
+      {
+        "name": "compose.yml",
+        "type": "file",
+        "language": "YAML",
+        "size": 3504,
+        "extension": ".yml",
+        "path": "deploy/compose.yml"
       },
       {
         "name": "docs",
@@ -6143,7 +6235,7 @@
         "name": "arquitetura.md",
         "type": "file",
         "language": "Markdown",
-        "size": 18045,
+        "size": 18032,
         "extension": ".md",
         "path": "docs/arquitetura.md"
       },
@@ -6165,7 +6257,7 @@
         "name": "components_backend.svg",
         "type": "file",
         "language": "SVG Image",
-        "size": 55565,
+        "size": 55899,
         "extension": ".svg",
         "path": "docs/assets/components_backend.svg"
       },
@@ -6181,7 +6273,7 @@
         "name": "container.svg",
         "type": "file",
         "language": "SVG Image",
-        "size": 35377,
+        "size": 30936,
         "extension": ".svg",
         "path": "docs/assets/container.svg"
       },
@@ -6189,7 +6281,7 @@
         "name": "context.svg",
         "type": "file",
         "language": "SVG Image",
-        "size": 26984,
+        "size": 21857,
         "extension": ".svg",
         "path": "docs/assets/context.svg"
       },
@@ -6339,7 +6431,7 @@
         "name": "cache-e-sincronizacao.md",
         "type": "file",
         "language": "Markdown",
-        "size": 14269,
+        "size": 14651,
         "extension": ".md",
         "path": "docs/cache-e-sincronizacao.md"
       },
@@ -6361,7 +6453,7 @@
         "name": "components_backend.puml",
         "type": "file",
         "language": "Unknown",
-        "size": 2854,
+        "size": 2817,
         "extension": ".puml",
         "path": "docs/diagrams/components_backend.puml"
       },
@@ -6377,7 +6469,7 @@
         "name": "container.puml",
         "type": "file",
         "language": "Unknown",
-        "size": 1691,
+        "size": 1477,
         "extension": ".puml",
         "path": "docs/diagrams/container.puml"
       },
@@ -6385,7 +6477,7 @@
         "name": "context.puml",
         "type": "file",
         "language": "Unknown",
-        "size": 1358,
+        "size": 1095,
         "extension": ".puml",
         "path": "docs/diagrams/context.puml"
       },
@@ -6401,7 +6493,7 @@
         "name": "limite-de-requisicoes.md",
         "type": "file",
         "language": "Markdown",
-        "size": 2645,
+        "size": 2881,
         "extension": ".md",
         "path": "docs/limite-de-requisicoes.md"
       },
@@ -6455,7 +6547,7 @@
         "name": "requisitos.md",
         "type": "file",
         "language": "Markdown",
-        "size": 41389,
+        "size": 41378,
         "extension": ".md",
         "path": "docs/requisitos.md"
       },
@@ -6463,7 +6555,7 @@
         "name": "seguranca.md",
         "type": "file",
         "language": "Markdown",
-        "size": 8299,
+        "size": 8138,
         "extension": ".md",
         "path": "docs/seguranca.md"
       },
@@ -7783,7 +7875,7 @@
         "name": "pyproject.toml",
         "type": "file",
         "language": "TOML",
-        "size": 717,
+        "size": 711,
         "extension": ".toml",
         "path": "packages/sigaa-client/pyproject.toml"
       },
@@ -8913,7 +9005,7 @@
         "name": "uv.lock",
         "type": "file",
         "language": "Lock File",
-        "size": 405812,
+        "size": 405915,
         "extension": ".lock",
         "path": "uv.lock"
       },
@@ -8928,7 +9020,7 @@
     ]
   },
   "_metadata": {
-    "extracted_at": "2026-12-06T15:11:44.384547+00:00",
+    "extracted_at": "2026-12-07T17:50:56.258063+00:00",
     "file_path": "data/silver/hierarchy_2026-2-Followw.json"
   }
 }
