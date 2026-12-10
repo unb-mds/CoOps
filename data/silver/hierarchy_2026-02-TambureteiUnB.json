@@ -2,7 +2,7 @@
   "repository": "2026-02-TambureteiUnB",
   "owner": "unb-mds",
   "branch": "main",
-  "extracted_at": "2026-12-09T19:48:26.379296+00:00",
+  "extracted_at": "2026-12-10T21:43:05.893732+00:00",
   "hierarchy": {
     "name": "root",
     "type": "directory",
@@ -572,6 +572,14 @@
         "path": "backend/alembic/versions/023_add_comentario_updated_at.py"
       },
       {
+        "name": "024_add_notificacoes.py",
+        "type": "file",
+        "language": "Python",
+        "size": 1954,
+        "extension": ".py",
+        "path": "backend/alembic/versions/024_add_notificacoes.py"
+      },
+      {
         "name": "325da4c00b26_permite_reenvio_apos_recusa_e_adiciona_.py",
         "type": "file",
         "language": "Python",
@@ -697,7 +705,7 @@
         "name": "materiais.py",
         "type": "file",
         "language": "Python",
-        "size": 7682,
+        "size": 8866,
         "extension": ".py",
         "path": "backend/app/api/routers/materiais.py"
       },
@@ -708,6 +716,14 @@
         "size": 6836,
         "extension": ".py",
         "path": "backend/app/api/routers/moderacao.py"
+      },
+      {
+        "name": "notificacoes.py",
+        "type": "file",
+        "language": "Python",
+        "size": 2151,
+        "extension": ".py",
+        "path": "backend/app/api/routers/notificacoes.py"
       },
       {
         "name": "perfil.py",
@@ -767,7 +783,7 @@
         "name": "curadoria.py",
         "type": "file",
         "language": "Python",
-        "size": 3707,
+        "size": 3741,
         "extension": ".py",
         "path": "backend/app/api/schemas/curadoria.py"
       },
@@ -831,9 +847,17 @@
         "name": "material.py",
         "type": "file",
         "language": "Python",
-        "size": 3476,
+        "size": 3512,
         "extension": ".py",
         "path": "backend/app/api/schemas/material.py"
+      },
+      {
+        "name": "notificacao.py",
+        "type": "file",
+        "language": "Python",
+        "size": 460,
+        "extension": ".py",
+        "path": "backend/app/api/schemas/notificacao.py"
       },
       {
         "name": "professor.py",
@@ -987,7 +1011,7 @@
         "name": "main.py",
         "type": "file",
         "language": "Python",
-        "size": 1934,
+        "size": 1988,
         "extension": ".py",
         "path": "backend/app/main.py"
       },
@@ -1001,7 +1025,7 @@
         "name": "__init__.py",
         "type": "file",
         "language": "Python",
-        "size": 1258,
+        "size": 1324,
         "extension": ".py",
         "path": "backend/app/models/__init__.py"
       },
@@ -1092,6 +1116,14 @@
         "size": 4601,
         "extension": ".py",
         "path": "backend/app/models/metrica.py"
+      },
+      {
+        "name": "notificacao.py",
+        "type": "file",
+        "language": "Python",
+        "size": 1089,
+        "extension": ".py",
+        "path": "backend/app/models/notificacao.py"
       },
       {
         "name": "professor.py",
@@ -1532,6 +1564,14 @@
         "path": "backend/app/repositories/metricas_repo.py"
       },
       {
+        "name": "notificacao_repo.py",
+        "type": "file",
+        "language": "Python",
+        "size": 1792,
+        "extension": ".py",
+        "path": "backend/app/repositories/notificacao_repo.py"
+      },
+      {
         "name": "professor_repo.py",
         "type": "file",
         "language": "Python",
@@ -1621,7 +1661,7 @@
         "name": "curadoria_service.py",
         "type": "file",
         "language": "Python",
-        "size": 8660,
+        "size": 11898,
         "extension": ".py",
         "path": "backend/app/services/curadoria_service.py"
       },
@@ -1661,7 +1701,7 @@
         "name": "doacao_service.py",
         "type": "file",
         "language": "Python",
-        "size": 33035,
+        "size": 35316,
         "extension": ".py",
         "path": "backend/app/services/doacao_service.py"
       },
@@ -1701,7 +1741,7 @@
         "name": "material_service.py",
         "type": "file",
         "language": "Python",
-        "size": 17471,
+        "size": 23571,
         "extension": ".py",
         "path": "backend/app/services/material_service.py"
       },
@@ -1712,6 +1752,14 @@
         "size": 11504,
         "extension": ".py",
         "path": "backend/app/services/moderacao_ia_service.py"
+      },
+      {
+        "name": "notificacao_service.py",
+        "type": "file",
+        "language": "Python",
+        "size": 2272,
+        "extension": ".py",
+        "path": "backend/app/services/notificacao_service.py"
       },
       {
         "name": "professor_service.py",
@@ -1883,7 +1931,7 @@
         "name": "test_conteudos_arquivos.py",
         "type": "file",
         "language": "Python",
-        "size": 5035,
+        "size": 5026,
         "extension": ".py",
         "path": "backend/tests/integration/test_conteudos_arquivos.py"
       },
@@ -1947,7 +1995,7 @@
         "name": "test_materiais.py",
         "type": "file",
         "language": "Python",
-        "size": 23567,
+        "size": 24006,
         "extension": ".py",
         "path": "backend/tests/integration/test_materiais.py"
       },
@@ -1971,7 +2019,7 @@
         "name": "test_migracao_material.py",
         "type": "file",
         "language": "Python",
-        "size": 6305,
+        "size": 6400,
         "extension": ".py",
         "path": "backend/tests/integration/test_migracao_material.py"
       },
@@ -1982,6 +2030,14 @@
         "size": 13252,
         "extension": ".py",
         "path": "backend/tests/integration/test_moderacao_ia.py"
+      },
+      {
+        "name": "test_notificacoes_reenvio.py",
+        "type": "file",
+        "language": "Python",
+        "size": 6377,
+        "extension": ".py",
+        "path": "backend/tests/integration/test_notificacoes_reenvio.py"
       },
       {
         "name": "test_professor_service.py",
@@ -2969,7 +3025,7 @@
         "name": "MateriaisApoio.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 39183,
+        "size": 39200,
         "extension": ".tsx",
         "path": "frontend/components/MateriaisApoio.tsx"
       },
@@ -3287,7 +3343,7 @@
         "name": "page.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 42501,
+        "size": 43770,
         "extension": ".tsx",
         "path": "frontend/src/app/moderacao/page.tsx"
       },
@@ -3309,7 +3365,7 @@
         "name": "page.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 16608,
+        "size": 17019,
         "extension": ".tsx",
         "path": "frontend/src/app/perfil/page.tsx"
       },
@@ -3481,7 +3537,7 @@
         "name": "EditMaterialModal.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 7658,
+        "size": 11503,
         "extension": ".tsx",
         "path": "frontend/src/components/EditMaterialModal.tsx"
       },
@@ -3545,7 +3601,7 @@
         "name": "MaterialPreviewModal.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 8663,
+        "size": 9495,
         "extension": ".tsx",
         "path": "frontend/src/components/MaterialPreviewModal.tsx"
       },
@@ -3561,7 +3617,7 @@
         "name": "MinhasContribuicoesSection.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 12865,
+        "size": 14124,
         "extension": ".tsx",
         "path": "frontend/src/components/MinhasContribuicoesSection.tsx"
       },
@@ -3577,7 +3633,7 @@
         "name": "ModerationCard.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 9335,
+        "size": 10685,
         "extension": ".tsx",
         "path": "frontend/src/components/ModerationCard.tsx"
       },
@@ -3585,9 +3641,17 @@
         "name": "Navbar.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 10751,
+        "size": 10912,
         "extension": ".tsx",
         "path": "frontend/src/components/Navbar.tsx"
+      },
+      {
+        "name": "NotificationBell.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 11834,
+        "extension": ".tsx",
+        "path": "frontend/src/components/NotificationBell.tsx"
       },
       {
         "name": "OpenDataExportBar.tsx",
@@ -3799,7 +3863,7 @@
         "name": "UIFlows.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 9864,
+        "size": 13168,
         "extension": ".tsx",
         "path": "frontend/src/components/__tests__/UIFlows.test.tsx"
       },
@@ -4311,7 +4375,7 @@
         "name": "materialService.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 8500,
+        "size": 9441,
         "extension": ".ts",
         "path": "frontend/src/services/materialService.ts"
       },
@@ -4319,9 +4383,17 @@
         "name": "moderacaoService.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 14321,
+        "size": 14545,
         "extension": ".ts",
         "path": "frontend/src/services/moderacaoService.ts"
+      },
+      {
+        "name": "notificacaoService.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 722,
+        "extension": ".ts",
+        "path": "frontend/src/services/notificacaoService.ts"
       },
       {
         "name": "openDataService.ts",
@@ -4427,7 +4499,7 @@
         "name": "material.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 2057,
+        "size": 2089,
         "extension": ".ts",
         "path": "frontend/src/types/material.ts"
       },
@@ -4438,6 +4510,14 @@
         "size": 4891,
         "extension": ".ts",
         "path": "frontend/src/types/moderacao.ts"
+      },
+      {
+        "name": "notificacao.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 332,
+        "extension": ".ts",
+        "path": "frontend/src/types/notificacao.ts"
       },
       {
         "name": "openData.ts",
@@ -4954,7 +5034,7 @@
     ]
   },
   "_metadata": {
-    "extracted_at": "2026-12-09T19:49:30.457681+00:00",
+    "extracted_at": "2026-12-10T21:44:25.983917+00:00",
     "file_path": "data/silver/hierarchy_2026-02-TambureteiUnB.json"
   }
 }

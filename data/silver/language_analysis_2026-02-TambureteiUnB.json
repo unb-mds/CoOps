@@ -2,19 +2,19 @@
   "repository": "2026-02-TambureteiUnB",
   "owner": "unb-mds",
   "branch": "main",
-  "analyzed_at": "2026-12-09T19:48:26.379296+00:00",
+  "analyzed_at": "2026-12-10T21:43:05.893732+00:00",
   "sample_config": {
     "max_files_per_language": 10,
     "strategy": "largest"
   },
-  "total_files": 543,
-  "total_bytes": 5283741,
+  "total_files": 553,
+  "total_bytes": 5339887,
   "languages": [
     {
       "language": "TypeScript",
-      "file_count": 167,
-      "total_bytes": 1387198,
-      "percentage": 26.25,
+      "file_count": 170,
+      "total_bytes": 1413731,
+      "percentage": 26.47,
       "files": [
         {
           "path": "frontend/src/figma-export/src/App.tsx",
@@ -35,15 +35,15 @@
           "extension": ".tsx"
         },
         {
-          "path": "frontend/src/components/DificuldadesPanel.tsx",
-          "name": "DificuldadesPanel.tsx",
-          "size": 42913,
+          "path": "frontend/src/app/moderacao/page.tsx",
+          "name": "page.tsx",
+          "size": 43770,
           "extension": ".tsx"
         },
         {
-          "path": "frontend/src/app/moderacao/page.tsx",
-          "name": "page.tsx",
-          "size": 42501,
+          "path": "frontend/src/components/DificuldadesPanel.tsx",
+          "name": "DificuldadesPanel.tsx",
+          "size": 42913,
           "extension": ".tsx"
         },
         {
@@ -55,7 +55,7 @@
         {
           "path": "frontend/components/MateriaisApoio.tsx",
           "name": "MateriaisApoio.tsx",
-          "size": 39183,
+          "size": 39200,
           "extension": ".tsx"
         },
         {
@@ -79,10 +79,78 @@
       ]
     },
     {
+      "language": "Python",
+      "file_count": 217,
+      "total_bytes": 1098837,
+      "percentage": 20.58,
+      "files": [
+        {
+          "path": "backend/app/pipeline/extractors/sigaa_extractor.py",
+          "name": "sigaa_extractor.py",
+          "size": 54367,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/tests/unit/test_pipeline.py",
+          "name": "test_pipeline.py",
+          "size": 49123,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/app/services/doacao_service.py",
+          "name": "doacao_service.py",
+          "size": 35316,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/app/pipeline/loaders/db_loader.py",
+          "name": "db_loader.py",
+          "size": 28083,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/app/services/historico_parser_service.py",
+          "name": "historico_parser_service.py",
+          "size": 27633,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/tests/integration/test_materiais.py",
+          "name": "test_materiais.py",
+          "size": 24006,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/app/services/material_service.py",
+          "name": "material_service.py",
+          "size": 23571,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/app/services/historico_importacao_service.py",
+          "name": "historico_importacao_service.py",
+          "size": 22518,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/app/pipeline/extractors/dpo_anuario_extractor.py",
+          "name": "dpo_anuario_extractor.py",
+          "size": 20625,
+          "extension": ".py"
+        },
+        {
+          "path": "backend/tests/integration/test_estatistica_consolidada.py",
+          "name": "test_estatistica_consolidada.py",
+          "size": 20051,
+          "extension": ".py"
+        }
+      ]
+    },
+    {
       "language": "JSON",
       "file_count": 19,
       "total_bytes": 1074594,
-      "percentage": 20.34,
+      "percentage": 20.12,
       "files": [
         {
           "path": "frontend/package-lock.json",
@@ -147,78 +215,10 @@
       ]
     },
     {
-      "language": "Python",
-      "file_count": 210,
-      "total_bytes": 1069224,
-      "percentage": 20.24,
-      "files": [
-        {
-          "path": "backend/app/pipeline/extractors/sigaa_extractor.py",
-          "name": "sigaa_extractor.py",
-          "size": 54367,
-          "extension": ".py"
-        },
-        {
-          "path": "backend/tests/unit/test_pipeline.py",
-          "name": "test_pipeline.py",
-          "size": 49123,
-          "extension": ".py"
-        },
-        {
-          "path": "backend/app/services/doacao_service.py",
-          "name": "doacao_service.py",
-          "size": 33035,
-          "extension": ".py"
-        },
-        {
-          "path": "backend/app/pipeline/loaders/db_loader.py",
-          "name": "db_loader.py",
-          "size": 28083,
-          "extension": ".py"
-        },
-        {
-          "path": "backend/app/services/historico_parser_service.py",
-          "name": "historico_parser_service.py",
-          "size": 27633,
-          "extension": ".py"
-        },
-        {
-          "path": "backend/tests/integration/test_materiais.py",
-          "name": "test_materiais.py",
-          "size": 23567,
-          "extension": ".py"
-        },
-        {
-          "path": "backend/app/services/historico_importacao_service.py",
-          "name": "historico_importacao_service.py",
-          "size": 22518,
-          "extension": ".py"
-        },
-        {
-          "path": "backend/app/pipeline/extractors/dpo_anuario_extractor.py",
-          "name": "dpo_anuario_extractor.py",
-          "size": 20625,
-          "extension": ".py"
-        },
-        {
-          "path": "backend/tests/integration/test_estatistica_consolidada.py",
-          "name": "test_estatistica_consolidada.py",
-          "size": 20051,
-          "extension": ".py"
-        },
-        {
-          "path": "backend/app/services/material_service.py",
-          "name": "material_service.py",
-          "size": 17471,
-          "extension": ".py"
-        }
-      ]
-    },
-    {
       "language": "PNG Image",
       "file_count": 16,
       "total_bytes": 1041234,
-      "percentage": 19.71,
+      "percentage": 19.5,
       "files": [
         {
           "path": "docs/assets/showcase.png",
@@ -286,7 +286,7 @@
       "language": "Markdown",
       "file_count": 70,
       "total_bytes": 533761,
-      "percentage": 10.1,
+      "percentage": 10.0,
       "files": [
         {
           "path": "docs/engenharia/arquitetura.md",
@@ -354,7 +354,7 @@
       "language": "YAML",
       "file_count": 7,
       "total_bytes": 51554,
-      "percentage": 0.98,
+      "percentage": 0.97,
       "files": [
         {
           "path": "frontend/src/figma-export/pnpm-lock.yaml",
@@ -404,7 +404,7 @@
       "language": "CSS",
       "file_count": 3,
       "total_bytes": 50329,
-      "percentage": 0.95,
+      "percentage": 0.94,
       "files": [
         {
           "path": "docs/stylesheets/extra.css",
@@ -512,7 +512,7 @@
       "language": "JavaScript",
       "file_count": 1,
       "total_bytes": 12007,
-      "percentage": 0.23,
+      "percentage": 0.22,
       "files": [
         {
           "path": "docs/javascripts/extra.js",
@@ -822,7 +822,7 @@
     }
   ],
   "_metadata": {
-    "extracted_at": "2026-12-09T19:49:30.455923+00:00",
+    "extracted_at": "2026-12-10T21:44:25.980981+00:00",
     "file_path": "data/silver/language_analysis_2026-02-TambureteiUnB.json"
   }
 }
