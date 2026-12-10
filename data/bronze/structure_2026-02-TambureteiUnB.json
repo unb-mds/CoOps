@@ -2,7 +2,7 @@
   "owner": "unb-mds",
   "repository": "2026-02-TambureteiUnB",
   "branch": "main",
-  "sha": "47ae9dff2931235f57d64ee7c87e081293ad2321",
+  "sha": "e4499dac0542f0b38c6adadda1f748979fd0fad3",
   "tree": [
     {
       "name": ".agents",
@@ -430,7 +430,7 @@
       "name": "backend",
       "path": "backend",
       "type": "directory",
-      "sha": "90f05b9b30e8934c10fdd570212f6de4e4149037",
+      "sha": "2eb1824cb8211ca78d5d76beef640f86a5a59566",
       "mode": "040000",
       "children": []
     },
@@ -458,7 +458,7 @@
       "name": "alembic",
       "path": "backend/alembic",
       "type": "directory",
-      "sha": "2ddbab754858d3b0f4e6db7f315c16ece5eb3b16",
+      "sha": "d3e968850fa0ae3957bd1ad63b13bbcb68fce398",
       "mode": "040000",
       "children": []
     },
@@ -486,7 +486,7 @@
       "name": "versions",
       "path": "backend/alembic/versions",
       "type": "directory",
-      "sha": "d98b5c3fcec3827ff626e28871796992eee123bf",
+      "sha": "cc52a0bd80d5672c78ddb650d745c66d25deadd3",
       "mode": "040000",
       "children": []
     },
@@ -721,6 +721,16 @@
       "is_binary": false
     },
     {
+      "name": "024_add_notificacoes.py",
+      "path": "backend/alembic/versions/024_add_notificacoes.py",
+      "type": "file",
+      "sha": "865af6c1d806e789b98bb02d8006f23a04ed5caa",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 1954,
+      "is_binary": false
+    },
+    {
       "name": "325da4c00b26_permite_reenvio_apos_recusa_e_adiciona_.py",
       "path": "backend/alembic/versions/325da4c00b26_permite_reenvio_apos_recusa_e_adiciona_.py",
       "type": "file",
@@ -734,7 +744,7 @@
       "name": "app",
       "path": "backend/app",
       "type": "directory",
-      "sha": "4d0a7a4a09ef3b1a4fd6fd4f224d0f8c91ed8c07",
+      "sha": "9d7f54f75958175588ec630b96a1bdc9319a6dd5",
       "mode": "040000",
       "children": []
     },
@@ -752,7 +762,7 @@
       "name": "api",
       "path": "backend/app/api",
       "type": "directory",
-      "sha": "c026889f0e0c7ad7cdd94b346dbd7f857a7532e1",
+      "sha": "f3c1cb93e4f297cc1d08ad294285a857a0851831",
       "mode": "040000",
       "children": []
     },
@@ -780,7 +790,7 @@
       "name": "routers",
       "path": "backend/app/api/routers",
       "type": "directory",
-      "sha": "ab2c4df803711bdb302e8ccae1199cb4cfe377c1",
+      "sha": "28bdc076cc9c032656255dfd752b7213159d94b2",
       "mode": "040000",
       "children": []
     },
@@ -878,10 +888,10 @@
       "name": "materiais.py",
       "path": "backend/app/api/routers/materiais.py",
       "type": "file",
-      "sha": "10251579f0dd2a9ac5b782ffb42d719f4be503c4",
+      "sha": "cd34698886d57383593b3c7aa7ebc63912ff2025",
       "mode": "100644",
       "extension": ".py",
-      "size": 7682,
+      "size": 8866,
       "is_binary": false
     },
     {
@@ -892,6 +902,16 @@
       "mode": "100644",
       "extension": ".py",
       "size": 6836,
+      "is_binary": false
+    },
+    {
+      "name": "notificacoes.py",
+      "path": "backend/app/api/routers/notificacoes.py",
+      "type": "file",
+      "sha": "23c4a4cd27f933e5d40c47a69523b40fa460a305",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 2151,
       "is_binary": false
     },
     {
@@ -938,7 +958,7 @@
       "name": "schemas",
       "path": "backend/app/api/schemas",
       "type": "directory",
-      "sha": "17d8230e14996f16b6840fe0b9335effb77189c8",
+      "sha": "51be388e7ce4026b00ced4099cad8e7e52042cd6",
       "mode": "040000",
       "children": []
     },
@@ -966,10 +986,10 @@
       "name": "curadoria.py",
       "path": "backend/app/api/schemas/curadoria.py",
       "type": "file",
-      "sha": "3bb64cd4f89e426dac85055e5aee3bef6ee93bb5",
+      "sha": "56489e6abdab48817bdb8de22447f75b936d2459",
       "mode": "100644",
       "extension": ".py",
-      "size": 3707,
+      "size": 3741,
       "is_binary": false
     },
     {
@@ -1046,10 +1066,20 @@
       "name": "material.py",
       "path": "backend/app/api/schemas/material.py",
       "type": "file",
-      "sha": "c06374b768742092e9a13460b092971ec38c95d4",
+      "sha": "ce1cd73ffc1442e403160b81dd9bdb681fd9b095",
       "mode": "100644",
       "extension": ".py",
-      "size": 3476,
+      "size": 3512,
+      "is_binary": false
+    },
+    {
+      "name": "notificacao.py",
+      "path": "backend/app/api/schemas/notificacao.py",
+      "type": "file",
+      "sha": "062a1ccd5ea304ed9b95261d3db1c66fc257b70a",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 460,
       "is_binary": false
     },
     {
@@ -1242,17 +1272,17 @@
       "name": "main.py",
       "path": "backend/app/main.py",
       "type": "file",
-      "sha": "e0704842fcf4ea82d7448994e4696c8b1ca11fc8",
+      "sha": "a86b6217225117c5a7ecbcffc62ba8f3163ae2ba",
       "mode": "100644",
       "extension": ".py",
-      "size": 1934,
+      "size": 1988,
       "is_binary": false
     },
     {
       "name": "models",
       "path": "backend/app/models",
       "type": "directory",
-      "sha": "b0cab8a8c31fdf29cc353dfcda9ccd08f19006ea",
+      "sha": "126a4ec3c2b0475ef7cc82d3ee5cee2850ceabc0",
       "mode": "040000",
       "children": []
     },
@@ -1260,10 +1290,10 @@
       "name": "__init__.py",
       "path": "backend/app/models/__init__.py",
       "type": "file",
-      "sha": "4e75eff1c38c3d53c1a416753b6f8e510da1b0b6",
+      "sha": "d199ff5763184a066bd25807ea8f333e8477e4b6",
       "mode": "100644",
       "extension": ".py",
-      "size": 1258,
+      "size": 1324,
       "is_binary": false
     },
     {
@@ -1374,6 +1404,16 @@
       "mode": "100644",
       "extension": ".py",
       "size": 4601,
+      "is_binary": false
+    },
+    {
+      "name": "notificacao.py",
+      "path": "backend/app/models/notificacao.py",
+      "type": "file",
+      "sha": "6b3026dd2de6f6ccdb31768d13f00d48812c4536",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 1089,
       "is_binary": false
     },
     {
@@ -1794,7 +1834,7 @@
       "name": "repositories",
       "path": "backend/app/repositories",
       "type": "directory",
-      "sha": "bcd700ebeddbf085f5cd6da250b041635c6fd86f",
+      "sha": "f7d92210878df944446d6399235c6e85f9fffa03",
       "mode": "040000",
       "children": []
     },
@@ -1929,6 +1969,16 @@
       "is_binary": false
     },
     {
+      "name": "notificacao_repo.py",
+      "path": "backend/app/repositories/notificacao_repo.py",
+      "type": "file",
+      "sha": "ee2a1d043a85e7a4bf3efe6eb3201314d69ed0d1",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 1792,
+      "is_binary": false
+    },
+    {
       "name": "professor_repo.py",
       "path": "backend/app/repositories/professor_repo.py",
       "type": "file",
@@ -1992,7 +2042,7 @@
       "name": "services",
       "path": "backend/app/services",
       "type": "directory",
-      "sha": "bcb1cad3e838050e9494f92a4c46da232570425a",
+      "sha": "7dd9f67f27b4e5102d9edf3290a45f65474d5b05",
       "mode": "040000",
       "children": []
     },
@@ -2040,10 +2090,10 @@
       "name": "curadoria_service.py",
       "path": "backend/app/services/curadoria_service.py",
       "type": "file",
-      "sha": "b87ac3684ea3de493ec61f59e87f2259fe6ed7ba",
+      "sha": "40e59cb1384e6a02a8935b5e8e94c4548ba2f424",
       "mode": "100644",
       "extension": ".py",
-      "size": 8660,
+      "size": 11898,
       "is_binary": false
     },
     {
@@ -2090,10 +2140,10 @@
       "name": "doacao_service.py",
       "path": "backend/app/services/doacao_service.py",
       "type": "file",
-      "sha": "7d725ac4e88d43db3a03c6af5127b7b6d2fb369b",
+      "sha": "369a30a4f07a2837639bd25415c5936111a06764",
       "mode": "100644",
       "extension": ".py",
-      "size": 33035,
+      "size": 35316,
       "is_binary": false
     },
     {
@@ -2140,10 +2190,10 @@
       "name": "material_service.py",
       "path": "backend/app/services/material_service.py",
       "type": "file",
-      "sha": "fb50ec2a28423e60349299e4d8408d80feccc516",
+      "sha": "3130d57629d42501e2196f62a32e283d7acb249c",
       "mode": "100644",
       "extension": ".py",
-      "size": 17471,
+      "size": 23571,
       "is_binary": false
     },
     {
@@ -2154,6 +2204,16 @@
       "mode": "100644",
       "extension": ".py",
       "size": 11504,
+      "is_binary": false
+    },
+    {
+      "name": "notificacao_service.py",
+      "path": "backend/app/services/notificacao_service.py",
+      "type": "file",
+      "sha": "1f5ff16ee3c8f833ce8a69bf18480520a5ab765a",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 2272,
       "is_binary": false
     },
     {
@@ -2258,7 +2318,7 @@
       "name": "tests",
       "path": "backend/tests",
       "type": "directory",
-      "sha": "1ab98c395c69db112b6749c778e5023356f4f720",
+      "sha": "79ee652cc6d077918415b03631766e9a4938c8c9",
       "mode": "040000",
       "children": []
     },
@@ -2286,7 +2346,7 @@
       "name": "integration",
       "path": "backend/tests/integration",
       "type": "directory",
-      "sha": "006a78307ff96cf9a758c1eaf6d30a4e644ada92",
+      "sha": "49135be659919a4fa04304b4ec4e9ef519dab0b5",
       "mode": "040000",
       "children": []
     },
@@ -2370,10 +2430,10 @@
       "name": "test_conteudos_arquivos.py",
       "path": "backend/tests/integration/test_conteudos_arquivos.py",
       "type": "file",
-      "sha": "e49ebf69a0038027d49c417416ca9eda8acc5e70",
+      "sha": "2daa73d7d0c3b4a001d2927859e6bdc2aa140ef8",
       "mode": "100644",
       "extension": ".py",
-      "size": 5035,
+      "size": 5026,
       "is_binary": false
     },
     {
@@ -2450,10 +2510,10 @@
       "name": "test_materiais.py",
       "path": "backend/tests/integration/test_materiais.py",
       "type": "file",
-      "sha": "ef8ad70c54c672b589c95313bbf555a822283c73",
+      "sha": "4426c191f104b3a73eca02798fb4313777e73af8",
       "mode": "100644",
       "extension": ".py",
-      "size": 23567,
+      "size": 24006,
       "is_binary": false
     },
     {
@@ -2480,10 +2540,10 @@
       "name": "test_migracao_material.py",
       "path": "backend/tests/integration/test_migracao_material.py",
       "type": "file",
-      "sha": "d3bb1422cb5f82f8b6d003016397448b853c58c9",
+      "sha": "ea20cb2e12b083438212fb92af2b829a58ff3e9b",
       "mode": "100644",
       "extension": ".py",
-      "size": 6305,
+      "size": 6400,
       "is_binary": false
     },
     {
@@ -2494,6 +2554,16 @@
       "mode": "100644",
       "extension": ".py",
       "size": 13252,
+      "is_binary": false
+    },
+    {
+      "name": "test_notificacoes_reenvio.py",
+      "path": "backend/tests/integration/test_notificacoes_reenvio.py",
+      "type": "file",
+      "sha": "a52059f7654d9c1de9388cf4aa1f4e19ad6fe512",
+      "mode": "100644",
+      "extension": ".py",
+      "size": 6377,
       "is_binary": false
     },
     {
@@ -3630,7 +3700,7 @@
       "name": "frontend",
       "path": "frontend",
       "type": "directory",
-      "sha": "93ee1c06c814f2f89959aebabdaa726704296fbd",
+      "sha": "7251f6b371efda7db99ffac752117fc6377b24bc",
       "mode": "040000",
       "children": []
     },
@@ -3708,7 +3778,7 @@
       "name": "components",
       "path": "frontend/components",
       "type": "directory",
-      "sha": "f4a3968e4d31d34c8607e55f6896b2781f61bad3",
+      "sha": "43a235ac269e5b6313c81952fb76747a3af2f20b",
       "mode": "040000",
       "children": []
     },
@@ -3736,10 +3806,10 @@
       "name": "MateriaisApoio.tsx",
       "path": "frontend/components/MateriaisApoio.tsx",
       "type": "file",
-      "sha": "c81ea6501a27a794747413a65e4ec86144664fae",
+      "sha": "3e4f15b56fdfa05c1304044ff7002c2d56fc89e1",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 39183,
+      "size": 39200,
       "is_binary": false
     },
     {
@@ -3882,7 +3952,7 @@
       "name": "src",
       "path": "frontend/src",
       "type": "directory",
-      "sha": "f1fc126a873ed84d6a9c44d0d7bee112fdd5eb17",
+      "sha": "217de5363335fdb8099398e221952b8b5fd60490",
       "mode": "040000",
       "children": []
     },
@@ -3890,7 +3960,7 @@
       "name": "app",
       "path": "frontend/src/app",
       "type": "directory",
-      "sha": "999446b0802f3b7f253f6570b50c97ba53a8222d",
+      "sha": "141eb964adf108680a5770d1bbeab30a53227f6c",
       "mode": "040000",
       "children": []
     },
@@ -4134,7 +4204,7 @@
       "name": "moderacao",
       "path": "frontend/src/app/moderacao",
       "type": "directory",
-      "sha": "2c11e880ec8d69b4fe084fdb6110f3fe64940cde",
+      "sha": "a57dd48e2cc7ed80dc9b44afa9d4ff6e841c0b9c",
       "mode": "040000",
       "children": []
     },
@@ -4142,10 +4212,10 @@
       "name": "page.tsx",
       "path": "frontend/src/app/moderacao/page.tsx",
       "type": "file",
-      "sha": "65c4cf4b7bb4006b698d47537a9c95746a212da8",
+      "sha": "17160683068d9cb3fb70897afb18dd4624556024",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 42501,
+      "size": 43770,
       "is_binary": false
     },
     {
@@ -4162,7 +4232,7 @@
       "name": "perfil",
       "path": "frontend/src/app/perfil",
       "type": "directory",
-      "sha": "9d314ae2541943198dc60f9646f89ebb72571c21",
+      "sha": "b0cf70f7a009f968ccdf4e84233b92b9e7b23d94",
       "mode": "040000",
       "children": []
     },
@@ -4170,10 +4240,10 @@
       "name": "page.tsx",
       "path": "frontend/src/app/perfil/page.tsx",
       "type": "file",
-      "sha": "5e4a53c4e20bae62e4becf8a7c95de733322aaca",
+      "sha": "2f138111a9699f0cefaca786867e10af64ea2a7e",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 16608,
+      "size": 17019,
       "is_binary": false
     },
     {
@@ -4198,7 +4268,7 @@
       "name": "components",
       "path": "frontend/src/components",
       "type": "directory",
-      "sha": "6f72bb752e7a8224c9629d7e6a5455e054f2886d",
+      "sha": "2bcb890cb48d64668894b21ade28f051fefe24c6",
       "mode": "040000",
       "children": []
     },
@@ -4386,10 +4456,10 @@
       "name": "EditMaterialModal.tsx",
       "path": "frontend/src/components/EditMaterialModal.tsx",
       "type": "file",
-      "sha": "b72ed42e63717b6825ee0ad9b3afffe706d2a043",
+      "sha": "9d1ae42028d3932077d73e44a3374fd272191d2f",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 7658,
+      "size": 11503,
       "is_binary": false
     },
     {
@@ -4466,10 +4536,10 @@
       "name": "MaterialPreviewModal.tsx",
       "path": "frontend/src/components/MaterialPreviewModal.tsx",
       "type": "file",
-      "sha": "ef2c4d373c2d65f34c7e16747e658e501061f270",
+      "sha": "75824c1f78683f15dacc16ab4da9665f74e9658a",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 8663,
+      "size": 9495,
       "is_binary": false
     },
     {
@@ -4486,10 +4556,10 @@
       "name": "MinhasContribuicoesSection.tsx",
       "path": "frontend/src/components/MinhasContribuicoesSection.tsx",
       "type": "file",
-      "sha": "1d97ad621fafd70864d2ed1e3c69c3c5fe4fde82",
+      "sha": "52993dc2b2001eda53c6556a3195f96c31740d5a",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 12865,
+      "size": 14124,
       "is_binary": false
     },
     {
@@ -4506,20 +4576,30 @@
       "name": "ModerationCard.tsx",
       "path": "frontend/src/components/ModerationCard.tsx",
       "type": "file",
-      "sha": "b77cef6cf58351dc04ad6babb79ff6253f50e3f2",
+      "sha": "afbf2e5e0462f65b4d70be1ed286bd107b7ae77b",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 9335,
+      "size": 10685,
       "is_binary": false
     },
     {
       "name": "Navbar.tsx",
       "path": "frontend/src/components/Navbar.tsx",
       "type": "file",
-      "sha": "7f9d680aeaae0c78838200ab42a55676e3445b8a",
+      "sha": "5c2790023dee013a5ebd53486d682d008e1dd8b6",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 10751,
+      "size": 10912,
+      "is_binary": false
+    },
+    {
+      "name": "NotificationBell.tsx",
+      "path": "frontend/src/components/NotificationBell.tsx",
+      "type": "file",
+      "sha": "78578cc4a2a4dcf191e013e082535d5997017e16",
+      "mode": "100644",
+      "extension": ".tsx",
+      "size": 11834,
       "is_binary": false
     },
     {
@@ -4646,7 +4726,7 @@
       "name": "__tests__",
       "path": "frontend/src/components/__tests__",
       "type": "directory",
-      "sha": "6de540bd58cbdbb81870169346c541557ac1281a",
+      "sha": "b4f9b7292f628a090e5dfc7782ebb349d7269afc",
       "mode": "040000",
       "children": []
     },
@@ -4784,10 +4864,10 @@
       "name": "UIFlows.test.tsx",
       "path": "frontend/src/components/__tests__/UIFlows.test.tsx",
       "type": "file",
-      "sha": "430275b953bfb37ce6878d4ad1377a12d50dd38c",
+      "sha": "f5822df7db7cad22a4d702e74b386536d0a94d00",
       "mode": "100644",
       "extension": ".tsx",
-      "size": 9864,
+      "size": 13168,
       "is_binary": false
     },
     {
@@ -5192,7 +5272,7 @@
       "name": "services",
       "path": "frontend/src/services",
       "type": "directory",
-      "sha": "48e32fbadcbfd0450dae601017380cee8ba79434",
+      "sha": "0bb2112595529e7da4e2759f34d8a384987e90db",
       "mode": "040000",
       "children": []
     },
@@ -5428,20 +5508,30 @@
       "name": "materialService.ts",
       "path": "frontend/src/services/materialService.ts",
       "type": "file",
-      "sha": "7161e063401e8df8671587c9de923d7e767dad88",
+      "sha": "ca23658c54a1b1df30caf38a08f1c266744de4e6",
       "mode": "100644",
       "extension": ".ts",
-      "size": 8500,
+      "size": 9441,
       "is_binary": false
     },
     {
       "name": "moderacaoService.ts",
       "path": "frontend/src/services/moderacaoService.ts",
       "type": "file",
-      "sha": "42fb6dc0079284f25eeeb6dff4879f8f79341bb7",
+      "sha": "baa971bd2c25479ee788f9f3d2207f869142749a",
       "mode": "100644",
       "extension": ".ts",
-      "size": 14321,
+      "size": 14545,
+      "is_binary": false
+    },
+    {
+      "name": "notificacaoService.ts",
+      "path": "frontend/src/services/notificacaoService.ts",
+      "type": "file",
+      "sha": "000b786ab9beb03262079a556bd2f86352574400",
+      "mode": "100644",
+      "extension": ".ts",
+      "size": 722,
       "is_binary": false
     },
     {
@@ -5488,7 +5578,7 @@
       "name": "types",
       "path": "frontend/src/types",
       "type": "directory",
-      "sha": "10c0f01fdac0c5fb7c4d79f340f1f193a68b1a6c",
+      "sha": "1ead1a004ff6badd71fbd6c7c97c5058dbc78fa0",
       "mode": "040000",
       "children": []
     },
@@ -5574,10 +5664,10 @@
       "name": "material.ts",
       "path": "frontend/src/types/material.ts",
       "type": "file",
-      "sha": "ce277de56f9e03ba97153afd0b48b443562cd452",
+      "sha": "805193b867183ea718ff0bb678dd648958358b6f",
       "mode": "100644",
       "extension": ".ts",
-      "size": 2057,
+      "size": 2089,
       "is_binary": false
     },
     {
@@ -5588,6 +5678,16 @@
       "mode": "100644",
       "extension": ".ts",
       "size": 4891,
+      "is_binary": false
+    },
+    {
+      "name": "notificacao.ts",
+      "path": "frontend/src/types/notificacao.ts",
+      "type": "file",
+      "sha": "22908f624f1e7a267f15ef7bb28c4c7023b1a5ce",
+      "mode": "100644",
+      "extension": ".ts",
+      "size": 332,
       "is_binary": false
     },
     {
@@ -6236,9 +6336,9 @@
     }
   ],
   "truncated": false,
-  "extracted_at": "2026-12-09T19:48:26.379296+00:00",
+  "extracted_at": "2026-12-10T21:43:05.893732+00:00",
   "method": "rest",
-  "total_items": 643,
+  "total_items": 653,
   "repository_metadata": {
     "id": 1338352116,
     "full_name": "unb-mds/2026-02-TambureteiUnB",
@@ -6246,9 +6346,9 @@
     "created_at": "2026-08-18T11:58:22Z",
     "updated_at": "2026-11-28T23:36:20Z",
     "language": "TypeScript",
-    "size": 3804,
+    "size": 3810,
     "stars": 5,
     "forks": 2,
-    "open_issues": 17
+    "open_issues": 14
   }
 }
