@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-12-13T20:32:42.638329+00:00",
+      "extracted_at": "2026-12-14T22:44:39.176448+00:00",
       "file_path": "data/bronze/commits_2025-2-Portal-dos-Professores.json",
       "record_count": 522
     }
@@ -8799,31 +8799,6 @@
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
-    "sha": "12c3f0ad06addf06edf9f3eaacbe8a48e5747e28",
-    "html_url": null,
-    "commit": {
-      "author": {
-        "name": "caiolacerdamt",
-        "date": "2025-09-30T20:18:30Z",
-        "login": "caiolacerdamt",
-        "id": 122616615,
-        "author_email_hash": "1c8ce4854b1aaf3c8ddce823646da3d66b254281c21360677ba75890388c0ad3"
-      },
-      "committer": {
-        "name": "caiolacerdamt",
-        "date": "2025-09-30T20:18:30Z"
-      },
-      "message": "fix: format router configuration for improved readability"
-    },
-    "parents": [
-      "39c41714dcc15566ad777ed4b2e1a1564cee13e7"
-    ],
-    "additions": 18,
-    "deletions": 15,
-    "total_changes": 33,
-    "repo_name": "2025-2-Portal-dos-Professores"
-  },
-  {
     "sha": "47d7e530c7e5b38b2b474819860c6445468cf7ef",
     "html_url": null,
     "commit": {
@@ -8847,6 +8822,31 @@
     "additions": 24,
     "deletions": 0,
     "total_changes": 24,
+    "repo_name": "2025-2-Portal-dos-Professores"
+  },
+  {
+    "sha": "12c3f0ad06addf06edf9f3eaacbe8a48e5747e28",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "caiolacerdamt",
+        "date": "2025-09-30T20:18:30Z",
+        "login": "caiolacerdamt",
+        "id": 122616615,
+        "author_email_hash": "1c8ce4854b1aaf3c8ddce823646da3d66b254281c21360677ba75890388c0ad3"
+      },
+      "committer": {
+        "name": "caiolacerdamt",
+        "date": "2025-09-30T20:18:30Z"
+      },
+      "message": "fix: format router configuration for improved readability"
+    },
+    "parents": [
+      "39c41714dcc15566ad777ed4b2e1a1564cee13e7"
+    ],
+    "additions": 18,
+    "deletions": 15,
+    "total_changes": 33,
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
@@ -9002,31 +9002,6 @@
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
-    "sha": "53a788e285612ff5e64e49b16812c7ae8a67c909",
-    "html_url": null,
-    "commit": {
-      "author": {
-        "name": "ianpedersoli",
-        "date": "2025-09-30T03:03:42Z",
-        "login": "ianpedersoli",
-        "id": 213890577,
-        "author_email_hash": "94264e7d33af39706cab4ce1cfc6ab0c445468439f010a820fc967963887e73a"
-      },
-      "committer": {
-        "name": "ianpedersoli",
-        "date": "2025-09-30T03:03:42Z"
-      },
-      "message": "feat(frontend): Adiciona a estrutura base da aplicação\n\nEsta commit inicializa a arquitetura completa para o frontend do Portal de Professores. A estrutura foi criada com Vite + React e configurada para ser executada em um ambiente de desenvolvimento com Docker.\n\nPrincipais implementações:\n- Estrutura de pastas modularizada (pages, components, routes, services).\n- Configuração do React Router v6 para navegação entre páginas.\n- Criação das páginas iniciais: Home, Professores, Sobre Nós.\n- Implementação de uma rota \"catch-all\" que redireciona 404 para a Home.\n- Adição de Dockerfile e docker-compose.yml para o ambiente de desenvolvimento."
-    },
-    "parents": [
-      "f3784d79ba5b971d832828a87585a56503824d0e"
-    ],
-    "additions": 526,
-    "deletions": 55,
-    "total_changes": 581,
-    "repo_name": "2025-2-Portal-dos-Professores"
-  },
-  {
     "sha": "f3784d79ba5b971d832828a87585a56503824d0e",
     "html_url": null,
     "commit": {
@@ -9049,6 +9024,31 @@
     "additions": 2,
     "deletions": 0,
     "total_changes": 2,
+    "repo_name": "2025-2-Portal-dos-Professores"
+  },
+  {
+    "sha": "53a788e285612ff5e64e49b16812c7ae8a67c909",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "ianpedersoli",
+        "date": "2025-09-30T03:03:42Z",
+        "login": "ianpedersoli",
+        "id": 213890577,
+        "author_email_hash": "94264e7d33af39706cab4ce1cfc6ab0c445468439f010a820fc967963887e73a"
+      },
+      "committer": {
+        "name": "ianpedersoli",
+        "date": "2025-09-30T03:03:42Z"
+      },
+      "message": "feat(frontend): Adiciona a estrutura base da aplicação\n\nEsta commit inicializa a arquitetura completa para o frontend do Portal de Professores. A estrutura foi criada com Vite + React e configurada para ser executada em um ambiente de desenvolvimento com Docker.\n\nPrincipais implementações:\n- Estrutura de pastas modularizada (pages, components, routes, services).\n- Configuração do React Router v6 para navegação entre páginas.\n- Criação das páginas iniciais: Home, Professores, Sobre Nós.\n- Implementação de uma rota \"catch-all\" que redireciona 404 para a Home.\n- Adição de Dockerfile e docker-compose.yml para o ambiente de desenvolvimento."
+    },
+    "parents": [
+      "f3784d79ba5b971d832828a87585a56503824d0e"
+    ],
+    "additions": 526,
+    "deletions": 55,
+    "total_changes": 581,
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
@@ -9075,6 +9075,57 @@
     "additions": 88,
     "deletions": 0,
     "total_changes": 88,
+    "repo_name": "2025-2-Portal-dos-Professores"
+  },
+  {
+    "sha": "61d14cb13b2fb8f6a5e94a4146a5ad49fb73085a",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "caiolacerdamt",
+        "date": "2025-09-26T20:50:16Z",
+        "login": "caiolacerdamt",
+        "id": 122616615,
+        "author_email_hash": "1c8ce4854b1aaf3c8ddce823646da3d66b254281c21360677ba75890388c0ad3"
+      },
+      "committer": {
+        "name": "caiolacerdamt",
+        "date": "2025-09-26T20:50:16Z"
+      },
+      "message": "feat: implement SIGAA scraper for extracting professor data and add main API functionality"
+    },
+    "parents": [
+      "95db23456ca99113cafa0a321e564b302556888b"
+    ],
+    "additions": 173,
+    "deletions": 0,
+    "total_changes": 173,
+    "repo_name": "2025-2-Portal-dos-Professores"
+  },
+  {
+    "sha": "8973bb3a1e48504f965f5eabe1a2d87640db8060",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Caio Lacerda",
+        "date": "2025-09-26T20:53:06Z",
+        "login": "caiolacerdamt",
+        "id": 122616615,
+        "author_email_hash": "f9ce8671bb12e818f732cd8620ebdf82823a1efc92d6b61334105f30355ee616"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2025-09-26T20:53:06Z"
+      },
+      "message": "Merge pull request #33 from unb-mds/refactor/backend-api\n\nRefactor/backend api"
+    },
+    "parents": [
+      "e5c0f68c98372465a1f951b13c2c8a4c4d93dd0b",
+      "61d14cb13b2fb8f6a5e94a4146a5ad49fb73085a"
+    ],
+    "additions": 133,
+    "deletions": 66,
+    "total_changes": 199,
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
@@ -9128,54 +9179,28 @@
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
-    "sha": "8973bb3a1e48504f965f5eabe1a2d87640db8060",
-    "html_url": null,
-    "commit": {
-      "author": {
-        "name": "Caio Lacerda",
-        "date": "2025-09-26T20:53:06Z",
-        "login": "caiolacerdamt",
-        "id": 122616615,
-        "author_email_hash": "f9ce8671bb12e818f732cd8620ebdf82823a1efc92d6b61334105f30355ee616"
-      },
-      "committer": {
-        "name": "GitHub",
-        "date": "2025-09-26T20:53:06Z"
-      },
-      "message": "Merge pull request #33 from unb-mds/refactor/backend-api\n\nRefactor/backend api"
-    },
-    "parents": [
-      "e5c0f68c98372465a1f951b13c2c8a4c4d93dd0b",
-      "61d14cb13b2fb8f6a5e94a4146a5ad49fb73085a"
-    ],
-    "additions": 133,
-    "deletions": 66,
-    "total_changes": 199,
-    "repo_name": "2025-2-Portal-dos-Professores"
-  },
-  {
-    "sha": "61d14cb13b2fb8f6a5e94a4146a5ad49fb73085a",
+    "sha": "480a63a34354155b9924a2e9e4837f0bfa3d486d",
     "html_url": null,
     "commit": {
       "author": {
         "name": "caiolacerdamt",
-        "date": "2025-09-26T20:50:16Z",
+        "date": "2025-09-26T20:49:48Z",
         "login": "caiolacerdamt",
         "id": 122616615,
         "author_email_hash": "1c8ce4854b1aaf3c8ddce823646da3d66b254281c21360677ba75890388c0ad3"
       },
       "committer": {
         "name": "caiolacerdamt",
-        "date": "2025-09-26T20:50:16Z"
+        "date": "2025-09-26T20:49:48Z"
       },
-      "message": "feat: implement SIGAA scraper for extracting professor data and add main API functionality"
+      "message": "feat: add Dockerfile and update docker-compose.yml for backend service"
     },
     "parents": [
-      "95db23456ca99113cafa0a321e564b302556888b"
+      "43e1f8d7c602f16c03db709dceed831c6bc1c305"
     ],
-    "additions": 173,
-    "deletions": 0,
-    "total_changes": 173,
+    "additions": 23,
+    "deletions": 6,
+    "total_changes": 29,
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
@@ -9201,56 +9226,6 @@
     "additions": 26,
     "deletions": 0,
     "total_changes": 26,
-    "repo_name": "2025-2-Portal-dos-Professores"
-  },
-  {
-    "sha": "c265bfb5858549b085ccbb645d1aa03b42d2dfa6",
-    "html_url": null,
-    "commit": {
-      "author": {
-        "name": "caiolacerdamt",
-        "date": "2025-09-26T20:49:54Z",
-        "login": "caiolacerdamt",
-        "id": 122616615,
-        "author_email_hash": "1c8ce4854b1aaf3c8ddce823646da3d66b254281c21360677ba75890388c0ad3"
-      },
-      "committer": {
-        "name": "caiolacerdamt",
-        "date": "2025-09-26T20:49:54Z"
-      },
-      "message": "feat: add requirements.txt for managing project dependencies"
-    },
-    "parents": [
-      "480a63a34354155b9924a2e9e4837f0bfa3d486d"
-    ],
-    "additions": 0,
-    "deletions": 0,
-    "total_changes": 0,
-    "repo_name": "2025-2-Portal-dos-Professores"
-  },
-  {
-    "sha": "480a63a34354155b9924a2e9e4837f0bfa3d486d",
-    "html_url": null,
-    "commit": {
-      "author": {
-        "name": "caiolacerdamt",
-        "date": "2025-09-26T20:49:48Z",
-        "login": "caiolacerdamt",
-        "id": 122616615,
-        "author_email_hash": "1c8ce4854b1aaf3c8ddce823646da3d66b254281c21360677ba75890388c0ad3"
-      },
-      "committer": {
-        "name": "caiolacerdamt",
-        "date": "2025-09-26T20:49:48Z"
-      },
-      "message": "feat: add Dockerfile and update docker-compose.yml for backend service"
-    },
-    "parents": [
-      "43e1f8d7c602f16c03db709dceed831c6bc1c305"
-    ],
-    "additions": 23,
-    "deletions": 6,
-    "total_changes": 29,
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
@@ -9304,6 +9279,31 @@
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
+    "sha": "c265bfb5858549b085ccbb645d1aa03b42d2dfa6",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "caiolacerdamt",
+        "date": "2025-09-26T20:49:54Z",
+        "login": "caiolacerdamt",
+        "id": 122616615,
+        "author_email_hash": "1c8ce4854b1aaf3c8ddce823646da3d66b254281c21360677ba75890388c0ad3"
+      },
+      "committer": {
+        "name": "caiolacerdamt",
+        "date": "2025-09-26T20:49:54Z"
+      },
+      "message": "feat: add requirements.txt for managing project dependencies"
+    },
+    "parents": [
+      "480a63a34354155b9924a2e9e4837f0bfa3d486d"
+    ],
+    "additions": 0,
+    "deletions": 0,
+    "total_changes": 0,
+    "repo_name": "2025-2-Portal-dos-Professores"
+  },
+  {
     "sha": "63c74248afabb67753cef57bb0c3598c40b50fd5",
     "html_url": null,
     "commit": {
@@ -9326,6 +9326,31 @@
     "additions": 17,
     "deletions": 18,
     "total_changes": 35,
+    "repo_name": "2025-2-Portal-dos-Professores"
+  },
+  {
+    "sha": "e5c0f68c98372465a1f951b13c2c8a4c4d93dd0b",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Paulo Sérgio",
+        "date": "2025-09-26T02:07:52Z",
+        "login": "Paulosrsr",
+        "id": 136831889,
+        "author_email_hash": "69722c4d9402400180098be3ecda903ec1a8f9f2ae524456eebc69793384747c"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2025-09-26T02:07:52Z"
+      },
+      "message": "Create estrutura-example.md"
+    },
+    "parents": [
+      "f987cbeb35cab6eb96dc76b5c45defafbbe5aa2d"
+    ],
+    "additions": 54,
+    "deletions": 0,
+    "total_changes": 54,
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
@@ -9376,31 +9401,6 @@
     "additions": 0,
     "deletions": 17,
     "total_changes": 17,
-    "repo_name": "2025-2-Portal-dos-Professores"
-  },
-  {
-    "sha": "e5c0f68c98372465a1f951b13c2c8a4c4d93dd0b",
-    "html_url": null,
-    "commit": {
-      "author": {
-        "name": "Paulo Sérgio",
-        "date": "2025-09-26T02:07:52Z",
-        "login": "Paulosrsr",
-        "id": 136831889,
-        "author_email_hash": "69722c4d9402400180098be3ecda903ec1a8f9f2ae524456eebc69793384747c"
-      },
-      "committer": {
-        "name": "GitHub",
-        "date": "2025-09-26T02:07:52Z"
-      },
-      "message": "Create estrutura-example.md"
-    },
-    "parents": [
-      "f987cbeb35cab6eb96dc76b5c45defafbbe5aa2d"
-    ],
-    "additions": 54,
-    "deletions": 0,
-    "total_changes": 54,
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
@@ -9455,6 +9455,31 @@
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
+    "sha": "24d46f6af73261b74bbc261b36de60de9fa3309c",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "caiolacerdamt",
+        "date": "2025-09-25T01:35:40Z",
+        "login": "caiolacerdamt",
+        "id": 122616615,
+        "author_email_hash": "1c8ce4854b1aaf3c8ddce823646da3d66b254281c21360677ba75890388c0ad3"
+      },
+      "committer": {
+        "name": "caiolacerdamt",
+        "date": "2025-09-25T01:35:40Z"
+      },
+      "message": "docs(atas): Create meeting notes for the Sprint 4 planning session on September 23, 2025"
+    },
+    "parents": [
+      "56dfe1b3e3c875b565fcb69dcccc6ab27db99c8f"
+    ],
+    "additions": 45,
+    "deletions": 0,
+    "total_changes": 45,
+    "repo_name": "2025-2-Portal-dos-Professores"
+  },
+  {
     "sha": "bc6daa0e6c5982d299def590c701027ef5864462",
     "html_url": null,
     "commit": {
@@ -9499,31 +9524,6 @@
     "parents": [
       "56dfe1b3e3c875b565fcb69dcccc6ab27db99c8f",
       "24d46f6af73261b74bbc261b36de60de9fa3309c"
-    ],
-    "additions": 45,
-    "deletions": 0,
-    "total_changes": 45,
-    "repo_name": "2025-2-Portal-dos-Professores"
-  },
-  {
-    "sha": "24d46f6af73261b74bbc261b36de60de9fa3309c",
-    "html_url": null,
-    "commit": {
-      "author": {
-        "name": "caiolacerdamt",
-        "date": "2025-09-25T01:35:40Z",
-        "login": "caiolacerdamt",
-        "id": 122616615,
-        "author_email_hash": "1c8ce4854b1aaf3c8ddce823646da3d66b254281c21360677ba75890388c0ad3"
-      },
-      "committer": {
-        "name": "caiolacerdamt",
-        "date": "2025-09-25T01:35:40Z"
-      },
-      "message": "docs(atas): Create meeting notes for the Sprint 4 planning session on September 23, 2025"
-    },
-    "parents": [
-      "56dfe1b3e3c875b565fcb69dcccc6ab27db99c8f"
     ],
     "additions": 45,
     "deletions": 0,
@@ -9581,6 +9581,31 @@
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
+    "sha": "03c66d860f4935db7057e88a3e550a369dfcf695",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Kaio Amoury",
+        "date": "2025-09-25T00:01:59Z",
+        "login": "KaioAmouryUnB",
+        "id": 227636246,
+        "author_email_hash": "ab45c879c8c3effc10b96e024ca92880e2e6eaf42b1f14b31acf8c90d571399d"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2025-09-25T00:01:59Z"
+      },
+      "message": "Rename Sprint_00.md to Sprint00.md"
+    },
+    "parents": [
+      "f735e8f793170d247ea61235676f8afec31b1b54"
+    ],
+    "additions": 0,
+    "deletions": 0,
+    "total_changes": 0,
+    "repo_name": "2025-2-Portal-dos-Professores"
+  },
+  {
     "sha": "5a694f1c468a8345d67a487de64a33205bb3d70e",
     "html_url": null,
     "commit": {
@@ -9631,31 +9656,6 @@
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
-    "sha": "03c66d860f4935db7057e88a3e550a369dfcf695",
-    "html_url": null,
-    "commit": {
-      "author": {
-        "name": "Kaio Amoury",
-        "date": "2025-09-25T00:01:59Z",
-        "login": "KaioAmouryUnB",
-        "id": 227636246,
-        "author_email_hash": "ab45c879c8c3effc10b96e024ca92880e2e6eaf42b1f14b31acf8c90d571399d"
-      },
-      "committer": {
-        "name": "GitHub",
-        "date": "2025-09-25T00:01:59Z"
-      },
-      "message": "Rename Sprint_00.md to Sprint00.md"
-    },
-    "parents": [
-      "f735e8f793170d247ea61235676f8afec31b1b54"
-    ],
-    "additions": 0,
-    "deletions": 0,
-    "total_changes": 0,
-    "repo_name": "2025-2-Portal-dos-Professores"
-  },
-  {
     "sha": "f735e8f793170d247ea61235676f8afec31b1b54",
     "html_url": null,
     "commit": {
@@ -9674,6 +9674,31 @@
     },
     "parents": [
       "fc91e2904e115f10c8d433407572a1b640dfc921"
+    ],
+    "additions": 92,
+    "deletions": 0,
+    "total_changes": 92,
+    "repo_name": "2025-2-Portal-dos-Professores"
+  },
+  {
+    "sha": "f6025fa1797b32f7760910b6a00d646ba142cbd4",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Kaio Amoury",
+        "date": "2025-09-25T00:01:16Z",
+        "login": "KaioAmouryUnB",
+        "id": 227636246,
+        "author_email_hash": "ab45c879c8c3effc10b96e024ca92880e2e6eaf42b1f14b31acf8c90d571399d"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2025-09-25T00:01:16Z"
+      },
+      "message": "Create Sprint01.md"
+    },
+    "parents": [
+      "264fa5ca4d9aa6cdc2b160066328c09c21059b38"
     ],
     "additions": 92,
     "deletions": 0,
@@ -9706,31 +9731,6 @@
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
-    "sha": "f6025fa1797b32f7760910b6a00d646ba142cbd4",
-    "html_url": null,
-    "commit": {
-      "author": {
-        "name": "Kaio Amoury",
-        "date": "2025-09-25T00:01:16Z",
-        "login": "KaioAmouryUnB",
-        "id": 227636246,
-        "author_email_hash": "ab45c879c8c3effc10b96e024ca92880e2e6eaf42b1f14b31acf8c90d571399d"
-      },
-      "committer": {
-        "name": "GitHub",
-        "date": "2025-09-25T00:01:16Z"
-      },
-      "message": "Create Sprint01.md"
-    },
-    "parents": [
-      "264fa5ca4d9aa6cdc2b160066328c09c21059b38"
-    ],
-    "additions": 92,
-    "deletions": 0,
-    "total_changes": 92,
-    "repo_name": "2025-2-Portal-dos-Professores"
-  },
-  {
     "sha": "264fa5ca4d9aa6cdc2b160066328c09c21059b38",
     "html_url": null,
     "commit": {
@@ -9753,31 +9753,6 @@
     "additions": 64,
     "deletions": 0,
     "total_changes": 64,
-    "repo_name": "2025-2-Portal-dos-Professores"
-  },
-  {
-    "sha": "e0bd8064f970e4ddee996652f5f57c24570b4e14",
-    "html_url": null,
-    "commit": {
-      "author": {
-        "name": "Kaio Amoury",
-        "date": "2025-09-24T23:47:12Z",
-        "login": "KaioAmouryUnB",
-        "id": 227636246,
-        "author_email_hash": "ab45c879c8c3effc10b96e024ca92880e2e6eaf42b1f14b31acf8c90d571399d"
-      },
-      "committer": {
-        "name": "GitHub",
-        "date": "2025-09-24T23:47:12Z"
-      },
-      "message": "Create 21_09_25.md"
-    },
-    "parents": [
-      "a9c114f43a7be9dba3a4f796cb3a1c6a7229da42"
-    ],
-    "additions": 52,
-    "deletions": 0,
-    "total_changes": 52,
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
@@ -9806,28 +9781,28 @@
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
-    "sha": "2c0c5367ba3f91aff227422de555c51275a7bc39",
+    "sha": "e0bd8064f970e4ddee996652f5f57c24570b4e14",
     "html_url": null,
     "commit": {
       "author": {
         "name": "Kaio Amoury",
-        "date": "2025-09-24T23:35:13Z",
+        "date": "2025-09-24T23:47:12Z",
         "login": "KaioAmouryUnB",
         "id": 227636246,
         "author_email_hash": "ab45c879c8c3effc10b96e024ca92880e2e6eaf42b1f14b31acf8c90d571399d"
       },
       "committer": {
         "name": "GitHub",
-        "date": "2025-09-24T23:35:13Z"
+        "date": "2025-09-24T23:47:12Z"
       },
-      "message": "Create Sprint04_Story_Map.md"
+      "message": "Create 21_09_25.md"
     },
     "parents": [
-      "9ce219bbb059a21ee60a0d92d6cb8eb9d7c6a869"
+      "a9c114f43a7be9dba3a4f796cb3a1c6a7229da42"
     ],
-    "additions": 88,
+    "additions": 52,
     "deletions": 0,
-    "total_changes": 88,
+    "total_changes": 52,
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
@@ -9853,6 +9828,56 @@
     "additions": 44,
     "deletions": 0,
     "total_changes": 44,
+    "repo_name": "2025-2-Portal-dos-Professores"
+  },
+  {
+    "sha": "2c0c5367ba3f91aff227422de555c51275a7bc39",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Kaio Amoury",
+        "date": "2025-09-24T23:35:13Z",
+        "login": "KaioAmouryUnB",
+        "id": 227636246,
+        "author_email_hash": "ab45c879c8c3effc10b96e024ca92880e2e6eaf42b1f14b31acf8c90d571399d"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2025-09-24T23:35:13Z"
+      },
+      "message": "Create Sprint04_Story_Map.md"
+    },
+    "parents": [
+      "9ce219bbb059a21ee60a0d92d6cb8eb9d7c6a869"
+    ],
+    "additions": 88,
+    "deletions": 0,
+    "total_changes": 88,
+    "repo_name": "2025-2-Portal-dos-Professores"
+  },
+  {
+    "sha": "3ef5805198fdf4eb07574a74719b70d6b0853576",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "caiolacerdamt",
+        "date": "2025-09-24T16:52:37Z",
+        "login": "caiolacerdamt",
+        "id": 122616615,
+        "author_email_hash": "1c8ce4854b1aaf3c8ddce823646da3d66b254281c21360677ba75890388c0ad3"
+      },
+      "committer": {
+        "name": "caiolacerdamt",
+        "date": "2025-09-24T16:52:37Z"
+      },
+      "message": "feat(Dockerfile): update installation commands for Playwright and dependencies"
+    },
+    "parents": [
+      "c12ad77a3c6c6e73795135dbee41e40172ba2884"
+    ],
+    "additions": 13,
+    "deletions": 2,
+    "total_changes": 15,
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
@@ -9907,31 +9932,6 @@
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
-    "sha": "3ef5805198fdf4eb07574a74719b70d6b0853576",
-    "html_url": null,
-    "commit": {
-      "author": {
-        "name": "caiolacerdamt",
-        "date": "2025-09-24T16:52:37Z",
-        "login": "caiolacerdamt",
-        "id": 122616615,
-        "author_email_hash": "1c8ce4854b1aaf3c8ddce823646da3d66b254281c21360677ba75890388c0ad3"
-      },
-      "committer": {
-        "name": "caiolacerdamt",
-        "date": "2025-09-24T16:52:37Z"
-      },
-      "message": "feat(Dockerfile): update installation commands for Playwright and dependencies"
-    },
-    "parents": [
-      "c12ad77a3c6c6e73795135dbee41e40172ba2884"
-    ],
-    "additions": 13,
-    "deletions": 2,
-    "total_changes": 15,
-    "repo_name": "2025-2-Portal-dos-Professores"
-  },
-  {
     "sha": "c12ad77a3c6c6e73795135dbee41e40172ba2884",
     "html_url": null,
     "commit": {
@@ -9954,31 +9954,6 @@
     "additions": 40,
     "deletions": 0,
     "total_changes": 40,
-    "repo_name": "2025-2-Portal-dos-Professores"
-  },
-  {
-    "sha": "6b3aae5761e2728685a3fcfc3f9d9d803a2c4937",
-    "html_url": null,
-    "commit": {
-      "author": {
-        "name": "caiolacerdamt",
-        "date": "2025-09-24T16:51:55Z",
-        "login": "caiolacerdamt",
-        "id": 122616615,
-        "author_email_hash": "1c8ce4854b1aaf3c8ddce823646da3d66b254281c21360677ba75890388c0ad3"
-      },
-      "committer": {
-        "name": "caiolacerdamt",
-        "date": "2025-09-24T16:51:55Z"
-      },
-      "message": "feat(scrapers): add SigaaScraper class for extracting initial professor data from SIGAA"
-    },
-    "parents": [
-      "f835c47a77922c0264da9592a5609c73f50a3918"
-    ],
-    "additions": 88,
-    "deletions": 0,
-    "total_changes": 88,
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
@@ -10007,28 +9982,28 @@
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
-    "sha": "783ff4ed2a1ce0fa842903cb0e3104796ca290d1",
+    "sha": "6b3aae5761e2728685a3fcfc3f9d9d803a2c4937",
     "html_url": null,
     "commit": {
       "author": {
-        "name": "Kaio Amoury",
-        "date": "2025-09-24T03:34:46Z",
-        "login": "KaioAmouryUnB",
-        "id": 227636246,
-        "author_email_hash": "ab45c879c8c3effc10b96e024ca92880e2e6eaf42b1f14b31acf8c90d571399d"
+        "name": "caiolacerdamt",
+        "date": "2025-09-24T16:51:55Z",
+        "login": "caiolacerdamt",
+        "id": 122616615,
+        "author_email_hash": "1c8ce4854b1aaf3c8ddce823646da3d66b254281c21360677ba75890388c0ad3"
       },
       "committer": {
-        "name": "GitHub",
-        "date": "2025-09-24T03:34:46Z"
+        "name": "caiolacerdamt",
+        "date": "2025-09-24T16:51:55Z"
       },
-      "message": "Create README.md"
+      "message": "feat(scrapers): add SigaaScraper class for extracting initial professor data from SIGAA"
     },
     "parents": [
-      "24e4fdf6a0d560eed48f8eb4a5828ca571c8c0db"
+      "f835c47a77922c0264da9592a5609c73f50a3918"
     ],
-    "additions": 1,
+    "additions": 88,
     "deletions": 0,
-    "total_changes": 1,
+    "total_changes": 88,
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
@@ -10055,6 +10030,31 @@
     "additions": 3,
     "deletions": 0,
     "total_changes": 3,
+    "repo_name": "2025-2-Portal-dos-Professores"
+  },
+  {
+    "sha": "783ff4ed2a1ce0fa842903cb0e3104796ca290d1",
+    "html_url": null,
+    "commit": {
+      "author": {
+        "name": "Kaio Amoury",
+        "date": "2025-09-24T03:34:46Z",
+        "login": "KaioAmouryUnB",
+        "id": 227636246,
+        "author_email_hash": "ab45c879c8c3effc10b96e024ca92880e2e6eaf42b1f14b31acf8c90d571399d"
+      },
+      "committer": {
+        "name": "GitHub",
+        "date": "2025-09-24T03:34:46Z"
+      },
+      "message": "Create README.md"
+    },
+    "parents": [
+      "24e4fdf6a0d560eed48f8eb4a5828ca571c8c0db"
+    ],
+    "additions": 1,
+    "deletions": 0,
+    "total_changes": 1,
     "repo_name": "2025-2-Portal-dos-Professores"
   },
   {
