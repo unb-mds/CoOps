@@ -2,19 +2,19 @@
   "repository": "2026-2-Followw",
   "owner": "unb-mds",
   "branch": "main",
-  "analyzed_at": "2026-12-18T12:08:21.802358+00:00",
+  "analyzed_at": "2026-12-19T11:42:08.180189+00:00",
   "sample_config": {
     "max_files_per_language": 10,
     "strategy": "largest"
   },
-  "total_files": 1033,
-  "total_bytes": 14949003,
+  "total_files": 1115,
+  "total_bytes": 15617214,
   "languages": [
     {
       "language": "PNG Image",
-      "file_count": 19,
-      "total_bytes": 4052769,
-      "percentage": 27.11,
+      "file_count": 20,
+      "total_bytes": 4073761,
+      "percentage": 26.09,
       "files": [
         {
           "path": "apps/web/public/images/ios-install-dock-dark.png",
@@ -81,8 +81,8 @@
     {
       "language": "Unknown",
       "file_count": 14,
-      "total_bytes": 2803103,
-      "percentage": 18.75,
+      "total_bytes": 2803762,
+      "percentage": 17.95,
       "files": [
         {
           "path": "packages/sigaa-client/data/curriculum_components.csv",
@@ -93,7 +93,7 @@
         {
           "path": "packages/sigaa-client/data/subjects.csv",
           "name": "subjects.csv",
-          "size": 1076877,
+          "size": 1076878,
           "extension": ".csv"
         },
         {
@@ -135,7 +135,7 @@
         {
           "path": ".env.example",
           "name": ".env.example",
-          "size": 1161,
+          "size": 1256,
           "extension": ".example"
         },
         {
@@ -148,20 +148,32 @@
     },
     {
       "language": "TypeScript",
-      "file_count": 524,
-      "total_bytes": 2205576,
-      "percentage": 14.75,
+      "file_count": 575,
+      "total_bytes": 2578717,
+      "percentage": 16.51,
       "files": [
         {
           "path": "packages/core/src/queries/schema.gen.ts",
           "name": "schema.gen.ts",
-          "size": 164233,
+          "size": 177913,
           "extension": ".ts"
+        },
+        {
+          "path": "apps/web/src/components/wrapped/stories.tsx",
+          "name": "stories.tsx",
+          "size": 66369,
+          "extension": ".tsx"
         },
         {
           "path": "apps/web/tests/routes/flow-page.test.tsx",
           "name": "flow-page.test.tsx",
           "size": 35599,
+          "extension": ".tsx"
+        },
+        {
+          "path": "apps/web/src/components/wrapped/effects.tsx",
+          "name": "effects.tsx",
+          "size": 26104,
           "extension": ".tsx"
         },
         {
@@ -183,33 +195,21 @@
           "extension": ".tsx"
         },
         {
-          "path": "apps/web/tests/components/schedule/SchedulePreview.test.tsx",
-          "name": "SchedulePreview.test.tsx",
-          "size": 18582,
-          "extension": ".tsx"
-        },
-        {
-          "path": "apps/web/src/components/classroom/FrequencyContent.tsx",
-          "name": "FrequencyContent.tsx",
-          "size": 18448,
-          "extension": ".tsx"
-        },
-        {
-          "path": "apps/web/src/components/ru/RestaurantShareImage.tsx",
-          "name": "RestaurantShareImage.tsx",
-          "size": 18032,
-          "extension": ".tsx"
+          "path": "apps/web/src/routeTree.gen.ts",
+          "name": "routeTree.gen.ts",
+          "size": 19027,
+          "extension": ".ts"
         },
         {
           "path": "apps/web/tests/components/edit-profile.test.tsx",
           "name": "edit-profile.test.tsx",
-          "size": 17746,
+          "size": 18756,
           "extension": ".tsx"
         },
         {
-          "path": "apps/web/tests/components/classroom/ClassroomPosts.test.tsx",
-          "name": "ClassroomPosts.test.tsx",
-          "size": 17333,
+          "path": "apps/web/tests/components/wrapped/stories.test.tsx",
+          "name": "stories.test.tsx",
+          "size": 18692,
           "extension": ".tsx"
         }
       ]
@@ -218,7 +218,7 @@
       "language": "PDF",
       "file_count": 7,
       "total_bytes": 2171658,
-      "percentage": 14.53,
+      "percentage": 13.91,
       "files": [
         {
           "path": "packages/unb-browser/tests/fixtures/cardapio-darcy-28-09.pdf",
@@ -266,20 +266,20 @@
     },
     {
       "language": "Python",
-      "file_count": 365,
-      "total_bytes": 1817286,
-      "percentage": 12.16,
+      "file_count": 392,
+      "total_bytes": 1989137,
+      "percentage": 12.74,
       "files": [
         {
           "path": "packages/sigaa-client/sigaa_client/private/classrooms.py",
           "name": "classrooms.py",
-          "size": 31215,
+          "size": 35120,
           "extension": ".py"
         },
         {
           "path": "apps/api/api/modules/classrooms/repository.py",
           "name": "repository.py",
-          "size": 31001,
+          "size": 33745,
           "extension": ".py"
         },
         {
@@ -301,6 +301,12 @@
           "extension": ".py"
         },
         {
+          "path": "apps/api/api/db/models.py",
+          "name": "models.py",
+          "size": 22665,
+          "extension": ".py"
+        },
+        {
           "path": "apps/api/tests/integration/public/test_public_subjects.py",
           "name": "test_public_subjects.py",
           "size": 22403,
@@ -313,9 +319,9 @@
           "extension": ".py"
         },
         {
-          "path": "apps/api/api/db/models.py",
-          "name": "models.py",
-          "size": 20775,
+          "path": "apps/api/api/modules/wrapped/summary.py",
+          "name": "summary.py",
+          "size": 20366,
           "extension": ".py"
         },
         {
@@ -323,20 +329,14 @@
           "name": "test_professors.py",
           "size": 19914,
           "extension": ".py"
-        },
-        {
-          "path": "packages/sigaa-client/sigaa_client/models.py",
-          "name": "models.py",
-          "size": 18528,
-          "extension": ".py"
         }
       ]
     },
     {
       "language": "Lock File",
       "file_count": 2,
-      "total_bytes": 656436,
-      "percentage": 4.39,
+      "total_bytes": 656979,
+      "percentage": 4.21,
       "files": [
         {
           "path": "uv.lock",
@@ -347,21 +347,59 @@
         {
           "path": "bun.lock",
           "name": "bun.lock",
-          "size": 250399,
+          "size": 250942,
           "extension": ".lock"
+        }
+      ]
+    },
+    {
+      "language": "WebP Image",
+      "file_count": 5,
+      "total_bytes": 314956,
+      "percentage": 2.02,
+      "files": [
+        {
+          "path": "apps/web/public/images/not-found/collage.webp",
+          "name": "collage.webp",
+          "size": 135248,
+          "extension": ".webp"
+        },
+        {
+          "path": "apps/web/public/images/not-found/icc-corredor.webp",
+          "name": "icc-corredor.webp",
+          "size": 74186,
+          "extension": ".webp"
+        },
+        {
+          "path": "apps/web/public/images/not-found/icc-exterior.webp",
+          "name": "icc-exterior.webp",
+          "size": 54860,
+          "extension": ".webp"
+        },
+        {
+          "path": "apps/web/public/images/wrapped/icc-jardim.webp",
+          "name": "icc-jardim.webp",
+          "size": 29542,
+          "extension": ".webp"
+        },
+        {
+          "path": "apps/web/src/assets/wrapped-ruby-flame.webp",
+          "name": "wrapped-ruby-flame.webp",
+          "size": 21120,
+          "extension": ".webp"
         }
       ]
     },
     {
       "language": "JSON",
       "file_count": 19,
-      "total_bytes": 292979,
-      "percentage": 1.96,
+      "total_bytes": 314644,
+      "percentage": 2.01,
       "files": [
         {
           "path": "docs/mintlify/openapi.json",
           "name": "openapi.json",
-          "size": 232392,
+          "size": 253950,
           "extension": ".json"
         },
         {
@@ -385,13 +423,13 @@
         {
           "path": "apps/web/package.json",
           "name": "package.json",
-          "size": 2173,
+          "size": 2251,
           "extension": ".json"
         },
         {
           "path": "docs/docs.json",
           "name": "docs.json",
-          "size": 1987,
+          "size": 2016,
           "extension": ".json"
         },
         {
@@ -424,7 +462,7 @@
       "language": "JPEG Image",
       "file_count": 6,
       "total_bytes": 274545,
-      "percentage": 1.84,
+      "percentage": 1.76,
       "files": [
         {
           "path": "docs/assets/screenshots/frequencia.jpg",
@@ -465,53 +503,27 @@
       ]
     },
     {
-      "language": "WebP Image",
-      "file_count": 3,
-      "total_bytes": 264294,
-      "percentage": 1.77,
-      "files": [
-        {
-          "path": "apps/web/public/images/not-found/collage.webp",
-          "name": "collage.webp",
-          "size": 135248,
-          "extension": ".webp"
-        },
-        {
-          "path": "apps/web/public/images/not-found/icc-corredor.webp",
-          "name": "icc-corredor.webp",
-          "size": 74186,
-          "extension": ".webp"
-        },
-        {
-          "path": "apps/web/public/images/not-found/icc-exterior.webp",
-          "name": "icc-exterior.webp",
-          "size": 54860,
-          "extension": ".webp"
-        }
-      ]
-    },
-    {
       "language": "Markdown",
-      "file_count": 44,
-      "total_bytes": 221392,
-      "percentage": 1.48,
+      "file_count": 45,
+      "total_bytes": 225385,
+      "percentage": 1.44,
       "files": [
         {
           "path": "docs/requisitos.md",
           "name": "requisitos.md",
-          "size": 41388,
+          "size": 41705,
           "extension": ".md"
         },
         {
           "path": "docs/arquitetura.md",
           "name": "arquitetura.md",
-          "size": 17907,
+          "size": 17898,
           "extension": ".md"
         },
         {
           "path": "docs/cache-e-sincronizacao.md",
           "name": "cache-e-sincronizacao.md",
-          "size": 16000,
+          "size": 16706,
           "extension": ".md"
         },
         {
@@ -562,7 +574,7 @@
       "language": "SVG Image",
       "file_count": 7,
       "total_bytes": 150348,
-      "percentage": 1.01,
+      "percentage": 0.96,
       "files": [
         {
           "path": "docs/assets/components_backend.svg",
@@ -609,6 +621,26 @@
       ]
     },
     {
+      "language": "CSS",
+      "file_count": 2,
+      "total_bytes": 36026,
+      "percentage": 0.23,
+      "files": [
+        {
+          "path": "apps/web/src/styles.css",
+          "name": "styles.css",
+          "size": 20437,
+          "extension": ".css"
+        },
+        {
+          "path": "apps/web/src/components/wrapped/persona-card.css",
+          "name": "persona-card.css",
+          "size": 15589,
+          "extension": ".css"
+        }
+      ]
+    },
+    {
       "language": "Icon",
       "file_count": 1,
       "total_bytes": 15086,
@@ -623,35 +655,15 @@
       ]
     },
     {
-      "language": "CSS",
-      "file_count": 1,
-      "total_bytes": 10152,
-      "percentage": 0.07,
-      "files": [
-        {
-          "path": "apps/web/src/styles.css",
-          "name": "styles.css",
-          "size": 10152,
-          "extension": ".css"
-        }
-      ]
-    },
-    {
       "language": "YAML",
-      "file_count": 6,
-      "total_bytes": 6677,
-      "percentage": 0.04,
+      "file_count": 5,
+      "total_bytes": 5048,
+      "percentage": 0.03,
       "files": [
         {
           "path": ".github/workflows/ci.yml",
           "name": "ci.yml",
-          "size": 2819,
-          "extension": ".yml"
-        },
-        {
-          "path": "deploy/compose.yml",
-          "name": "compose.yml",
-          "size": 2735,
+          "size": 3925,
           "extension": ".yml"
         },
         {
@@ -683,13 +695,13 @@
     {
       "language": "No Extension",
       "file_count": 3,
-      "total_bytes": 2428,
+      "total_bytes": 2888,
       "percentage": 0.02,
       "files": [
         {
           "path": "deploy/Dockerfile",
           "name": "Dockerfile",
-          "size": 1343,
+          "size": 1803,
           "extension": ""
         },
         {
@@ -820,7 +832,7 @@
     }
   ],
   "_metadata": {
-    "extracted_at": "2026-12-18T12:09:57.874893+00:00",
+    "extracted_at": "2026-12-19T11:43:23.551150+00:00",
     "file_path": "data/silver/language_analysis_2026-2-Followw.json"
   }
 }
