@@ -2,7 +2,7 @@
   "repository": "2026-2-Followw",
   "owner": "unb-mds",
   "branch": "main",
-  "extracted_at": "2026-12-28T15:08:47.254718+00:00",
+  "extracted_at": "2026-12-29T14:30:30.046462+00:00",
   "hierarchy": {
     "name": "root",
     "type": "directory",
@@ -800,6 +800,14 @@
         "path": "apps/api/api/modules/me/edit.py"
       },
       {
+        "name": "export.py",
+        "type": "file",
+        "language": "Python",
+        "size": 8812,
+        "extension": ".py",
+        "path": "apps/api/api/modules/me/export.py"
+      },
+      {
         "name": "followw_profile.py",
         "type": "file",
         "language": "Python",
@@ -851,7 +859,7 @@
         "name": "router.py",
         "type": "file",
         "language": "Python",
-        "size": 11387,
+        "size": 12331,
         "extension": ".py",
         "path": "apps/api/api/modules/me/router.py"
       },
@@ -929,7 +937,7 @@
         "name": "clients.py",
         "type": "file",
         "language": "Python",
-        "size": 16110,
+        "size": 16476,
         "extension": ".py",
         "path": "apps/api/api/modules/oauth/clients.py"
       },
@@ -1075,7 +1083,7 @@
         "name": "router.py",
         "type": "file",
         "language": "Python",
-        "size": 2939,
+        "size": 3186,
         "extension": ".py",
         "path": "apps/api/api/modules/public_courses/router.py"
       },
@@ -1083,7 +1091,7 @@
         "name": "service.py",
         "type": "file",
         "language": "Python",
-        "size": 12162,
+        "size": 12438,
         "extension": ".py",
         "path": "apps/api/api/modules/public_courses/service.py"
       },
@@ -1341,7 +1349,7 @@
         "name": "rate_limit.py",
         "type": "file",
         "language": "Python",
-        "size": 6152,
+        "size": 6207,
         "extension": ".py",
         "path": "apps/api/api/rate_limit.py"
       },
@@ -1617,7 +1625,7 @@
         "name": "test_participantes.py",
         "type": "file",
         "language": "Python",
-        "size": 9796,
+        "size": 9897,
         "extension": ".py",
         "path": "apps/api/tests/integration/classrooms/test_participantes.py"
       },
@@ -1826,6 +1834,14 @@
         "size": 6493,
         "extension": ".py",
         "path": "apps/api/tests/integration/me/test_estagios.py"
+      },
+      {
+        "name": "test_export.py",
+        "type": "file",
+        "language": "Python",
+        "size": 12416,
+        "extension": ".py",
+        "path": "apps/api/tests/integration/me/test_export.py"
       },
       {
         "name": "test_perfil.py",
@@ -2153,7 +2169,7 @@
         "name": "test_public_courses.py",
         "type": "file",
         "language": "Python",
-        "size": 28617,
+        "size": 28888,
         "extension": ".py",
         "path": "apps/api/tests/integration/public/test_public_courses.py"
       },
@@ -2231,7 +2247,7 @@
         "name": "test_rate_limit.py",
         "type": "file",
         "language": "Python",
-        "size": 13945,
+        "size": 14978,
         "extension": ".py",
         "path": "apps/api/tests/integration/rate_limit/test_rate_limit.py"
       },
@@ -2825,7 +2841,7 @@
         "name": "test_recommendations.py",
         "type": "file",
         "language": "Python",
-        "size": 4195,
+        "size": 4537,
         "extension": ".py",
         "path": "apps/api/tests/unit/test_recommendations.py"
       },
@@ -3011,7 +3027,7 @@
         "name": "package.json",
         "type": "file",
         "language": "JSON",
-        "size": 2284,
+        "size": 2286,
         "extension": ".json",
         "path": "apps/web/package.json"
       },
@@ -3545,7 +3561,7 @@
         "name": "LoginPrivacyInfo.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 3198,
+        "size": 3753,
         "extension": ".tsx",
         "path": "apps/web/src/components/auth/LoginPrivacyInfo.tsx"
       },
@@ -4488,14 +4504,6 @@
         "path": "apps/web/src/components/settings/DeleteAccountForm.tsx"
       },
       {
-        "name": "DeleteAccountLink.tsx",
-        "type": "file",
-        "language": "TypeScript",
-        "size": 1117,
-        "extension": ".tsx",
-        "path": "apps/web/src/components/settings/DeleteAccountLink.tsx"
-      },
-      {
         "name": "DeveloperPortalLink.tsx",
         "type": "file",
         "language": "TypeScript",
@@ -4515,7 +4523,7 @@
         "name": "NoGrants.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 796,
+        "size": 463,
         "extension": ".tsx",
         "path": "apps/web/src/components/settings/NoGrants.tsx"
       },
@@ -4526,6 +4534,14 @@
         "size": 1871,
         "extension": ".tsx",
         "path": "apps/web/src/components/settings/RevokeGrantDialog.tsx"
+      },
+      {
+        "name": "UserDataSection.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 2876,
+        "extension": ".tsx",
+        "path": "apps/web/src/components/settings/UserDataSection.tsx"
       },
       {
         "name": "ui",
@@ -5001,7 +5017,7 @@
         "name": "provider.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 1479,
+        "size": 1532,
         "extension": ".tsx",
         "path": "apps/web/src/integrations/posthog/provider.tsx"
       },
@@ -5112,6 +5128,14 @@
         "path": "apps/web/src/lib/download.ts"
       },
       {
+        "name": "export-data.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 1762,
+        "extension": ".ts",
+        "path": "apps/web/src/lib/export-data.ts"
+      },
+      {
         "name": "image-proxy.ts",
         "type": "file",
         "language": "TypeScript",
@@ -5179,7 +5203,7 @@
         "name": "planned-schedule.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 3479,
+        "size": 3486,
         "extension": ".ts",
         "path": "apps/web/src/lib/planned-schedule.ts"
       },
@@ -5187,7 +5211,7 @@
         "name": "recent-classrooms.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 2226,
+        "size": 2233,
         "extension": ".ts",
         "path": "apps/web/src/lib/recent-classrooms.ts"
       },
@@ -5211,7 +5235,7 @@
         "name": "restaurant-image-fonts.server.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 529,
+        "size": 531,
         "extension": ".ts",
         "path": "apps/web/src/lib/restaurant-image-fonts.server.ts"
       },
@@ -5243,7 +5267,7 @@
         "name": "search-params.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 4585,
+        "size": 4627,
         "extension": ".ts",
         "path": "apps/web/src/lib/search-params.ts"
       },
@@ -5299,7 +5323,7 @@
         "name": "wrapped-share-assets.server.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 257,
+        "size": 258,
         "extension": ".ts",
         "path": "apps/web/src/lib/wrapped-share-assets.server.ts"
       },
@@ -5364,6 +5388,14 @@
         "size": 571,
         "extension": ".ts",
         "path": "apps/web/src/queries/enrollments.ts"
+      },
+      {
+        "name": "export-data.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 1860,
+        "extension": ".ts",
+        "path": "apps/web/src/queries/export-data.ts"
       },
       {
         "name": "followw-profile.ts",
@@ -5525,7 +5557,7 @@
         "name": "configuracoes.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 1034,
+        "size": 1028,
         "extension": ".tsx",
         "path": "apps/web/src/routes/_app/configuracoes.tsx"
       },
@@ -5637,7 +5669,7 @@
         "name": "privacidade.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 8795,
+        "size": 15989,
         "extension": ".tsx",
         "path": "apps/web/src/routes/privacidade.tsx"
       },
@@ -5824,6 +5856,14 @@
         "size": 1024,
         "extension": ".tsx",
         "path": "apps/web/tests/components/auth/LinkChooser.test.tsx"
+      },
+      {
+        "name": "LoginPrivacyInfo.test.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 1273,
+        "extension": ".tsx",
+        "path": "apps/web/tests/components/auth/LoginPrivacyInfo.test.tsx"
       },
       {
         "name": "LoginRedirect.test.tsx",
@@ -6027,7 +6067,7 @@
         "name": "pages.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 14841,
+        "size": 14861,
         "extension": ".tsx",
         "path": "apps/web/tests/components/desktop/pages.test.tsx"
       },
@@ -6492,6 +6532,20 @@
         "path": "apps/web/tests/components/search/TurmaCard.test.tsx"
       },
       {
+        "name": "settings",
+        "type": "directory",
+        "path": "apps/web/tests/components/settings",
+        "children": []
+      },
+      {
+        "name": "UserDataSection.test.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 5698,
+        "extension": ".tsx",
+        "path": "apps/web/tests/components/settings/UserDataSection.test.tsx"
+      },
+      {
         "name": "sidebar",
         "type": "directory",
         "path": "apps/web/tests/components/sidebar",
@@ -6703,7 +6757,7 @@
         "name": "offer-date.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 315,
+        "size": 302,
         "extension": ".ts",
         "path": "apps/web/tests/helpers/offer-date.ts"
       },
@@ -6776,6 +6830,28 @@
         "path": "apps/web/tests/integrations/offline/use-offline-support.test.tsx"
       },
       {
+        "name": "posthog",
+        "type": "directory",
+        "path": "apps/web/tests/integrations/posthog",
+        "children": []
+      },
+      {
+        "name": "before-send.test.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 2310,
+        "extension": ".ts",
+        "path": "apps/web/tests/integrations/posthog/before-send.test.ts"
+      },
+      {
+        "name": "provider.test.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 482,
+        "extension": ".ts",
+        "path": "apps/web/tests/integrations/posthog/provider.test.ts"
+      },
+      {
         "name": "tanstack-query",
         "type": "directory",
         "path": "apps/web/tests/integrations/tanstack-query",
@@ -6810,6 +6886,14 @@
         "size": 2030,
         "extension": ".ts",
         "path": "apps/web/tests/lib/chunk-reload.test.ts"
+      },
+      {
+        "name": "export-data.test.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "size": 4011,
+        "extension": ".ts",
+        "path": "apps/web/tests/lib/export-data.test.ts"
       },
       {
         "name": "image-proxy.test.ts",
@@ -6847,7 +6931,7 @@
         "name": "schedule-image.test.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 4480,
+        "size": 4475,
         "extension": ".ts",
         "path": "apps/web/tests/lib/schedule-image.test.ts"
       },
@@ -7101,7 +7185,7 @@
         "name": "flow.test.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 6578,
+        "size": 6700,
         "extension": ".ts",
         "path": "apps/web/tests/routes/flow.test.ts"
       },
@@ -7155,7 +7239,7 @@
         "name": "oauth-consent.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 4700,
+        "size": 4695,
         "extension": ".tsx",
         "path": "apps/web/tests/routes/oauth-consent.test.tsx"
       },
@@ -7171,17 +7255,9 @@
         "name": "oauth-settings.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 3580,
+        "size": 3575,
         "extension": ".tsx",
         "path": "apps/web/tests/routes/oauth-settings.test.tsx"
-      },
-      {
-        "name": "privacidade.test.tsx",
-        "type": "file",
-        "language": "TypeScript",
-        "size": 2898,
-        "extension": ".tsx",
-        "path": "apps/web/tests/routes/privacidade.test.tsx"
       },
       {
         "name": "professor-profile.test.tsx",
@@ -7203,7 +7279,7 @@
         "name": "restaurant-share.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 15645,
+        "size": 15647,
         "extension": ".tsx",
         "path": "apps/web/tests/routes/restaurant-share.test.tsx"
       },
@@ -7235,7 +7311,7 @@
         "name": "search.test.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 8555,
+        "size": 9201,
         "extension": ".ts",
         "path": "apps/web/tests/routes/search.test.ts"
       },
@@ -7265,7 +7341,7 @@
         "name": "planner.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 11697,
+        "size": 11874,
         "extension": ".tsx",
         "path": "apps/web/tests/routes/search/planner.test.tsx"
       },
@@ -7273,7 +7349,7 @@
         "name": "results.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 16007,
+        "size": 16244,
         "extension": ".tsx",
         "path": "apps/web/tests/routes/search/results.test.tsx"
       },
@@ -7289,7 +7365,7 @@
         "name": "semester.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 10183,
+        "size": 10602,
         "extension": ".tsx",
         "path": "apps/web/tests/routes/search/semester.test.tsx"
       },
@@ -7297,7 +7373,7 @@
         "name": "url.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 8851,
+        "size": 8985,
         "extension": ".tsx",
         "path": "apps/web/tests/routes/search/url.test.tsx"
       },
@@ -7321,7 +7397,7 @@
         "name": "wrapped-share.test.tsx",
         "type": "file",
         "language": "TypeScript",
-        "size": 3684,
+        "size": 3686,
         "extension": ".tsx",
         "path": "apps/web/tests/routes/wrapped-share.test.tsx"
       },
@@ -7361,7 +7437,7 @@
         "name": "bun.lock",
         "type": "file",
         "language": "Lock File",
-        "size": 237633,
+        "size": 237647,
         "extension": ".lock",
         "path": "bun.lock"
       },
@@ -7639,7 +7715,7 @@
         "name": "cache-e-sincronizacao.md",
         "type": "file",
         "language": "Markdown",
-        "size": 17082,
+        "size": 18203,
         "extension": ".md",
         "path": "docs/cache-e-sincronizacao.md"
       },
@@ -7717,7 +7793,7 @@
         "name": "limite-de-requisicoes.md",
         "type": "file",
         "language": "Markdown",
-        "size": 2860,
+        "size": 3005,
         "extension": ".md",
         "path": "docs/limite-de-requisicoes.md"
       },
@@ -7731,7 +7807,7 @@
         "name": "openapi.json",
         "type": "file",
         "language": "JSON",
-        "size": 270304,
+        "size": 291113,
         "extension": ".json",
         "path": "docs/mintlify/openapi.json"
       },
@@ -7747,7 +7823,7 @@
         "name": "observabilidade.md",
         "type": "file",
         "language": "Markdown",
-        "size": 2095,
+        "size": 2307,
         "extension": ".md",
         "path": "docs/observabilidade.md"
       },
@@ -7771,7 +7847,7 @@
         "name": "requisitos.md",
         "type": "file",
         "language": "Markdown",
-        "size": 42925,
+        "size": 43862,
         "extension": ".md",
         "path": "docs/requisitos.md"
       },
@@ -7901,7 +7977,7 @@
         "name": "package.json",
         "type": "file",
         "language": "JSON",
-        "size": 806,
+        "size": 808,
         "extension": ".json",
         "path": "packages/core/package.json"
       },
@@ -7915,7 +7991,7 @@
         "name": "calendar.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 8303,
+        "size": 8934,
         "extension": ".ts",
         "path": "packages/core/src/calendar.ts"
       },
@@ -8079,7 +8155,7 @@
         "name": "target.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 912,
+        "size": 1144,
         "extension": ".ts",
         "path": "packages/core/src/lib/curriculum/target.ts"
       },
@@ -8191,7 +8267,7 @@
         "name": "semester-dates.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 7494,
+        "size": 7215,
         "extension": ".ts",
         "path": "packages/core/src/lib/semester-dates.ts"
       },
@@ -8309,7 +8385,7 @@
         "name": "curriculum.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 1207,
+        "size": 1232,
         "extension": ".ts",
         "path": "packages/core/src/queries/curriculum.ts"
       },
@@ -8461,7 +8537,7 @@
         "name": "schema.gen.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 195198,
+        "size": 204127,
         "extension": ".ts",
         "path": "packages/core/src/queries/schema.gen.ts"
       },
@@ -8645,7 +8721,7 @@
         "name": "target.test.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 1846,
+        "size": 2392,
         "extension": ".ts",
         "path": "packages/core/tests/lib/curriculum/target.test.ts"
       },
@@ -8935,7 +9011,7 @@
         "name": "offer-semesters.test.ts",
         "type": "file",
         "language": "TypeScript",
-        "size": 1737,
+        "size": 2851,
         "extension": ".ts",
         "path": "packages/core/tests/offer-semesters.test.ts"
       },
@@ -10646,7 +10722,7 @@
     ]
   },
   "_metadata": {
-    "extracted_at": "2026-12-28T15:10:34.506008+00:00",
+    "extracted_at": "2026-12-29T14:32:20.312816+00:00",
     "file_path": "data/silver/hierarchy_2026-2-Followw.json"
   }
 }
